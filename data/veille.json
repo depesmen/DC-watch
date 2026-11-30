@@ -1,13 +1,22 @@
 {
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-11-30",
   "keyTakeaways": [
-    "Polarise (surveillé spécifiquement par Noémie) sort enfin du silence : extension annoncée le 12 novembre d'environ 150 MW de capacité IA en Allemagne d'ici 2028, en priorisant des bâtiments existants déjà raccordés plutôt que du foncier neuf — exactement le modèle « powered land » recherché ; Aurora Infra et La Française de l'Énergie (FDE) restent en revanche sans actualité data center identifiable malgré des recherches ciblées (y compris LinkedIn) cette semaine encore.",
-    "France (Fouju, Seine-et-Marne) : un mégaprojet foncier+puissance majeur jusqu'ici absent de la veille est désormais documenté — le « Campus IA » de MGX/Bpifrance/NVIDIA/Mistral AI (90 ha, jusqu'à 1 400 MW, 50 Md€), autorisé le 29 juillet, fait l'objet d'au moins six recours administratifs déposés fin septembre par des associations environnementales, illustrant le risque contentieux qui pèse sur les plus gros projets fonciers français même après autorisation préfectorale.",
-    "France (Marseille) : la reconversion de friches industrielles urbaines en data centers se poursuit (ancienne sucrerie Saint-Louis, projet Edged Energy/ESL Properties), avec une consultation publique qui vient de se clôturer le 24 novembre — un marché marseillais déjà dense qui continue de densifier son foncier énergisé existant.",
-    "Espagne : le décret sur les data centers reste suspendu à l'arbitrage du Conseil d'État, le gouvernement visant toujours une adoption avant les élections générales du 29 novembre — un dossier à rouvrir dès la semaine prochaine pour en confirmer l'issue (approuvé, ajourné ou dilué davantage).",
-    "Contexte macro et sociétal : la convergence des guidances de capex 2026 des hyperscalers autour de 700-725 Md$ (Meta, Alphabet, Microsoft) confirme que la pression sur le foncier et la puissance associée ne faiblit pas, tandis qu'une mobilisation citoyenne européenne coordonnée (« Stop Dirty Data Centres », 15 pays, 6-7 novembre) réclame un moratoire — un double mouvement d'accélération de la demande et de contestation sociétale à surveiller en parallèle."
+    "Aucune actualité nouvelle identifiée cette semaine sur les trois acteurs spécifiquement surveillés par Noémie (Polarise, Aurora Infra, La Française de l'Énergie) malgré des recherches ciblées répétées incluant LinkedIn — Polarise reste figée sur son annonce du 12 novembre (150 MW en Allemagne sur bâtiments existants), FDE n'a publié aucune communication liée aux data centers (ses dernières actualités portent sur ses résultats annuels et son incident de sur-couverture gazière), et aucune société nommée « Aurora Infra » distincte d'Aurora Energy Research ou d'Aurora Infrastructure (Finlande) n'a pu être identifiée dans le secteur data center.",
+    "Espagne : les élections générales se sont tenues le 29 novembre comme prévu ; le résultat du scrutin et le sort définitif du décret data centers (seuil relevé à 10 MW, dérogations hydriques pour les gigafactories IA) restent à confirmer — dossier à rouvrir en priorité la semaine prochaine, car il conditionne la trajectoire réglementaire de plusieurs Md€ de projets fonciers espagnols.",
+    "Signal macro à surveiller pour le foncier : les mises en chantier de data centers aux États-Unis ont reculé de 28% au T3 2026 par rapport au record du T2 (Cleanview), avant un net rebond en octobre (4,6 GW) — si la tendance hivernale confirme un ralentissement durable, la pression concurrentielle sur le foncier déjà raccordé pourrait se détendre légèrement à court terme, mais la demande sous-jacente (capex hyperscalers, ~700-725 Md$ en 2026) reste structurellement haussière.",
+    "La consolidation s'étend désormais à la chaîne d'approvisionnement capacitaire au-delà du seul foncier+énergie : les discussions de rachat de Modine (refroidissement, ~5,6 Md$) par Samsung illustrent que la disponibilité de capacité data center dépend aussi de plus en plus d'actifs industriels amont (équipements de refroidissement, génération captive), un axe de veille complémentaire au sourcing strict de terrains raccordés.",
+    "Les grands dossiers fonciers français suivis (Fouju/recours, Marseille/Saint-Louis, Châteauroux/CNDP) restent stables cette semaine sans développement procédural nouveau identifié — la concertation CNDP de Châteauroux court jusqu'au 10 janvier 2027 et les six recours contre Fouju restent pendants devant la juridiction administrative, deux échéances à surveiller en janvier."
   ],
   "items": [
+    {
+      "category": "legislation",
+      "title": "Espagne : les élections générales se sont tenues le 29 novembre comme prévu, le sort définitif du décret data centers (seuil relevé à 10 MW) reste à confirmer",
+      "region": "Europe",
+      "date": "2026-11-29",
+      "summary": "Les élections générales anticipées, convoquées par Pedro Sánchez pour le 29 novembre après la perte de ses soutiens parlementaires, se sont tenues comme prévu ; le dépouillement provisoire du ministère de l'Intérieur a démarré à la fermeture des bureaux de vote (20h00). Aucune source fiable consultée ne permet à ce stade de confirmer le résultat du scrutin ni l'issue définitive du projet de décret sur les data centers (actuellement devant le Conseil d'État avec un seuil d'application relevé de 1 à 10 MW) — point à rouvrir dans les prochains jours pour en suivre les conséquences sur le calendrier réglementaire du foncier énergisé espagnol.",
+      "source": "Ministerio del Interior / El Español / La Vanguardia",
+      "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/"
+    },
     {
       "category": "land",
       "title": "France (Marseille, 15e) : la consultation publique sur le data center d'Edged Energy (ESL Properties) sur l'ancienne friche sucrière Saint-Louis se clôture le 24 novembre",
@@ -19,6 +28,15 @@
       "poweredLand": true,
       "owners": "Brownfields (foncier) · ESL Properties / Edged Energy (projet data center)",
       "investors": "n.c."
+    },
+    {
+      "category": "market",
+      "title": "États-Unis : les mises en chantier de data centers reculent de 28% au T3 2026 (Cleanview), mais rebondissent fortement en octobre",
+      "region": "Amérique du Nord",
+      "date": "2026-11-19",
+      "summary": "Selon le cabinet Cleanview, les mises en chantier de data centers aux États-Unis sont tombées à 8,4 GW sur 65 bâtiments au T3 2026, en recul de 28% par rapport au record de 11,7 GW sur 96 bâtiments au T2 (premier recul trimestriel depuis le T1 2025), tout en restant le 3e trimestre le plus actif jamais enregistré (+55% sur un an) ; le mois d'octobre a toutefois rebondi à 4,6 GW de mises en chantier, deuxième meilleur mois jamais recensé. Cleanview souligne la nature `` erratique '' de ces données (un seul bâtiment de 700 MW peut faire basculer un trimestre) mais avertit qu'une poursuite du ralentissement cet hiver constituerait le premier vrai coup de frein depuis le début du cycle IA — un indicateur à surveiller pour la tension sur le foncier et la main-d'œuvre de construction.",
+      "source": "Cleanview / OPIS / Blockspace Media",
+      "url": "https://blockspace.media/insight/us-data-center-construction-slows/"
     },
     {
       "category": "construction",
@@ -138,50 +156,6 @@
       "investors": "n.c. (NIPSCO : centrale gaz et poste dédiés)"
     },
     {
-      "category": "legislation",
-      "title": "Espagne : le décret sur les data centers franchit l'étape du Conseil d'État, avec des exigences assouplies (seuil relevé à 10 MW) avant les élections du 29 novembre",
-      "region": "Europe",
-      "date": "2026-11",
-      "summary": "Selon Ara (novembre), le projet de décret espagnol sur les data centers, transmis au Conseil d'État le 26 octobre en procédure d'urgence, a été révisé pour relever le seuil d'application de 1 à 10 MW et étendre de 18 à 36 mois l'âge maximal des installations renouvelables éligibles ; le texte introduirait aussi une dérogation sur les exigences d'efficacité hydrique pour des sites stratégiques comme le projet de gigafactory IA de Móra la Nova, suscitant la critique d'ONG environnementales qui redoutaient déjà un assouplissement, avant une adoption visée avant les élections générales du 29 novembre. Le secteur (association espagnole des data centers, Amazon, Google, Microsoft, Meta) menace de retirer plus de 60 Md€ d'investissements si l'exigence d'heure par heure de couverture renouvelable à 80% est maintenue en l'état.",
-      "source": "Ara / Baxtel / Cuatrecasas",
-      "url": "https://en.ara.cat/economy/the-data-center-decree-dilutes-the-requirements-for-ai-gigafactories-like-the-one-in-mora-nova_1_5891916.html"
-    },
-    {
-      "category": "power",
-      "title": "France (Châteauroux, Indre) : ENGIE et Google envisageraient un partenariat énergétique pour le projet de data centers de la ZAC d'Ozans",
-      "region": "France",
-      "date": "2026-11",
-      "summary": "Selon la presse financière, ENGIE pourrait devenir fournisseur d'énergie et partenaire de gestion énergétique (renouvelables, stockage, valorisation de chaleur fatale) du projet de campus Google/RTE de la ZAC d'Ozans (195 ha, Étrechet/Châteauroux Métropole), sous réserve d'accords définitifs et de l'issue de la concertation CNDP en cours jusqu'au 10 janvier 2027 — un développement qui confirme la structuration progressive du volet énergie de ce dossier déjà suivi, sans MW ni montant officiellement chiffrés à ce stade.",
-      "source": "Fortuneo Bourse / CryptoBriefing / Les Énergies Renouvelables",
-      "url": "https://bourse.fortuneo.fr/actualites/engie-et-google-envisagent-un-partenariat-a-chateauroux-2423584",
-      "coords": [
-        46.76,
-        1.72
-      ],
-      "poweredLand": true,
-      "owners": "Google (Tricolore Computing) · RTE",
-      "investors": "ENGIE (partenaire énergie envisagé, accord non définitif)"
-    },
-    {
-      "category": "market",
-      "title": "France (Île-de-France) : l'Institut Paris Région anticipe une puissance data centers multipliée par 6 à 8 d'ici 2040, l'énergie devient le critère clé d'implantation",
-      "region": "France",
-      "date": "2026-11",
-      "summary": "Une note rapide de l'Institut Paris Région publiée en novembre projette une hausse de la puissance installée des data centers franciliens d'environ 1 GW en 2025 à 6,5-8 GW en 2040, et une consommation passant de 1,7 TWh (2022) à environ 8,2 TWh en 2035 ; l'institut souligne que les data centers n'utilisent en moyenne que 20 à 40% de la puissance à laquelle ils sont raccordés et que la disponibilité du raccordement électrique devient le critère décisif d'implantation, RTE recensant fin 2025 environ 640 MW déjà raccordés sur 6 sites et près de 8 GW de raccordements en cours sur une cinquantaine de sites en Île-de-France.",
-      "source": "Institut Paris Région / Banque des Territoires / Les Énergies Renouvelables",
-      "url": "https://www.banquedesterritoires.fr/linstitut-paris-region-alerte-sur-lexplosion-des-besoins-electriques-des-datacenters-franciliens"
-    },
-    {
-      "category": "market",
-      "title": "Monde : les dépenses d'investissement 2026 des hyperscalers (Alphabet, Amazon, Microsoft, Meta) convergeraient vers 700-725 Md$, portées par la course aux data centers IA",
-      "region": "Monde",
-      "date": "2026-11",
-      "summary": "Les publications de résultats trimestriels d'Alphabet, Amazon, Microsoft et Meta pour l'exercice 2026 convergent vers un total cumulé de capex proche de 700 à 725 Md$ pour l'année, en forte hausse par rapport aux prévisions de début d'année (environ 600 Md$) ; Meta a relevé sa guidance à 125-145 Md$, Alphabet à 195-205 Md$ et Microsoft table sur environ 190 Md$, l'essentiel de ces montants étant absorbé par la construction de data centers et l'acquisition de foncier et de puissance associée — un contexte macro qui continue de tirer la demande mondiale de foncier énergisé.",
-      "source": "Yahoo Finance / Data Center Knowledge / LPL Research",
-      "url": "https://www.datacenterknowledge.com/data-center-construction/hyperscalers-say-ai-race-has-entered-a-new-phase",
-      "inv": 712500
-    },
-    {
       "category": "land",
       "title": "États-Unis (Cottle County, Texas) : le comté approuve le bail « Project Matter » d'Aetheris sur des terres de la Farmland Reserve (Église mormone), data center 96 MW + centrale gaz dédiée 180 MW",
       "region": "Amérique du Nord",
@@ -193,6 +167,17 @@
       "poweredLand": true,
       "owners": "Farmland Reserve / AgReserve (foncier) · Aetheris / RS 70 Land Holdings LLC (développeur)",
       "investors": "n.c."
+    },
+    {
+      "category": "market",
+      "title": "États-Unis : Samsung Electronics en discussions pour racheter Modine Manufacturing, fabricant clé de solutions de refroidissement pour data centers (~5,6 Md$)",
+      "region": "Amérique du Nord",
+      "date": "2026-11-12",
+      "summary": "Bloomberg a rapporté le 12 novembre que Samsung Electronics est en discussions pour racheter Modine Manufacturing (Racine, Wisconsin), dont une part significative du chiffre d'affaires (estimations divergentes entre ~44% et ~65% selon les sources) provient du refroidissement de data centers, incluant un contrat de fourniture lié à Google évalué à environ 4 Md$ ; aucune décision finale n'est prise, un examen de sécurité nationale américain pourrait s'appliquer, et la valorisation boursière de Modine avant l'annonce était d'environ 5,6 Md$. Un signal de la poursuite de la consolidation sur la chaîne d'approvisionnement capacitaire (refroidissement) qui conditionne, au même titre que le foncier et l'énergie, la disponibilité de capacité data center.",
+      "source": "Bloomberg / SamMobile / FourWeekMBA",
+      "url": "https://fourweekmba.com/ai-samsung-in-talks-to-buy-modine-a-5-6b-data-center-cooler/",
+      "owners": "n.c.",
+      "investors": "n.c. (discussions en cours, pas de montant de transaction confirmé)"
     },
     {
       "category": "power",
@@ -502,20 +487,6 @@
       "investors": "n.c."
     },
     {
-      "category": "power",
-      "title": "États-Unis : le DOE ouvre son site nucléaire de Paducah (Kentucky) à Brookfield et NextEra pour un campus IA de 100 Md$ avec 4,6 GW de génération dédiée",
-      "region": "Amérique du Nord",
-      "date": "2026-Q3",
-      "summary": "Le Department of Energy a annoncé un partenariat avec Brookfield (développement et exploitation du campus) et NextEra Energy (construction et détention de la génération dédiée : jusqu'à 2 GW de gaz naturel et 2,6 GW de stockage batterie) pour reconvertir une partie de l'ancien site d'enrichissement d'uranium de Paducah (Kentucky) en campus IA pouvant atteindre 1,8 GW de capacité utilité d'ici 2032, pour un investissement pouvant approcher 100 Md$ — l'un des plus gros programmes de foncier fédéral déjà énergisé mobilisé pour l'IA aux États-Unis.",
-      "source": "Department of Energy / DataCenterDynamics / PowerMag",
-      "url": "https://www.energy.gov/articles/energy-department-announces-partnership-expand-reliable-affordable-energy-access-and-power",
-      "mw": 1800,
-      "inv": 100000,
-      "poweredLand": true,
-      "owners": "Department of Energy (foncier fédéral) · Brookfield (développeur/exploitant)",
-      "investors": "NextEra Energy (génération dédiée)"
-    },
-    {
       "category": "land",
       "title": "France (région de Strasbourg) : le consortium ÆTHER (2CRSi, SiPearl, Axelera AI, OUTSCALE...) en négociations avancées pour deux sites industriels dédiés à une « AI Gigafactory » (400+ MW)",
       "region": "France",
@@ -572,57 +543,48 @@
       "investors": "MGX · Bpifrance · NVIDIA"
     },
     {
-      "category": "land",
-      "title": "SoftBank engage jusqu'à 75 Md€ pour 5 GW de data centers IA dans les Hauts-de-France",
-      "region": "France",
-      "date": "2026-Q2",
-      "summary": "Annoncé à Choose France par Masayoshi Son, le plan SoftBank prévoit 45 Md€ fermes pour une 1ère phase de 3,1 GW (sites de Dunkerque/Loon-Plage, Bosquel et Bouchain), extensible à 75 Md€ / 5 GW selon l'exécution — l'un des plus gros engagements land+power jamais annoncés en France.",
-      "source": "SoftBank Group / DataCenterDynamics",
-      "url": "https://www.datacenterdynamics.com/en/news/softbank-plans-up-to-5gw-data-center-buildout-in-france-investment-of-up-to-75bn/",
-      "mw": 3100,
-      "inv": 52000,
-      "coords": [
-        50.98,
-        2.13
-      ],
-      "poweredLand": true,
-      "owners": "SoftBank Group",
-      "investors": "SoftBank (autofinancé)"
+      "category": "legislation",
+      "title": "Espagne : le décret sur les data centers franchit l'étape du Conseil d'État, avec des exigences assouplies (seuil relevé à 10 MW) avant les élections du 29 novembre",
+      "region": "Europe",
+      "date": "2026-11",
+      "summary": "Selon Ara (novembre), le projet de décret espagnol sur les data centers, transmis au Conseil d'État le 26 octobre en procédure d'urgence, a été révisé pour relever le seuil d'application de 1 à 10 MW et étendre de 18 à 36 mois l'âge maximal des installations renouvelables éligibles ; le texte introduirait aussi une dérogation sur les exigences d'efficacité hydrique pour des sites stratégiques comme le projet de gigafactory IA de Móra la Nova, suscitant la critique d'ONG environnementales qui redoutaient déjà un assouplissement, avant une adoption visée avant les élections générales du 29 novembre. Le secteur (association espagnole des data centers, Amazon, Google, Microsoft, Meta) menace de retirer plus de 60 Md€ d'investissements si l'exigence d'heure par heure de couverture renouvelable à 80% est maintenue en l'état.",
+      "source": "Ara / Baxtel / Cuatrecasas",
+      "url": "https://en.ara.cat/economy/the-data-center-decree-dilutes-the-requirements-for-ai-gigafactories-like-the-one-in-mora-nova_1_5891916.html"
     },
     {
-      "category": "land",
-      "title": "Data4 confirme un campus de 5 Md€ / 700 MW sur la friche Usinor à Escaudain (Nord)",
+      "category": "power",
+      "title": "France (Châteauroux, Indre) : ENGIE et Google envisageraient un partenariat énergétique pour le projet de data centers de la ZAC d'Ozans",
       "region": "France",
-      "date": "2026-Q2",
-      "summary": "Data4 transforme 33 ha de friche sidérurgique Usinor (en jachère depuis 45 ans) à Escaudain en son plus grand campus IA : 700 MW, 4 data centers, ~2 400 emplois visés, mise en service à partir de 2030.",
-      "source": "DataCenterDynamics / Data4",
-      "url": "https://www.datacenterdynamics.com/en/news/data4-confirms-5bn-plan-for-700mw-ai-data-center-in-northern-france/",
-      "mw": 700,
-      "inv": 5800,
+      "date": "2026-11",
+      "summary": "Selon la presse financière, ENGIE pourrait devenir fournisseur d'énergie et partenaire de gestion énergétique (renouvelables, stockage, valorisation de chaleur fatale) du projet de campus Google/RTE de la ZAC d'Ozans (195 ha, Étrechet/Châteauroux Métropole), sous réserve d'accords définitifs et de l'issue de la concertation CNDP en cours jusqu'au 10 janvier 2027 — un développement qui confirme la structuration progressive du volet énergie de ce dossier déjà suivi, sans MW ni montant officiellement chiffrés à ce stade.",
+      "source": "Fortuneo Bourse / CryptoBriefing / Les Énergies Renouvelables",
+      "url": "https://bourse.fortuneo.fr/actualites/engie-et-google-envisagent-un-partenariat-a-chateauroux-2423584",
       "coords": [
-        50.33,
-        3.27
+        46.76,
+        1.72
       ],
       "poweredLand": true,
-      "owners": "Data4",
-      "investors": "n.c."
+      "owners": "Google (Tricolore Computing) · RTE",
+      "investors": "ENGIE (partenaire énergie envisagé, accord non définitif)"
     },
     {
-      "category": "land",
-      "title": "Brookfield structure 10 Md€ pour le méga-campus Data4 de Cambrai (jusqu'à 1 GW, ex-base aérienne)",
+      "category": "market",
+      "title": "France (Île-de-France) : l'Institut Paris Région anticipe une puissance data centers multipliée par 6 à 8 d'ici 2040, l'énergie devient le critère clé d'implantation",
       "region": "France",
-      "date": "2026-Q2",
-      "summary": "Dans le cadre de son engagement de 20 Md€ pour l'IA en France annoncé à Choose France, Brookfield structure environ 10 Md€ pour le plus grand campus data center de Data4, sur 320 ha de l'ancienne base aérienne militaire de Cambrai-Épinoy (Nord) : jusqu'à 1 GW à terme (première étape 300 MW visée pour 2030), ~4 000 emplois directs et indirects, travaux visés au second semestre 2026.",
-      "source": "DataCenterDynamics / Brookfield",
-      "url": "https://www.datacenterdynamics.com/en/news/brookfield-and-data4-to-spend-20bn-on-ai-infrastructure-in-france/",
-      "mw": 1000,
-      "inv": 10900,
-      "coords": [
-        50.1758,
-        3.2354
-      ],
-      "owners": "Data4 (site) · Brookfield (investisseur)",
-      "investors": "Brookfield Asset Management"
+      "date": "2026-11",
+      "summary": "Une note rapide de l'Institut Paris Région publiée en novembre projette une hausse de la puissance installée des data centers franciliens d'environ 1 GW en 2025 à 6,5-8 GW en 2040, et une consommation passant de 1,7 TWh (2022) à environ 8,2 TWh en 2035 ; l'institut souligne que les data centers n'utilisent en moyenne que 20 à 40% de la puissance à laquelle ils sont raccordés et que la disponibilité du raccordement électrique devient le critère décisif d'implantation, RTE recensant fin 2025 environ 640 MW déjà raccordés sur 6 sites et près de 8 GW de raccordements en cours sur une cinquantaine de sites en Île-de-France.",
+      "source": "Institut Paris Région / Banque des Territoires / Les Énergies Renouvelables",
+      "url": "https://www.banquedesterritoires.fr/linstitut-paris-region-alerte-sur-lexplosion-des-besoins-electriques-des-datacenters-franciliens"
+    },
+    {
+      "category": "market",
+      "title": "Monde : les dépenses d'investissement 2026 des hyperscalers (Alphabet, Amazon, Microsoft, Meta) convergeraient vers 700-725 Md$, portées par la course aux data centers IA",
+      "region": "Monde",
+      "date": "2026-11",
+      "summary": "Les publications de résultats trimestriels d'Alphabet, Amazon, Microsoft et Meta pour l'exercice 2026 convergent vers un total cumulé de capex proche de 700 à 725 Md$ pour l'année, en forte hausse par rapport aux prévisions de début d'année (environ 600 Md$) ; Meta a relevé sa guidance à 125-145 Md$, Alphabet à 195-205 Md$ et Microsoft table sur environ 190 Md$, l'essentiel de ces montants étant absorbé par la construction de data centers et l'acquisition de foncier et de puissance associée — un contexte macro qui continue de tirer la demande mondiale de foncier énergisé.",
+      "source": "Yahoo Finance / Data Center Knowledge / LPL Research",
+      "url": "https://www.datacenterknowledge.com/data-center-construction/hyperscalers-say-ai-race-has-entered-a-new-phase",
+      "inv": 712500
     }
   ]
 }
