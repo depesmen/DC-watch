@@ -1,21 +1,39 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "keyTakeaways": [
-    "Aucune actualité nouvelle identifiée cette semaine sur les trois acteurs spécifiquement surveillés par Noémie (Polarise, Aurora Infra, La Française de l'Énergie) malgré des recherches ciblées répétées incluant LinkedIn — Polarise reste figée sur son annonce du 12 novembre (150 MW en Allemagne sur bâtiments existants), FDE n'a publié aucune communication liée aux data centers (ses dernières actualités portent sur ses résultats annuels et son incident de sur-couverture gazière), et aucune société nommée « Aurora Infra » distincte d'Aurora Energy Research ou d'Aurora Infrastructure (Finlande) n'a pu être identifiée dans le secteur data center.",
-    "Espagne : les élections générales se sont tenues le 29 novembre comme prévu ; le résultat du scrutin et le sort définitif du décret data centers (seuil relevé à 10 MW, dérogations hydriques pour les gigafactories IA) restent à confirmer — dossier à rouvrir en priorité la semaine prochaine, car il conditionne la trajectoire réglementaire de plusieurs Md€ de projets fonciers espagnols.",
-    "Signal macro à surveiller pour le foncier : les mises en chantier de data centers aux États-Unis ont reculé de 28% au T3 2026 par rapport au record du T2 (Cleanview), avant un net rebond en octobre (4,6 GW) — si la tendance hivernale confirme un ralentissement durable, la pression concurrentielle sur le foncier déjà raccordé pourrait se détendre légèrement à court terme, mais la demande sous-jacente (capex hyperscalers, ~700-725 Md$ en 2026) reste structurellement haussière.",
-    "La consolidation s'étend désormais à la chaîne d'approvisionnement capacitaire au-delà du seul foncier+énergie : les discussions de rachat de Modine (refroidissement, ~5,6 Md$) par Samsung illustrent que la disponibilité de capacité data center dépend aussi de plus en plus d'actifs industriels amont (équipements de refroidissement, génération captive), un axe de veille complémentaire au sourcing strict de terrains raccordés.",
-    "Les grands dossiers fonciers français suivis (Fouju/recours, Marseille/Saint-Louis, Châteauroux/CNDP) restent stables cette semaine sans développement procédural nouveau identifié — la concertation CNDP de Châteauroux court jusqu'au 10 janvier 2027 et les six recours contre Fouju restent pendants devant la juridiction administrative, deux échéances à surveiller en janvier."
+    "Espagne : le PP remporte les élections générales du 29 novembre (132-134 sièges) sans majorité absolue avec Vox (184-186 sièges, sous le seuil de 176), ouvrant une période d'incertitude politique ; le sort du décret data centers (seuil relevé à 10 MW, dérogation hydrique pour les gigafactories IA), qui conditionne plusieurs dizaines de Md€ de projets fonciers espagnols, reste à confirmer — dossier prioritaire à rouvrir dans les prochains jours.",
+    "Aucune actualité nouvelle identifiée cette semaine sur les trois acteurs spécifiquement surveillés par Noémie malgré des recherches ciblées répétées incluant LinkedIn : Polarise reste sur son annonce du 12 novembre (150 MW en Allemagne sur bâtiments existants) sans nouveau site daté, FDE (La Française de l'Énergie) n'a publié aucune communication liée aux data centers depuis ses résultats annuels (impact de l'incident de sur-couverture gazière), et « Aurora Infra » reste introuvable comme acteur data center distinct d'Aurora Infrastructure (réseaux électriques nordiques, Finlande) ou d'Aurora Energy Research.",
+    "France : le dossier du foncier énergisé continue de s'étoffer avec la confirmation d'un nouveau cas de reconversion de friche industrielle lourde — le campus Data4 d'Escaudain (Nord, 5 Md€, 700 MW, ancienne friche sidérurgique Usinor) — qui vient compléter le pipeline déjà suivi (EDF, Orange/Morrison, Fouju, ÆTHER Strasbourg, Marseille, Châteauroux), tandis que la contestation juridique et citoyenne reste le principal risque d'exécution sur plusieurs de ces dossiers.",
+    "États-Unis : le front réglementaire sur le foncier continue de se durcir à l'échelle des États et collectivités (Washington envisage de supprimer l'exonération fiscale sur la construction neuve de data centers, l'Illinois débat d'une régulation en session de rattrapage), tandis qu'en Arizona la procureure générale demande un report du vote sur le mégaprojet de 6 GW de Cochise County (lié à SpaceX), avec une audience publique désormais confirmée au 9 décembre — un dossier à surveiller de près la semaine prochaine.",
+    "La consolidation du marché se poursuit sur des actifs existants plutôt que sur du foncier neuf (rachat par Saragon/I Squared Capital de trois data centers Cogent pour 35 M$), signe que l'arbitrage foncier brut vs. actifs stabilisés continue de structurer les stratégies d'investissement en fin d'année."
   ],
   "items": [
     {
       "category": "legislation",
-      "title": "Espagne : les élections générales se sont tenues le 29 novembre comme prévu, le sort définitif du décret data centers (seuil relevé à 10 MW) reste à confirmer",
+      "title": "États-Unis (Washington) : le gouverneur Ferguson annonce qu'il proposera de supprimer l'exonération de taxe sur la construction neuve de data centers",
+      "region": "Amérique du Nord",
+      "date": "2026-11-30",
+      "summary": "Le gouverneur de l'État de Washington, Bob Ferguson, a annoncé le 30 novembre qu'il proposera de supprimer l'exonération de taxe de vente/usage sur la construction neuve de data centers (au-delà de la fin, déjà votée en mars via le SB 6231, de l'exonération sur le remplacement de serveurs existants), avec un gain budgétaire estimé à plus de 25 M$ par an pour l'État ; les professionnels du secteur et des élus républicains avertissent qu'une suppression trop large pourrait détourner les futurs investissements data centers vers des États concurrents plus avantageux fiscalement — un signal direct pour l'attractivité du foncier énergisé de l'État de Washington, marché historique (Microsoft, Amazon) désormais concurrencé.",
+      "source": "Axios Seattle",
+      "url": "https://axios.com/local/seattle/2026/11/30/washington-data-centers-tax-breaks-ferguson-energy-water-2027"
+    },
+    {
+      "category": "legislation",
+      "title": "États-Unis (Illinois) : la session de rattrapage législatif (veto session) examine une régulation des data centers, sans texte adopté à ce stade",
+      "region": "Amérique du Nord",
+      "date": "2026-11-30",
+      "summary": "Les parlementaires de l'Illinois ont ouvert le 30 novembre une session de rattrapage législatif de trois jours incluant l'examen d'une régulation des data centers ; le chef adjoint de la majorité à la Chambre, Will Guzzardi, a indiqué que les travaux se poursuivent pour équilibrer régulation et développement économique, sans qu'un texte précis n'ait été adopté selon les premiers comptes rendus — un dossier législatif d'État à rouvrir dans les prochains jours.",
+      "source": "ABC7 Chicago",
+      "url": "https://abc7chicago.com/post/chicago-bears-stadium-news-today-illinois-lawmakers-weigh-data-center-regulation-deal-during-veto-session/20104180/"
+    },
+    {
+      "category": "legislation",
+      "title": "Espagne : le PP remporte les élections générales du 29 novembre sans majorité absolue, le sort du décret data centers reste suspendu",
       "region": "Europe",
       "date": "2026-11-29",
-      "summary": "Les élections générales anticipées, convoquées par Pedro Sánchez pour le 29 novembre après la perte de ses soutiens parlementaires, se sont tenues comme prévu ; le dépouillement provisoire du ministère de l'Intérieur a démarré à la fermeture des bureaux de vote (20h00). Aucune source fiable consultée ne permet à ce stade de confirmer le résultat du scrutin ni l'issue définitive du projet de décret sur les data centers (actuellement devant le Conseil d'État avec un seuil d'application relevé de 1 à 10 MW) — point à rouvrir dans les prochains jours pour en suivre les conséquences sur le calendrier réglementaire du foncier énergisé espagnol.",
-      "source": "Ministerio del Interior / El Español / La Vanguardia",
-      "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/"
+      "summary": "Le scrutin anticipé du 29 novembre, provoqué par la perte de soutiens parlementaires de Pedro Sánchez, a été remporté par le Parti Populaire (environ 132-134 sièges selon les sources, en légère baisse par rapport à 2023) devant le PSOE (116 sièges, -5) ; PP et Vox (52 sièges) totaliseraient autour de 184-186 sièges, sous le seuil de majorité absolue de 176, laissant la formation d'un gouvernement incertaine. Aucune source fiable ne permet à ce stade de confirmer si le projet de décret royal sur les data centers (seuil relevé à 1 à 10 MW, dérogation hydrique pour les gigafactories IA comme Móra la Nova), en procédure d'urgence devant le Conseil d'État avant le scrutin, a été publié, retiré ou renvoyé au futur gouvernement — un institut économique avait demandé que la décision soit laissée à l'exécutif post-électoral. Point à rouvrir en priorité la semaine prochaine : il conditionne la trajectoire réglementaire de plusieurs dizaines de Md€ de projets fonciers espagnols (le secteur menaçait de retirer plus de 60 Md€ d'investissements).",
+      "source": "El Español / eldiario.es / La Nación / Ara",
+      "url": "https://www.elespanol.com/elecciones/generales/"
     },
     {
       "category": "land",
@@ -30,13 +48,16 @@
       "investors": "n.c."
     },
     {
-      "category": "market",
-      "title": "États-Unis : les mises en chantier de data centers reculent de 28% au T3 2026 (Cleanview), mais rebondissent fortement en octobre",
+      "category": "competition",
+      "title": "États-Unis : Saragon (I Squared Capital) rachète trois data centers à Cogent pour 35 M$ (Omaha, Tacoma, Cheyenne)",
       "region": "Amérique du Nord",
-      "date": "2026-11-19",
-      "summary": "Selon le cabinet Cleanview, les mises en chantier de data centers aux États-Unis sont tombées à 8,4 GW sur 65 bâtiments au T3 2026, en recul de 28% par rapport au record de 11,7 GW sur 96 bâtiments au T2 (premier recul trimestriel depuis le T1 2025), tout en restant le 3e trimestre le plus actif jamais enregistré (+55% sur un an) ; le mois d'octobre a toutefois rebondi à 4,6 GW de mises en chantier, deuxième meilleur mois jamais recensé. Cleanview souligne la nature `` erratique '' de ces données (un seul bâtiment de 700 MW peut faire basculer un trimestre) mais avertit qu'une poursuite du ralentissement cet hiver constituerait le premier vrai coup de frein depuis le début du cycle IA — un indicateur à surveiller pour la tension sur le foncier et la main-d'œuvre de construction.",
-      "source": "Cleanview / OPIS / Blockspace Media",
-      "url": "https://blockspace.media/insight/us-data-center-construction-slows/"
+      "date": "2026-11-23",
+      "summary": "Saragon, adossé à I Squared Capital, a annoncé le 23 novembre le rachat de trois data centers de Cogent Communications à Omaha (Nebraska), Tacoma (Washington) et Cheyenne (Wyoming) pour environ 35 M$, portant son portefeuille à 13 sites dans 12 marchés américains après un premier rachat de dix sites à Cogent en juin pour 225 M$ (clôture visée T1 2027) ; un exemple de consolidation continue sur des actifs colocation existants plutôt que sur du foncier neuf.",
+      "source": "Dealroom / Propnewstime",
+      "url": "https://dealroom.co/news/175078-saragon-buys-three-data-centers-from-cogent-for-35m/",
+      "inv": 35,
+      "owners": "Cogent Communications (vendeur)",
+      "investors": "Saragon (I Squared Capital)"
     },
     {
       "category": "construction",
@@ -48,6 +69,23 @@
       "url": "https://www.ideal-investisseur.fr/actions-b/cegedim-ouvre-eb6-dans-les-yvelines-un-data-center-souverain-dedie-a-lia/29683.html",
       "poweredLand": true,
       "owners": "Cegedim",
+      "investors": "n.c."
+    },
+    {
+      "category": "land",
+      "title": "États-Unis (Cochise County, Arizona) : la procureure générale de l'Arizona demande un report du vote sur le campus data center de 6 GW lié à SpaceX, audience publique confirmée le 9 décembre",
+      "region": "Amérique du Nord",
+      "date": "2026-11-19",
+      "summary": "La procureure générale de l'Arizona, Kris Mayes, a demandé le 19 novembre au comté de Cochise de reporter sa décision sur le projet de campus data center de 6 GW (747 acres, ~50 Md$) porté par Tombstone Resources LLC le long de la Route 191, près de la centrale électrique AEPCO (Apache Generating Station) et largement attribué à SpaceX par la presse locale sans confirmation officielle ; elle demande une évaluation des impacts cumulés plutôt qu'un examen « phasé » projet par projet, et tiendra sa propre réunion publique le 3 décembre à Cochise. La Commission de planification et de zonage du comté maintient à ce stade son audience publique au 9 décembre (avancée à 14h à Bisbee en raison de l'affluence attendue) ; une pétition de plus de 2 400 signatures demande le rejet du permis d'usage spécifique déposé le 30 octobre, sur fond de tensions entre emplois promis (~5 500 emplois de construction) et inquiétudes sur l'eau.",
+      "source": "AZFamily / KJZZ / Construction Review Online",
+      "url": "https://www.azfamily.com/2026/11/19/ag-mayes-asks-cochise-county-delay-vote-50b-spacex-data-center/",
+      "mw": 6000,
+      "coords": [
+        32.098,
+        -109.89
+      ],
+      "poweredLand": true,
+      "owners": "Tombstone Resources LLC (lien SpaceX rapporté localement, non confirmé officiellement) · AEPCO (vendeur/fournisseur d'électricité)",
       "investors": "n.c."
     },
     {
@@ -169,17 +207,6 @@
       "investors": "n.c."
     },
     {
-      "category": "market",
-      "title": "États-Unis : Samsung Electronics en discussions pour racheter Modine Manufacturing, fabricant clé de solutions de refroidissement pour data centers (~5,6 Md$)",
-      "region": "Amérique du Nord",
-      "date": "2026-11-12",
-      "summary": "Bloomberg a rapporté le 12 novembre que Samsung Electronics est en discussions pour racheter Modine Manufacturing (Racine, Wisconsin), dont une part significative du chiffre d'affaires (estimations divergentes entre ~44% et ~65% selon les sources) provient du refroidissement de data centers, incluant un contrat de fourniture lié à Google évalué à environ 4 Md$ ; aucune décision finale n'est prise, un examen de sécurité nationale américain pourrait s'appliquer, et la valorisation boursière de Modine avant l'annonce était d'environ 5,6 Md$. Un signal de la poursuite de la consolidation sur la chaîne d'approvisionnement capacitaire (refroidissement) qui conditionne, au même titre que le foncier et l'énergie, la disponibilité de capacité data center.",
-      "source": "Bloomberg / SamMobile / FourWeekMBA",
-      "url": "https://fourweekmba.com/ai-samsung-in-talks-to-buy-modine-a-5-6b-data-center-cooler/",
-      "owners": "n.c.",
-      "investors": "n.c. (discussions en cours, pas de montant de transaction confirmé)"
-    },
-    {
       "category": "power",
       "title": "États-Unis (Carson County, Texas) : Fermi signe un accord avec un hyperscaler non identifié pour 600 MW à Project Matador, résilie le bail TensorWave",
       "region": "Amérique du Nord",
@@ -220,15 +247,6 @@
       "investors": "n.c."
     },
     {
-      "category": "legislation",
-      "title": "États-Unis : la représentante Maxine Dexter (Oregon) dépose au Congrès le « Protecting Our Public Lands from Data Centers Act » (H.R. 11002), interdiction fédérale sur les terres publiques",
-      "region": "Amérique du Nord",
-      "date": "2026-11-11",
-      "summary": "La représentante démocrate de l'Oregon Maxine Dexter a déposé le 11 novembre le H.R. 11002, qui interdirait le développement, la vente ou le transfert de terres fédérales gérées par le Department of the Interior et le Forest Service à des fins de data centers à l'échelle nationale ; le texte, co-porté par 13 élus démocrates dont Alexandria Ocasio-Cortez, cite au moins 17 campus proposés sur des terres publiques dans six États de l'Ouest, dont un projet de 106 acres près de Hermiston (Oregon) — un texte distinct d'une proposition similaire déposée en juillet par la représentante Rashida Tlaib.",
-      "source": "Nextgov / Baxtel / TechRadar Pro",
-      "url": "https://www.nextgov.com/policy/2026/11/tech-bills-week-no-data-centers-public-lands-creating-va-office-innovation-and-more/417230/"
-    },
-    {
       "category": "land",
       "title": "États-Unis (North Slope, Alaska) : l'État approuve un bail foncier de 50 ans pour le campus data center hors réseau de STAK Energy, jusqu'à 3 GW au gaz",
       "region": "Amérique du Nord",
@@ -265,19 +283,6 @@
     },
     {
       "category": "power",
-      "title": "Malaisie (Sarawak + péninsule) : SoftBank, Grab et PETROS signent un accord de développement conjoint visant 5 GW de capacité IA, 1,85 Md$ de capital d'amorçage annoncé",
-      "region": "Asie",
-      "date": "2026-11-09",
-      "summary": "SoftBank, Grab et la société pétrolière publique sarawakienne PETROS ont signé le 9 novembre un Joint Development Agreement visant 5 GW de capacité data center IA à Sarawak et en Malaisie péninsulaire, avec un capital d'amorçage annoncé de 1 Md$ pour le volet Sarawak (800 M$ SoftBank, 100 M$ Grab, 100 M$ PETROS) et 850 M$ proposés pour le volet péninsulaire ; le déploiement se fera par étapes selon la finalisation d'accords définitifs, sans site précis encore identifié. Un signal de l'extension de la course au foncier+énergie vers l'Asie du Sud-Est, portée par les ressources énergétiques locales (PETROS).",
-      "source": "Grab Holdings (SEC Form 6-K) / DevelopingTelecoms",
-      "url": "https://developingtelecoms.com/telecom-technology/data-centres-networks/21111-softbank-grab-and-petros-invest-us-1b-in-sarawak-ai-infrastructure-project.html",
-      "mw": 5000,
-      "inv": 1850,
-      "owners": "n.c.",
-      "investors": "SoftBank · Grab · PETROS"
-    },
-    {
-      "category": "power",
       "title": "Norvège : Statnett suspend toute nouvelle réservation de capacité réseau pour les data centers jusqu'au 1er août 2027",
       "region": "Europe",
       "date": "2026-11-09",
@@ -299,15 +304,6 @@
       "inv": 3400
     },
     {
-      "category": "legislation",
-      "title": "Europe (France incluse) : la campagne « Stop Dirty Data Centres » appelle à un moratoire sur les nouveaux data centers dans 15 pays européens",
-      "region": "Europe",
-      "date": "2026-11-07",
-      "summary": "Une campagne européenne coordonnée « Stop Dirty Data Centres », réunissant plus de 100 organisations environnementales et communautaires dans 15 pays (dont France Nature Environnement pour la France), a organisé des mobilisations les 6 et 7 novembre pour réclamer un moratoire temporaire sur les nouveaux projets de data centers, le temps de fixer des règles plus strictes sur l'énergie, l'eau et l'usage des sols — un signal de la montée en puissance de la contestation civile à l'échelle européenne, en écho aux mobilisations déjà actives en France (Fouju, Marseille) et aux États-Unis.",
-      "source": "Tech Insider / France Nature Environnement",
-      "url": "https://tech-insider.org/fr/moratoire-data-centers-ong-stop-dirty-data-centres-2026/"
-    },
-    {
       "category": "land",
       "title": "États-Unis (comté de Laramie, Wyoming) : Google finalise le rachat du site Crusoe à Cheyenne et confirme un campus à 17 Md$ (« Project Tembo », 2,7 GW)",
       "region": "Amérique du Nord",
@@ -324,23 +320,6 @@
       "poweredLand": true,
       "owners": "Google (Jupiter Star Holdings LLC)",
       "investors": "n.c. (Crusoe, développeur sortant du site)"
-    },
-    {
-      "category": "land",
-      "title": "États-Unis (Cochise County, Arizona) : SpaceX confirmé lors d'une réunion publique comme porteur du campus data center de 6 GW adossé à l'AEPCO ; audience publique fixée au 9 décembre",
-      "region": "Amérique du Nord",
-      "date": "2026-11-05",
-      "summary": "Lors d'une réunion communautaire tenue début novembre à Cochise, SpaceX aurait été confirmé comme à l'origine du projet de campus data center de 6 GW porté par Tombstone Resources LLC sur un terrain à racheter à la coopérative électrique AEPCO (centrale Apache Generating Station) ; la presse locale reste toutefois partagée, certains relevant que les documents déposés auprès du comté ne nomment ni SpaceX ni Elon Musk. La Commission de planification et de zonage de Cochise County tiendra une audience publique le 9 décembre à Bisbee, étape clé avant toute approbation.",
-      "source": "AZFamily / Cochise Regional News / DataCenterDynamics / Tucson.com",
-      "url": "https://www.datacenterdynamics.com/en/news/spacexai-data-center-arizona-cochise-county-elon-musk/",
-      "mw": 6000,
-      "coords": [
-        32.098,
-        -109.89
-      ],
-      "poweredLand": true,
-      "owners": "Tombstone Resources LLC (lien SpaceX rapporté localement, non confirmé officiellement) · AEPCO (vendeur/fournisseur d'électricité)",
-      "investors": "n.c."
     },
     {
       "category": "market",
@@ -441,18 +420,6 @@
       "investors": "n.c."
     },
     {
-      "category": "competition",
-      "title": "Afrique du Sud : Digital Realty renforce sa participation dans Teraco à hauteur de 688 M$, consolidation du principal marché de data centers africain",
-      "region": "Afrique",
-      "date": "2026-11-03",
-      "summary": "Digital Realty a annoncé le 3 novembre l'acquisition d'une participation additionnelle d'environ 16% dans l'opérateur sud-africain Teraco pour environ 688 M$, renforçant son contrôle sur le principal marché de data centers du continent africain — un signal de la poursuite de la consolidation actionnariale sur des plateformes déjà établies plutôt que sur l'acquisition de foncier neuf.",
-      "source": "W.Media",
-      "url": "https://w.media/digital-realty-deepens-teraco-ownership-in-us-688-million-deal/",
-      "inv": 688,
-      "owners": "Teraco",
-      "investors": "Digital Realty (participation additionnelle ~16%)"
-    },
-    {
       "category": "land",
       "title": "États-Unis (comté de Powhatan, Virginie) : une entité liée à Vantage Data Centers finalise l'achat de 180 acres pour un campus data center d'environ 3 Md$",
       "region": "Amérique du Nord",
@@ -543,13 +510,18 @@
       "investors": "MGX · Bpifrance · NVIDIA"
     },
     {
-      "category": "legislation",
-      "title": "Espagne : le décret sur les data centers franchit l'étape du Conseil d'État, avec des exigences assouplies (seuil relevé à 10 MW) avant les élections du 29 novembre",
-      "region": "Europe",
-      "date": "2026-11",
-      "summary": "Selon Ara (novembre), le projet de décret espagnol sur les data centers, transmis au Conseil d'État le 26 octobre en procédure d'urgence, a été révisé pour relever le seuil d'application de 1 à 10 MW et étendre de 18 à 36 mois l'âge maximal des installations renouvelables éligibles ; le texte introduirait aussi une dérogation sur les exigences d'efficacité hydrique pour des sites stratégiques comme le projet de gigafactory IA de Móra la Nova, suscitant la critique d'ONG environnementales qui redoutaient déjà un assouplissement, avant une adoption visée avant les élections générales du 29 novembre. Le secteur (association espagnole des data centers, Amazon, Google, Microsoft, Meta) menace de retirer plus de 60 Md€ d'investissements si l'exigence d'heure par heure de couverture renouvelable à 80% est maintenue en l'état.",
-      "source": "Ara / Baxtel / Cuatrecasas",
-      "url": "https://en.ara.cat/economy/the-data-center-decree-dilutes-the-requirements-for-ai-gigafactories-like-the-one-in-mora-nova_1_5891916.html"
+      "category": "land",
+      "title": "France (Escaudain, Nord) : Data4 confirme son plus grand campus data centers (5 Md€, 700 MW) sur l'ancienne friche sidérurgique Usinor des Soufflantes",
+      "region": "France",
+      "date": "2026-Q2",
+      "summary": "Data4, désigné partenaire exclusif par l'agglomération de La Porte du Hainaut, a confirmé le 12 juin 2026 le lancement de son plus grand campus data centers en France (environ 5 Md€ d'investissement, 700 MW de puissance, quatre data centers, ~2 400 emplois permanents visés), sur l'ancienne friche industrielle sidérurgique Usinor du Parc des Soufflantes à Escaudain (33 à 38 hectares selon les sources, près de Valenciennes), raccordé au réseau RTE, mise en service visée à partir de 2030 — un cas emblématique de reconversion de foncier industriel déjà énergisé dans les Hauts-de-France, marché français jusqu'ici moins exposé que l'Île-de-France ou PACA.",
+      "source": "Data4 (communiqué) / Le Journal des Entreprises / La Gazette France",
+      "url": "https://www.data4group.com/en/?p=35873",
+      "mw": 700,
+      "inv": 5400,
+      "poweredLand": true,
+      "owners": "Data4",
+      "investors": "n.c."
     },
     {
       "category": "power",
