@@ -1,13 +1,27 @@
 {
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-02",
   "keyTakeaways": [
+    "Le foncier public redevient un levier direct de sourcing « powered land » aux États-Unis : le Wyoming s'apprête à fermer 1 700 acres de terres domaniales pour le micro-réseau gaz de 2 GW de Tallgrass près de Cheyenne (vote le 3 décembre), tandis que l'US Army ouvre 9 bases supplémentaires à des baux de 25 ans associant génération électrique privée et data centers — deux signaux convergents d'un État et d'une armée devenant eux-mêmes bailleurs de foncier énergisé, sous contestation citoyenne croissante.",
     "Espagne : le PP remporte les élections générales du 29 novembre (132-134 sièges) sans majorité absolue avec Vox (184-186 sièges, sous le seuil de 176), ouvrant une période d'incertitude politique ; le sort du décret data centers (seuil relevé à 10 MW, dérogation hydrique pour les gigafactories IA), qui conditionne plusieurs dizaines de Md€ de projets fonciers espagnols, reste à confirmer — dossier prioritaire à rouvrir dans les prochains jours.",
-    "Aucune actualité nouvelle identifiée cette semaine sur les trois acteurs spécifiquement surveillés par Noémie malgré des recherches ciblées répétées incluant LinkedIn : Polarise reste sur son annonce du 12 novembre (150 MW en Allemagne sur bâtiments existants) sans nouveau site daté, FDE (La Française de l'Énergie) n'a publié aucune communication liée aux data centers depuis ses résultats annuels (impact de l'incident de sur-couverture gazière), et « Aurora Infra » reste introuvable comme acteur data center distinct d'Aurora Infrastructure (réseaux électriques nordiques, Finlande) ou d'Aurora Energy Research.",
-    "France : le dossier du foncier énergisé continue de s'étoffer avec la confirmation d'un nouveau cas de reconversion de friche industrielle lourde — le campus Data4 d'Escaudain (Nord, 5 Md€, 700 MW, ancienne friche sidérurgique Usinor) — qui vient compléter le pipeline déjà suivi (EDF, Orange/Morrison, Fouju, ÆTHER Strasbourg, Marseille, Châteauroux), tandis que la contestation juridique et citoyenne reste le principal risque d'exécution sur plusieurs de ces dossiers.",
-    "États-Unis : le front réglementaire sur le foncier continue de se durcir à l'échelle des États et collectivités (Washington envisage de supprimer l'exonération fiscale sur la construction neuve de data centers, l'Illinois débat d'une régulation en session de rattrapage), tandis qu'en Arizona la procureure générale demande un report du vote sur le mégaprojet de 6 GW de Cochise County (lié à SpaceX), avec une audience publique désormais confirmée au 9 décembre — un dossier à surveiller de près la semaine prochaine.",
-    "La consolidation du marché se poursuit sur des actifs existants plutôt que sur du foncier neuf (rachat par Saragon/I Squared Capital de trois data centers Cogent pour 35 M$), signe que l'arbitrage foncier brut vs. actifs stabilisés continue de structurer les stratégies d'investissement en fin d'année."
+    "Aucune actualité nouvelle identifiée cette semaine sur les trois acteurs spécifiquement surveillés par Noémie malgré des recherches ciblées répétées incluant LinkedIn : Polarise reste sur son annonce du 12 novembre (150 MW en Allemagne sur bâtiments existants) sans nouveau site daté, FDE (La Française de l'Énergie) n'a publié aucune communication liée aux data centers depuis ses résultats annuels, et « Aurora Infra » reste introuvable comme acteur data center distinct d'Aurora Infrastructure (réseaux électriques nordiques, Finlande) ou d'Aurora Energy Research.",
+    "France : le dossier du foncier énergisé reste stable sans nouveauté datée cette semaine sur le pipeline déjà suivi (EDF, Orange/Morrison, Fouju, ÆTHER Strasbourg, Marseille, Escaudain, Châteauroux), tandis que la contestation juridique et citoyenne demeure le principal risque d'exécution sur plusieurs de ces dossiers.",
+    "États-Unis : le front réglementaire sur le foncier continue de se durcir à l'échelle des États et collectivités (Washington envisage de supprimer l'exonération fiscale sur la construction neuve de data centers, l'Illinois débat d'une régulation en session de rattrapage), tandis qu'en Arizona l'audience publique de Cochise County (lié à SpaceX) reste programmée au 9 décembre — un dossier à surveiller de près la semaine prochaine."
   ],
   "items": [
+    {
+      "category": "land",
+      "title": "États-Unis (Laramie County, Wyoming) : le State Board of Land Commissioners vote le 3 décembre sur la fermeture au public de 1 700 acres de terres domaniales pour le micro-réseau gaz de 2 GW de Tallgrass (« Cheyenne Power Hub II », ~7 Md$)",
+      "region": "Amérique du Nord",
+      "date": "2026-12-01",
+      "summary": "Le Wyoming State Board of Land Commissioners doit voter le 3 décembre sur un bail spécial, recommandé par l'Office of State Lands and Investments, fermant au public environ 1 700 acres de terres domaniales (trust land) au sud de Cheyenne, auparavant louées pour le pâturage, au profit de Jupiter Star Holdings LLC et Cheyenne Power Hub LLC (filiales de Tallgrass Energy) : un micro-réseau gaz d'environ 2 GW (projet évalué à ~7 Md$) alimentant directement des campus data centers, avec un premier terme de 5 ans à partir du 1er janvier 2027 pouvant s'étendre jusqu'à 70 ans ; le dossier suscite une opposition citoyenne croissante (pétition Change.org, sondage de l'Université du Wyoming ne recensant que 30% de soutien aux grands projets data centers IA dans l'État).",
+      "source": "Construction Review Online / Wisevoter / GSM Global News / Buffalo Bulletin",
+      "url": "https://constructionreviewonline.com/cheyenne-power-hub-project-7bn-energy-build-faces-1700-acre-public-land-closure-in-wyoming/",
+      "mw": 2000,
+      "inv": 7000,
+      "poweredLand": true,
+      "owners": "Tallgrass Energy (Jupiter Star Holdings LLC · Cheyenne Power Hub LLC)",
+      "investors": "n.c."
+    },
     {
       "category": "legislation",
       "title": "États-Unis (Washington) : le gouverneur Ferguson annonce qu'il proposera de supprimer l'exonération de taxe sur la construction neuve de data centers",
@@ -58,6 +72,18 @@
       "inv": 35,
       "owners": "Cogent Communications (vendeur)",
       "investors": "Saragon (I Squared Capital)"
+    },
+    {
+      "category": "land",
+      "title": "États-Unis : l'Army lance un appel d'offres ouvrant 9 bases militaires à des baux de 25 ans pour des projets combinant génération électrique privée et data centers",
+      "region": "Amérique du Nord",
+      "date": "2026-11-20",
+      "summary": "L'Army a publié le 20 novembre un nouvel appel d'offres (Strategic Capital Initiatives) proposant des baux d'usage valorisé (« enhanced-use leases ») d'une durée initiale de 25 ans sur neuf installations (dont Fort Bragg, Fort Hood, Joint Base Lewis-McChord, Fort McCoy, Fort Rucker, Blue Grass Army Depot, Pine Bluff Arsenal, Sierra Army Depot et Tooele Army Depot selon les listes rapportées) pour des projets de génération électrique commerciale, avec un volet data center optionnel mais privilégié (les propositions de data center seul sont exclues) ; la puissance proposée doit pouvoir sécuriser l'alimentation de la base en moins d'une heure en cas de coupure et la maintenir au moins 14 jours. Réponses attendues au 18 janvier 2027, aucun bail n'a encore été attribué.",
+      "source": "Holland & Knight / InsideDefense / Lexology",
+      "url": "https://www.hklaw.com/en/insights/publications/2026/11/armys-new-sci-rfp-invites-power-data-center-lease-proposals",
+      "poweredLand": true,
+      "owners": "n.c. (US Army, 9 sites)",
+      "investors": "n.c."
     },
     {
       "category": "construction",
@@ -421,24 +447,6 @@
     },
     {
       "category": "land",
-      "title": "États-Unis (comté de Powhatan, Virginie) : une entité liée à Vantage Data Centers finalise l'achat de 180 acres pour un campus data center d'environ 3 Md$",
-      "region": "Amérique du Nord",
-      "date": "2026-11-02",
-      "summary": "Powhatan Technology Park LLC, une entité liée à Vantage Data Centers, a finalisé le 21 octobre l'acquisition de deux parcelles (environ 120 et 60 acres, 180 acres au total) à une quinzaine de kilomètres à l'ouest de Richmond pour environ 9,4 M$, en vue d'un campus pouvant compter jusqu'à quatre bâtiments (environ 2 millions de pieds carrés, jusqu'à 365 MW selon certaines estimations) valorisé à environ 3 Md$ ; le site, déjà rezoné, est desservi par plusieurs lignes de transport électrique existantes à proximité, mais aucun site plan n'a encore été déposé et l'identité du locataire final n'est pas communiquée.",
-      "source": "RichmondBizSense / Construction Review Online / ConnectCRE",
-      "url": "https://richmondbizsense.com/2026/11/02/land-slated-for-powhatan-tech-park-data-center-campus-sells-for-nearly-10m/",
-      "mw": 365,
-      "inv": 3000,
-      "coords": [
-        37.554,
-        -77.922
-      ],
-      "poweredLand": true,
-      "owners": "Vantage Data Centers (Powhatan Technology Park LLC) · Province Group (développeur)",
-      "investors": "n.c."
-    },
-    {
-      "category": "land",
       "title": "France (Étrechet, Châteauroux Métropole, Indre) : la concertation préalable sur le projet de data centers de Google/RTE s'ouvre le 2 novembre, jusqu'au 10 janvier 2027",
       "region": "France",
       "date": "2026-11-02",
@@ -522,22 +530,6 @@
       "poweredLand": true,
       "owners": "Data4",
       "investors": "n.c."
-    },
-    {
-      "category": "power",
-      "title": "France (Châteauroux, Indre) : ENGIE et Google envisageraient un partenariat énergétique pour le projet de data centers de la ZAC d'Ozans",
-      "region": "France",
-      "date": "2026-11",
-      "summary": "Selon la presse financière, ENGIE pourrait devenir fournisseur d'énergie et partenaire de gestion énergétique (renouvelables, stockage, valorisation de chaleur fatale) du projet de campus Google/RTE de la ZAC d'Ozans (195 ha, Étrechet/Châteauroux Métropole), sous réserve d'accords définitifs et de l'issue de la concertation CNDP en cours jusqu'au 10 janvier 2027 — un développement qui confirme la structuration progressive du volet énergie de ce dossier déjà suivi, sans MW ni montant officiellement chiffrés à ce stade.",
-      "source": "Fortuneo Bourse / CryptoBriefing / Les Énergies Renouvelables",
-      "url": "https://bourse.fortuneo.fr/actualites/engie-et-google-envisagent-un-partenariat-a-chateauroux-2423584",
-      "coords": [
-        46.76,
-        1.72
-      ],
-      "poweredLand": true,
-      "owners": "Google (Tricolore Computing) · RTE",
-      "investors": "ENGIE (partenaire énergie envisagé, accord non définitif)"
     },
     {
       "category": "market",
