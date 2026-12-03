@@ -1,13 +1,27 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "keyTakeaways": [
-    "Le foncier public redevient un levier direct de sourcing « powered land » aux États-Unis : le Wyoming s'apprête à fermer 1 700 acres de terres domaniales pour le micro-réseau gaz de 2 GW de Tallgrass près de Cheyenne (vote le 3 décembre), tandis que l'US Army ouvre 9 bases supplémentaires à des baux de 25 ans associant génération électrique privée et data centers — deux signaux convergents d'un État et d'une armée devenant eux-mêmes bailleurs de foncier énergisé, sous contestation citoyenne croissante.",
-    "Espagne : le PP remporte les élections générales du 29 novembre (132-134 sièges) sans majorité absolue avec Vox (184-186 sièges, sous le seuil de 176), ouvrant une période d'incertitude politique ; le sort du décret data centers (seuil relevé à 10 MW, dérogation hydrique pour les gigafactories IA), qui conditionne plusieurs dizaines de Md€ de projets fonciers espagnols, reste à confirmer — dossier prioritaire à rouvrir dans les prochains jours.",
-    "Aucune actualité nouvelle identifiée cette semaine sur les trois acteurs spécifiquement surveillés par Noémie malgré des recherches ciblées répétées incluant LinkedIn : Polarise reste sur son annonce du 12 novembre (150 MW en Allemagne sur bâtiments existants) sans nouveau site daté, FDE (La Française de l'Énergie) n'a publié aucune communication liée aux data centers depuis ses résultats annuels, et « Aurora Infra » reste introuvable comme acteur data center distinct d'Aurora Infrastructure (réseaux électriques nordiques, Finlande) ou d'Aurora Energy Research.",
-    "France : le dossier du foncier énergisé reste stable sans nouveauté datée cette semaine sur le pipeline déjà suivi (EDF, Orange/Morrison, Fouju, ÆTHER Strasbourg, Marseille, Escaudain, Châteauroux), tandis que la contestation juridique et citoyenne demeure le principal risque d'exécution sur plusieurs de ces dossiers.",
-    "États-Unis : le front réglementaire sur le foncier continue de se durcir à l'échelle des États et collectivités (Washington envisage de supprimer l'exonération fiscale sur la construction neuve de data centers, l'Illinois débat d'une régulation en session de rattrapage), tandis qu'en Arizona l'audience publique de Cochise County (lié à SpaceX) reste programmée au 9 décembre — un dossier à surveiller de près la semaine prochaine."
+    "Le modèle « powered land » du pont vers le réseau se banalise aux États-Unis : Vistra, Diamondback Energy et Helix Digital Infrastructure (adossé à Nvidia et KKR) ont lancé le 2 décembre une coentreprise de 2,3 Md$ livrant 486 MW de génération gaz+batteries sur 2 000 acres du ranch Diamondback près de Midland (Texas), avant tout raccordement réseau — un nouveau cas d'école de foncier agricole/énergétique transformé en actif data center par un trio foncier+énergéticien+capital IA, à rapprocher du campus de Valar Atomics (640 acres de terres domaniales de l'Utah) approuvé le 12 novembre dans le Carbon County.",
+    "Espagne : le décret data centers a bien été approuvé en Conseil des ministres le 20 novembre, quelques jours avant les élections — seuil resserré à 10 MW, 80% de renouvelables additionnelles exigés, label hydrique européen et possibilité de délestage sans compensation maintenue malgré l'opposition du secteur (risque évoqué sur plus de 60 Md€ d'investissements). Son application concrète reste toutefois suspendue à la formation du gouvernement post-électoral, toujours incertaine à ce stade.",
+    "Le front fiscal et réglementaire américain continue de se durcir au niveau local autour des très gros projets : le comté de Cameron (Texas) a rejeté le 17 novembre l'abattement fiscal demandé par SpaceX pour son data center de 24 Md$ à Starbase, tandis que le Wyoming State Board of Land Commissioners doit voter aujourd'hui (3 décembre) sur la fermeture au public de 1 700 acres de terres domaniales pour le micro-réseau gaz de 2 GW de Tallgrass près de Cheyenne — deux dossiers à rapprocher de l'audience Cochise County (Arizona, lié à SpaceX) maintenue au 9 décembre malgré la demande de report de la procureure générale.",
+    "Aucune actualité nouvelle datée identifiée cette semaine sur les trois acteurs spécifiquement surveillés par Noémie malgré des recherches ciblées répétées incluant LinkedIn : Polarise reste sur son annonce du 12 novembre (150 MW en Allemagne sur bâtiments existants), La Française de l'Énergie (FDE) n'a publié aucune communication liée aux data centers, et « Aurora Infra » reste introuvable comme acteur distinct d'Aurora Infrastructure (réseaux électriques nordiques, Finlande).",
+    "France : le dossier du foncier énergisé reste stable sans nouveauté datée cette semaine sur le pipeline déjà suivi (EDF, Orange/Morrison, Fouju, ÆTHER Strasbourg, Marseille, Escaudain, Châteauroux) ; la contestation juridique et citoyenne demeure le principal risque d'exécution sur plusieurs de ces dossiers, à rouvrir dès qu'une échéance (recours, concertation) produit un développement concret."
   ],
   "items": [
+    {
+      "category": "power",
+      "title": "États-Unis (Bryant Ranch, près de Midland, Texas) : Vistra, Diamondback Energy et Helix Digital Infrastructure lancent une coentreprise de 2,3 Md$ pour un « pont vers le réseau » de 486 MW sur un campus data center IA",
+      "region": "Amérique du Nord",
+      "date": "2026-12-02",
+      "summary": "Vistra, Diamondback Energy et Helix Digital Infrastructure ont annoncé le 2 décembre une coentreprise visant à investir environ 2,3 Md$ dans une première phase de génération modulaire au gaz avec stockage par batteries (486 MW), livrée avant tout raccordement réseau (sous réserve d'approbation ERCOT), sur le campus data center de Bryant Ranch près de Midland (Texas) ; Diamondback apporte environ 2 000 acres de foncier, le gaz et l'eau recyclée sur son ranch de 30 000 acres, Vistra construit et exploite les centrales, et Helix (adossé à Nvidia, KKR et Kuwait Investment Authority) apporte l'infrastructure data center et le capital. Un laboratoire IA non identifié a signé un contrat d'achat d'électricité de 15 ans pour la phase 1 (mise en service visée T4 2027), un raccordement réseau additionnel de 800 MW étant envisagé début 2029 ; un cadre d'extension est prévu sur l'ensemble du ranch.",
+      "source": "PR Newswire / DataCenterDynamics / Reuters (via BOE Report)",
+      "url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/",
+      "mw": 486,
+      "inv": 2300,
+      "poweredLand": true,
+      "owners": "Diamondback Energy (foncier/gaz/eau, ranch de 30 000 acres)",
+      "investors": "Vistra (centrales) · Helix Digital Infrastructure (Nvidia · KKR · Kuwait Investment Authority)"
+    },
     {
       "category": "land",
       "title": "États-Unis (Laramie County, Wyoming) : le State Board of Land Commissioners vote le 3 décembre sur la fermeture au public de 1 700 acres de terres domaniales pour le micro-réseau gaz de 2 GW de Tallgrass (« Cheyenne Power Hub II », ~7 Md$)",
@@ -84,6 +98,15 @@
       "poweredLand": true,
       "owners": "n.c. (US Army, 9 sites)",
       "investors": "n.c."
+    },
+    {
+      "category": "legislation",
+      "title": "Espagne : le Conseil des ministres approuve le décret royal sur les data centers (80% de renouvelables additionnelles, seuil à 10 MW, label hydrique européen, souveraineté des données), quelques jours avant les élections",
+      "region": "Europe",
+      "date": "2026-11-20",
+      "summary": "Le gouvernement espagnol a approuvé le 20 novembre le décret royal encadrant les data centers : obligation de couvrir au moins 80% de la consommation électrique par de nouvelles capacités renouvelables (avec corrélation horaire et critères d'additionnalité, exigence levée si le mix électrique national dépasse 90% de renouvelables), seuil d'application resserré à 10 MW (contre 1 MW dans le projet initial), respect du label européen d'efficacité hydrique le plus élevé, obligation de conservation des données sensibles dans l'Espace économique européen, et maintien d'un pouvoir de délestage sans compensation financière dans certaines circonstances — disposition la plus contestée par le secteur, qui évoque un risque sur plus de 60 Md€ d'investissements prévus d'ici 2030. Le texte attend sa publication au BOE pour entrer en vigueur ; son application pratique dépend désormais de la formation du gouvernement issu des élections du 29 novembre.",
+      "source": "DataCenterDynamics / Euronews / Ara",
+      "url": "https://www.datacenterdynamics.com/en/news/spain-approves-decree-on-data-centers-to-curb-electricity-costs/"
     },
     {
       "category": "construction",
@@ -174,15 +197,20 @@
       "investors": "Blackstone Digital Infrastructure Trust (75,1%)"
     },
     {
-      "category": "construction",
-      "title": "États-Unis (Spartanburg County, Caroline du Sud) : le conseil départemental approuve en 3e lecture trois accords de développement data center (~5,5 Md$ cumulés), trois autres avancent en 1ère lecture",
+      "category": "legislation",
+      "title": "États-Unis (Cameron County, Texas) : les commissaires du comté rejettent (3-2) la demande d'abattement fiscal de SpaceX pour son data center de 24 Md$ à Starbase",
       "region": "Amérique du Nord",
       "date": "2026-11-17",
-      "summary": "Le conseil du comté de Spartanburg (Caroline du Sud) a approuvé en lecture finale, le 17-18 novembre, trois accords de développement data center représentant un investissement cumulé revendiqué d'environ 5,5 Md$ ; trois projets additionnels portés par AIB sur le Tyger River Industrial Park ont par ailleurs été votés à l'unanimité en première lecture. La puissance (MW) exacte de chaque projet n'est pas confirmée par la source — un marché secondaire sud-est américain qui continue de monter en puissance hors Virginie/Texas.",
-      "source": "Blackridge Research",
-      "url": "https://www.blackridgeresearch.com/news-releases/spartanburg-county-council-approves-three-data-center-agreements-in-the-us",
-      "inv": 5500,
-      "owners": "n.c.",
+      "summary": "Les commissaires du comté de Cameron (Texas) ont voté le 17 novembre, par 3 voix contre 2, le rejet de la demande de SpaceX d'un abattement de taxe foncière de 10 ans à 100% pour son data center et sa centrale électrique au gaz de 24 Md$ près de Starbase (site de ~444 acres, port de Brownsville), empêchant la tenue d'une audience publique sur ce dossier ; SpaceX a averti qu'en l'absence d'abattement, elle pourrait rediriger ses investissements actuels ou futurs vers d'autres sites. Le projet lui-même se poursuit (la TCEQ avait délivré un permis air la veille du vote), et le site, annexé par la ville de Starbase, échappe par ailleurs au moratoire de 90 jours sur les data centers adopté par Brownsville le 4 novembre.",
+      "source": "DataCenterDynamics / Newsweek / wccftech",
+      "url": "https://datacenterdynamics.com/en/news/cameron-county-commissioners-reject-spacex-tax-break-request-for-24bn-texas-data-center",
+      "inv": 24000,
+      "coords": [
+        25.997,
+        -97.157
+      ],
+      "poweredLand": true,
+      "owners": "SpaceX (non confirmé officiellement)",
       "investors": "n.c."
     },
     {
@@ -274,6 +302,18 @@
     },
     {
       "category": "land",
+      "title": "États-Unis (Carbon County, Utah) : la commission de planification approuve le permis d'usage conditionnel du « Raceway Energy Campus » de Valar Atomics (640 acres de terres domaniales, centrale gaz puis jusqu'à 120 petits réacteurs nucléaires, data centers)",
+      "region": "Amérique du Nord",
+      "date": "2026-11-12",
+      "summary": "La commission de planification du comté de Carbon (Utah) a approuvé le 12 novembre, sans audience publique obligatoire selon l'avocat du comté, le permis d'usage conditionnel du « Raceway Energy Campus » porté par la start-up Valar Atomics : un campus de 640 acres sur des terres domaniales (Utah Trust Lands Administration, bail pouvant aller jusqu'à 100 ans) combinant une centrale au gaz naturel (apparue tardivement dans le dossier selon un sénateur local) pour alimenter dans un premier temps des bâtiments de fabrication, de laboratoires et de data centers, avant la construction visée de 40 à 120 petits réacteurs modulaires. Le projet s'inscrit dans une série de dossiers data centers contestés localement dans le comté, après une pétition antérieure de riverains pour un moratorium sur les grands projets énergétiques.",
+      "source": "Salt Lake Tribune / KPCW / Canary Media / BizPacReview",
+      "url": "https://www.sltrib.com/news/environment/2026/11/13/carbon-county-approves-permit/",
+      "poweredLand": true,
+      "owners": "Utah Trust Lands Administration (foncier) · Valar Atomics (développeur)",
+      "investors": "n.c."
+    },
+    {
+      "category": "land",
       "title": "États-Unis (North Slope, Alaska) : l'État approuve un bail foncier de 50 ans pour le campus data center hors réseau de STAK Energy, jusqu'à 3 GW au gaz",
       "region": "Amérique du Nord",
       "date": "2026-11-10",
@@ -289,23 +329,6 @@
       "poweredLand": true,
       "owners": "État de l'Alaska (foncier) · STAK Energy Corp (bail)",
       "investors": "n.c. (locataire final non nommé ; accord gazier ExxonMobil Alaska Production)"
-    },
-    {
-      "category": "land",
-      "title": "États-Unis (Jay, Maine) : le projet de data center sur l'ancienne papeterie Androscoggin Mill reprend son chemin administratif, accord avec Sentinel pas encore finalisé",
-      "region": "Amérique du Nord",
-      "date": "2026-11-10",
-      "summary": "Selon le Portland Press Herald (10 novembre), le propriétaire du site JGT2 Redevelopment LLC poursuit les démarches de permis environnemental d'État et des discussions renouvelées avec Sentinel Data Centers pour un projet de data center (environ 550 M$) sur l'ancienne papeterie Androscoggin Mill à Jay, après la mise en pause du projet en juin ; aucun accord définitif n'est encore conclu. Le site, fermé depuis une explosion en 2023 et racheté par JGT2 fin 2023, dispose d'une allocation électrique déjà existante auprès de Central Maine Power, ce qui en fait un cas emblématique de foncier industriel pré-énergisé à reconvertir.",
-      "source": "Portland Press Herald",
-      "url": "https://www.pressherald.com/2026/11/10/planning-for-jay-data-center-moves-forward-but-deal-not-yet-final-2/",
-      "inv": 550,
-      "coords": [
-        44.517,
-        -70.207
-      ],
-      "poweredLand": true,
-      "owners": "JGT2 Redevelopment LLC",
-      "investors": "Sentinel Data Centers (discussions renouvelées, non finalisé)"
     },
     {
       "category": "power",
@@ -428,37 +451,36 @@
       "investors": "Anthropic (locataire)"
     },
     {
-      "category": "land",
-      "title": "États-Unis (Yadkin County, Caroline du Nord) : WhiteFiber (Enovum) finalise le rachat de deux friches industrielles de 120 acres pour un campus de 60 MW extensible à ~200 MW",
-      "region": "Amérique du Nord",
-      "date": "2026-11-03",
-      "summary": "WhiteFiber, via sa filiale Enovum Data Centers, a finalisé le 3 novembre l'acquisition pour 60 M$ de deux anciens sites industriels Unifi Manufacturing à Yadkinville (comté de Yadkin, Caroline du Nord, environ 120 acres cumulés, ~500 000 pieds carrés d'entrepôts existants), destinés à devenir les campus NC-2 et NC-3 ; la capacité initiale brute visée est d'environ 60 MW, avec un potentiel d'extension jusqu'à environ 200 MW sous réserve de la capacité réseau disponible, mise en service visée T3 2027 — un exemple de reconversion industrielle mi-échelle plus rapide à monter qu'un méga-campus gigawatt.",
-      "source": "WUNC / Panabee / WhiteFiber (communiqué)",
-      "url": "https://www.panabee.com/news/whitefiber-expands-ai-infrastructure-with-60-million-north-carolina-site-acquisition",
-      "mw": 60,
-      "inv": 60,
-      "coords": [
-        36.1327,
-        -80.6578
-      ],
-      "poweredLand": true,
-      "owners": "WhiteFiber (Enovum Data Centers)",
-      "investors": "n.c."
+      "category": "market",
+      "title": "France (Île-de-France) : l'Institut Paris Région anticipe une puissance data centers multipliée par 6 à 8 d'ici 2040, l'énergie devient le critère clé d'implantation",
+      "region": "France",
+      "date": "2026-11",
+      "summary": "Une note rapide de l'Institut Paris Région publiée en novembre projette une hausse de la puissance installée des data centers franciliens d'environ 1 GW en 2025 à 6,5-8 GW en 2040, et une consommation passant de 1,7 TWh (2022) à environ 8,2 TWh en 2035 ; l'institut souligne que les data centers n'utilisent en moyenne que 20 à 40% de la puissance à laquelle ils sont raccordés et que la disponibilité du raccordement électrique devient le critère décisif d'implantation, RTE recensant fin 2025 environ 640 MW déjà raccordés sur 6 sites et près de 8 GW de raccordements en cours sur une cinquantaine de sites en Île-de-France.",
+      "source": "Institut Paris Région / Banque des Territoires / Les Énergies Renouvelables",
+      "url": "https://www.banquedesterritoires.fr/linstitut-paris-region-alerte-sur-lexplosion-des-besoins-electriques-des-datacenters-franciliens"
+    },
+    {
+      "category": "market",
+      "title": "Monde : les dépenses d'investissement 2026 des hyperscalers (Alphabet, Amazon, Microsoft, Meta) convergeraient vers 700-725 Md$, portées par la course aux data centers IA",
+      "region": "Monde",
+      "date": "2026-11",
+      "summary": "Les publications de résultats trimestriels d'Alphabet, Amazon, Microsoft et Meta pour l'exercice 2026 convergent vers un total cumulé de capex proche de 700 à 725 Md$ pour l'année, en forte hausse par rapport aux prévisions de début d'année (environ 600 Md$) ; Meta a relevé sa guidance à 125-145 Md$, Alphabet à 195-205 Md$ et Microsoft table sur environ 190 Md$, l'essentiel de ces montants étant absorbé par la construction de data centers et l'acquisition de foncier et de puissance associée — un contexte macro qui continue de tirer la demande mondiale de foncier énergisé.",
+      "source": "Yahoo Finance / Data Center Knowledge / LPL Research",
+      "url": "https://www.datacenterknowledge.com/data-center-construction/hyperscalers-say-ai-race-has-entered-a-new-phase",
+      "inv": 712500
     },
     {
       "category": "land",
-      "title": "France (Étrechet, Châteauroux Métropole, Indre) : la concertation préalable sur le projet de data centers de Google/RTE s'ouvre le 2 novembre, jusqu'au 10 janvier 2027",
+      "title": "France (Escaudain, Nord) : Data4 confirme son plus grand campus data centers (5 Md€, 700 MW) sur l'ancienne friche sidérurgique Usinor des Soufflantes",
       "region": "France",
-      "date": "2026-11-02",
-      "summary": "La concertation préalable sous l'égide de la Commission nationale du débat public (CNDP), maîtres d'ouvrage Google et RTE, s'est ouverte le 2 novembre et se poursuivra jusqu'au 10 janvier 2027, sur le projet de 8 à 10 bâtiments de data centers (environ 195 hectares, ZAC d'Ozans) dont la puissance électrique reste non chiffrée officiellement (estimations divergentes jusqu'à 500 MW selon la presse) ; le projet reste très contesté localement, après la démission en septembre de la maire d'Étrechet et de plusieurs élus, et malgré une pétition ayant dépassé 18 000 signatures.",
-      "source": "CNDP / Next.ink / Blog du Modérateur",
-      "url": "https://www.debatpublic.fr/sites/default/files/2026-04/DECISION_2026_37_CENTRE%20DE%20DONNEES%20GOOGLE%20RTE_1%20Sign%C3%A9%20MP.pdf",
-      "coords": [
-        46.76,
-        1.72
-      ],
+      "date": "2026-Q2",
+      "summary": "Data4, désigné partenaire exclusif par l'agglomération de La Porte du Hainaut, a confirmé le 12 juin 2026 le lancement de son plus grand campus data centers en France (environ 5 Md€ d'investissement, 700 MW de puissance, quatre data centers, ~2 400 emplois permanents visés), sur l'ancienne friche industrielle sidérurgique Usinor du Parc des Soufflantes à Escaudain (33 à 38 hectares selon les sources, près de Valenciennes), raccordé au réseau RTE, mise en service visée à partir de 2030 — un cas emblématique de reconversion de foncier industriel déjà énergisé dans les Hauts-de-France, marché français jusqu'ici moins exposé que l'Île-de-France ou PACA.",
+      "source": "Data4 (communiqué) / Le Journal des Entreprises / La Gazette France",
+      "url": "https://www.data4group.com/en/?p=35873",
+      "mw": 700,
+      "inv": 5400,
       "poweredLand": true,
-      "owners": "Google (Tricolore Computing) · RTE",
+      "owners": "Data4",
       "investors": "n.c."
     },
     {
@@ -516,39 +538,6 @@
       "inv": 54000,
       "owners": "MGX (70%) · Bpifrance (25%) · NVIDIA (4%) · Mistral AI (1%)",
       "investors": "MGX · Bpifrance · NVIDIA"
-    },
-    {
-      "category": "land",
-      "title": "France (Escaudain, Nord) : Data4 confirme son plus grand campus data centers (5 Md€, 700 MW) sur l'ancienne friche sidérurgique Usinor des Soufflantes",
-      "region": "France",
-      "date": "2026-Q2",
-      "summary": "Data4, désigné partenaire exclusif par l'agglomération de La Porte du Hainaut, a confirmé le 12 juin 2026 le lancement de son plus grand campus data centers en France (environ 5 Md€ d'investissement, 700 MW de puissance, quatre data centers, ~2 400 emplois permanents visés), sur l'ancienne friche industrielle sidérurgique Usinor du Parc des Soufflantes à Escaudain (33 à 38 hectares selon les sources, près de Valenciennes), raccordé au réseau RTE, mise en service visée à partir de 2030 — un cas emblématique de reconversion de foncier industriel déjà énergisé dans les Hauts-de-France, marché français jusqu'ici moins exposé que l'Île-de-France ou PACA.",
-      "source": "Data4 (communiqué) / Le Journal des Entreprises / La Gazette France",
-      "url": "https://www.data4group.com/en/?p=35873",
-      "mw": 700,
-      "inv": 5400,
-      "poweredLand": true,
-      "owners": "Data4",
-      "investors": "n.c."
-    },
-    {
-      "category": "market",
-      "title": "France (Île-de-France) : l'Institut Paris Région anticipe une puissance data centers multipliée par 6 à 8 d'ici 2040, l'énergie devient le critère clé d'implantation",
-      "region": "France",
-      "date": "2026-11",
-      "summary": "Une note rapide de l'Institut Paris Région publiée en novembre projette une hausse de la puissance installée des data centers franciliens d'environ 1 GW en 2025 à 6,5-8 GW en 2040, et une consommation passant de 1,7 TWh (2022) à environ 8,2 TWh en 2035 ; l'institut souligne que les data centers n'utilisent en moyenne que 20 à 40% de la puissance à laquelle ils sont raccordés et que la disponibilité du raccordement électrique devient le critère décisif d'implantation, RTE recensant fin 2025 environ 640 MW déjà raccordés sur 6 sites et près de 8 GW de raccordements en cours sur une cinquantaine de sites en Île-de-France.",
-      "source": "Institut Paris Région / Banque des Territoires / Les Énergies Renouvelables",
-      "url": "https://www.banquedesterritoires.fr/linstitut-paris-region-alerte-sur-lexplosion-des-besoins-electriques-des-datacenters-franciliens"
-    },
-    {
-      "category": "market",
-      "title": "Monde : les dépenses d'investissement 2026 des hyperscalers (Alphabet, Amazon, Microsoft, Meta) convergeraient vers 700-725 Md$, portées par la course aux data centers IA",
-      "region": "Monde",
-      "date": "2026-11",
-      "summary": "Les publications de résultats trimestriels d'Alphabet, Amazon, Microsoft et Meta pour l'exercice 2026 convergent vers un total cumulé de capex proche de 700 à 725 Md$ pour l'année, en forte hausse par rapport aux prévisions de début d'année (environ 600 Md$) ; Meta a relevé sa guidance à 125-145 Md$, Alphabet à 195-205 Md$ et Microsoft table sur environ 190 Md$, l'essentiel de ces montants étant absorbé par la construction de data centers et l'acquisition de foncier et de puissance associée — un contexte macro qui continue de tirer la demande mondiale de foncier énergisé.",
-      "source": "Yahoo Finance / Data Center Knowledge / LPL Research",
-      "url": "https://www.datacenterknowledge.com/data-center-construction/hyperscalers-say-ai-race-has-entered-a-new-phase",
-      "inv": 712500
     }
   ]
 }
