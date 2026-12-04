@@ -1,13 +1,30 @@
 {
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-04",
   "keyTakeaways": [
-    "Le modèle « powered land » du pont vers le réseau se banalise aux États-Unis : Vistra, Diamondback Energy et Helix Digital Infrastructure (adossé à Nvidia et KKR) ont lancé le 2 décembre une coentreprise de 2,3 Md$ livrant 486 MW de génération gaz+batteries sur 2 000 acres du ranch Diamondback près de Midland (Texas), avant tout raccordement réseau — un nouveau cas d'école de foncier agricole/énergétique transformé en actif data center par un trio foncier+énergéticien+capital IA, à rapprocher du campus de Valar Atomics (640 acres de terres domaniales de l'Utah) approuvé le 12 novembre dans le Carbon County.",
-    "Espagne : le décret data centers a bien été approuvé en Conseil des ministres le 20 novembre, quelques jours avant les élections — seuil resserré à 10 MW, 80% de renouvelables additionnelles exigés, label hydrique européen et possibilité de délestage sans compensation maintenue malgré l'opposition du secteur (risque évoqué sur plus de 60 Md€ d'investissements). Son application concrète reste toutefois suspendue à la formation du gouvernement post-électoral, toujours incertaine à ce stade.",
-    "Le front fiscal et réglementaire américain continue de se durcir au niveau local autour des très gros projets : le comté de Cameron (Texas) a rejeté le 17 novembre l'abattement fiscal demandé par SpaceX pour son data center de 24 Md$ à Starbase, tandis que le Wyoming State Board of Land Commissioners doit voter aujourd'hui (3 décembre) sur la fermeture au public de 1 700 acres de terres domaniales pour le micro-réseau gaz de 2 GW de Tallgrass près de Cheyenne — deux dossiers à rapprocher de l'audience Cochise County (Arizona, lié à SpaceX) maintenue au 9 décembre malgré la demande de report de la procureure générale.",
-    "Aucune actualité nouvelle datée identifiée cette semaine sur les trois acteurs spécifiquement surveillés par Noémie malgré des recherches ciblées répétées incluant LinkedIn : Polarise reste sur son annonce du 12 novembre (150 MW en Allemagne sur bâtiments existants), La Française de l'Énergie (FDE) n'a publié aucune communication liée aux data centers, et « Aurora Infra » reste introuvable comme acteur distinct d'Aurora Infrastructure (réseaux électriques nordiques, Finlande).",
-    "France : le dossier du foncier énergisé reste stable sans nouveauté datée cette semaine sur le pipeline déjà suivi (EDF, Orange/Morrison, Fouju, ÆTHER Strasbourg, Marseille, Escaudain, Châteauroux) ; la contestation juridique et citoyenne demeure le principal risque d'exécution sur plusieurs de ces dossiers, à rouvrir dès qu'une échéance (recours, concertation) produit un développement concret."
+    "Le foncier gazier hors réseau se généralise au Texas : au lendemain de la coentreprise Vistra/Diamondback/Helix (486 MW, Bryant Ranch, 2 décembre), le TCEQ a délivré le 19 novembre à VoltaGrid un permis pour 2 582 MW de génération gaz dédiée au campus Frontier de Vantage (25 Md$, Shackelford County) — deux nouveaux cas d'école de puissance captive sécurisée avant tout raccordement réseau, à rapprocher des dossiers déjà suivis (Fermi Matador, Aetheris Cottle County, STAK Alaska).",
+    "La financiarisation du foncier déjà énergisé s'accélère : Hut 8 a signé le 1er décembre un bail IA de 7,2 Md$ sur 18 ans portant sur 200 MW de capacité déjà raccordée (carnet de baux porté à 35,4 Md$), tandis que Dominion Energy affiche désormais 54,9 GW de demande data centers en file de contractualisation en Virginie (+13% depuis décembre 2025) — confirmation que les capitaux institutionnels et les baux longue durée se concentrent sur les sites déjà connectés plutôt que sur le foncier brut.",
+    "Europe : la Région wallonne a ordonné le 26 novembre l'arrêt du chantier du data center de Google à Farciennes après révocation partielle de son permis (foncier déjà engagé, désormais bloqué par un désaccord réglementaire) ; en Espagne, le PP et Vox ont confirmé leur majorité absolue (186 sièges) aux élections du 29 novembre, Alberto Núñez Feijóo devant former un gouvernement avant la réunion du Parlement le 23 décembre, ce qui devrait permettre de clarifier prochainement l'application du décret data centers du 20 novembre.",
+    "Aucune actualité nouvelle datée identifiée cette semaine sur les trois acteurs spécifiquement surveillés par Noémie malgré des recherches ciblées répétées incluant LinkedIn : Polarise reste sur son annonce du 12 novembre (150 MW en Allemagne), La Française de l'Énergie (FDE) n'a publié aucune communication liée aux data centers, et « Aurora Infra » reste introuvable comme acteur distinct.",
+    "France : le dossier du foncier énergisé reste stable sans nouveauté datée cette semaine sur le pipeline déjà suivi (EDF, Orange/Morrison, Fouju, ÆTHER Strasbourg, Marseille, Escaudain, Châteauroux) ; la contestation juridique et citoyenne (recours Fouju, opposition Marseille) demeure le principal risque d'exécution à rouvrir dès qu'une échéance produit un développement concret."
   ],
   "items": [
+    {
+      "category": "power",
+      "title": "États-Unis (Cochise County, Arizona) : la coopérative électrique SSVEC indique que l'alimentation du campus SpaceX de 6 GW serait entièrement interruptible",
+      "region": "Amérique du Nord",
+      "date": "2026-12-03",
+      "summary": "À quelques jours de l'audience publique du 9 décembre sur le campus data center de 6 GW (~50 Md$) attribué localement à SpaceX près de Willcox, la coopérative Sulphur Springs Valley Electric Cooperative a indiqué au comté de Cochise que toute puissance qu'elle fournirait au projet serait entièrement interruptible, l'Arizona Electric Power Cooperative assurant la fourniture de gros et le transport ; SpaceX propose par ailleurs de transférer 3,6 Md$ de travaux de renforcement réseau à AEPCO, sans centrale sur site. La procureure générale de l'Arizona maintient sa demande de report du vote du 9 décembre et doit tenir sa propre réunion publique le 3 décembre.",
+      "source": "Data Center View / Tesla North / Political.org",
+      "url": "https://datacenterview.substack.com/p/data-center-view-december-3-2026",
+      "mw": 6000,
+      "coords": [
+        32.098,
+        -109.89
+      ],
+      "poweredLand": true,
+      "owners": "n.c. (lien SpaceX rapporté localement, non confirmé officiellement)",
+      "investors": "n.c."
+    },
     {
       "category": "power",
       "title": "États-Unis (Bryant Ranch, près de Midland, Texas) : Vistra, Diamondback Energy et Helix Digital Infrastructure lancent une coentreprise de 2,3 Md$ pour un « pont vers le réseau » de 486 MW sur un campus data center IA",
@@ -37,6 +54,20 @@
       "investors": "n.c."
     },
     {
+      "category": "market",
+      "title": "États-Unis : Hut 8 signe un bail IA de 7,2 Md$ sur 18 ans portant sur 200 MW de capacité déjà énergisée, portant son carnet de baux à 35,4 Md$",
+      "region": "Amérique du Nord",
+      "date": "2026-12-01",
+      "summary": "Hut 8 a annoncé le 1er décembre un bail de 18 ans (options de renouvellement de 2x10 ans pouvant porter la valeur totale à 21,3 Md$) avec un développeur d'IA de pointe non identifié, portant sur environ 200 MW de capacité de service déjà énergisée, pour une valeur de base de 7,2 Md$ et une mise en service visée au T2 2027 ; l'accord porte la valeur cumulée du carnet de baux IA de Hut 8 à environ 35,4 Md$ (+26%), un nouvel exemple de monétisation de capacité déjà raccordée plutôt que de foncier brut.",
+      "source": "The Block / Blockspace Media / Bisnow",
+      "url": "https://theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+      "mw": 200,
+      "inv": 7200,
+      "poweredLand": true,
+      "owners": "Hut 8 (bailleur, capacité déjà énergisée)",
+      "investors": "n.c. (développeur IA de pointe non identifié, locataire)"
+    },
+    {
       "category": "legislation",
       "title": "États-Unis (Washington) : le gouverneur Ferguson annonce qu'il proposera de supprimer l'exonération de taxe sur la construction neuve de data centers",
       "region": "Amérique du Nord",
@@ -56,12 +87,32 @@
     },
     {
       "category": "legislation",
+      "title": "Espagne : le PP et Vox obtiennent la majorité absolue (186 sièges), Alberto Núñez Feijóo en position de former le gouvernement avant la réunion du Parlement le 23 décembre",
+      "region": "Europe",
+      "date": "2026-11-30",
+      "summary": "Au lendemain des élections générales du 29 novembre, les décomptes confirmés situent le Parti Populaire d'Alberto Núñez Feijóo et ses alliés (Vox, UPN) autour de 186 sièges sur 350, une majorité absolue ; Pedro Sánchez a félicité son rival et ne formera pas de quatrième gouvernement. Feijóo doit désormais conclure un accord de coalition avec Santiago Abascal (Vox) avant la réunion du nouveau Parlement prévue le 23 décembre — une clarification politique qui devrait permettre de trancher dans les prochaines semaines le sort du décret data centers approuvé le 20 novembre (seuil 10 MW, 80% de renouvelables additionnelles, délestage sans compensation), jusqu'ici suspendu à la formation du gouvernement.",
+      "source": "Euronews / Deseret News / SCMP",
+      "url": "https://fr.euronews.com/2026/11/29/lespagne-choisit-lalternance-le-pp-et-vox-en-passe-de-decrocher-la-majorite-absolue"
+    },
+    {
+      "category": "legislation",
       "title": "Espagne : le PP remporte les élections générales du 29 novembre sans majorité absolue, le sort du décret data centers reste suspendu",
       "region": "Europe",
       "date": "2026-11-29",
       "summary": "Le scrutin anticipé du 29 novembre, provoqué par la perte de soutiens parlementaires de Pedro Sánchez, a été remporté par le Parti Populaire (environ 132-134 sièges selon les sources, en légère baisse par rapport à 2023) devant le PSOE (116 sièges, -5) ; PP et Vox (52 sièges) totaliseraient autour de 184-186 sièges, sous le seuil de majorité absolue de 176, laissant la formation d'un gouvernement incertaine. Aucune source fiable ne permet à ce stade de confirmer si le projet de décret royal sur les data centers (seuil relevé à 1 à 10 MW, dérogation hydrique pour les gigafactories IA comme Móra la Nova), en procédure d'urgence devant le Conseil d'État avant le scrutin, a été publié, retiré ou renvoyé au futur gouvernement — un institut économique avait demandé que la décision soit laissée à l'exécutif post-électoral. Point à rouvrir en priorité la semaine prochaine : il conditionne la trajectoire réglementaire de plusieurs dizaines de Md€ de projets fonciers espagnols (le secteur menaçait de retirer plus de 60 Md€ d'investissements).",
       "source": "El Español / eldiario.es / La Nación / Ara",
       "url": "https://www.elespanol.com/elecciones/generales/"
+    },
+    {
+      "category": "legislation",
+      "title": "Belgique (Farciennes, Wallonie) : la Région wallonne ordonne l'arrêt du chantier du data center de Google après la révocation partielle de son permis",
+      "region": "Europe",
+      "date": "2026-11-26",
+      "summary": "Les services d'inspection wallons ont ordonné le 26 novembre l'arrêt des travaux (environ 300 ouvriers sur site) sur le data center de Google à Farciennes, un bâtiment d'environ 3 hectares ayant continué d'être construit après la révocation en août du permis modifié qui devait faire passer le site d'un refroidissement à air à un refroidissement par eau prélevée dans la Sambre ; Google affirme que son permis initial (trois data centers refroidis à l'air) reste valide et dit avoir suspendu les travaux en attendant des clarifications, tandis que Greenpeace Belgique réclame un moratoire plus large — un nouveau cas de foncier déjà engagé mais désormais bloqué par un désaccord réglementaire en Europe.",
+      "source": "Politico / The Next Web / DataCenterDynamics / Baxtel",
+      "url": "https://www.datacenterdynamics.com/en/news/construction-paused-at-google-data-center-in-farciennes-belgium",
+      "owners": "Google",
+      "investors": "n.c."
     },
     {
       "category": "land",
@@ -138,6 +189,20 @@
       "investors": "n.c."
     },
     {
+      "category": "power",
+      "title": "États-Unis (Shackelford County, Texas) : le TCEQ autorise la centrale gaz de 2 582 MW de VoltaGrid alimentant le campus Frontier de Vantage (25 Md$), exploitation hors réseau",
+      "region": "Amérique du Nord",
+      "date": "2026-11-19",
+      "summary": "La Texas Commission on Environmental Quality a délivré le 19 novembre à VoltaGrid un permis de construction air pour une centrale gaz modulaire de 2 582 MW (jusqu'à 620 moteurs) destinée à alimenter intégralement, hors réseau, le campus Frontier de Vantage Data Centers près d'Abilene (Shackelford County) : un développement de 1,4 GW de charge IT (10 bâtiments) évalué à environ 25 Md$, VoltaGrid possédant et exploitant la centrale tandis que Vantage possède et exploite le campus — premier bâtiment visé au second semestre 2026.",
+      "source": "Construction Review Online / Baxtel / Power Magazine",
+      "url": "https://constructionreviewonline.com/texas-permits-voltagrids-2-58-gw-gas-plant-to-power-vantages-25b-ai-campus/",
+      "mw": 2582,
+      "inv": 25000,
+      "poweredLand": true,
+      "owners": "Vantage Data Centers (campus) · VoltaGrid (centrale, propriétaire/exploitant)",
+      "investors": "n.c."
+    },
+    {
       "category": "legislation",
       "title": "États-Unis : une coalition de 115 organisations (dont Veterans for Public Lands) demande un moratoire immédiat sur les data centers sur les terres publiques fédérales",
       "region": "Amérique du Nord",
@@ -147,6 +212,15 @@
       "url": "https://www.commondreams.org/news/data-centers-public-lands",
       "owners": "n.c.",
       "investors": "n.c."
+    },
+    {
+      "category": "market",
+      "title": "États-Unis : Dominion Energy affiche 54,9 GW de demande data centers en Virginie en file de contractualisation, en hausse de 13% depuis décembre 2025",
+      "region": "Amérique du Nord",
+      "date": "2026-11-18",
+      "summary": "Dominion Energy a rapporté, lors de la publication de ses résultats du T3 2026, environ 54,9 GW de capacité data centers à divers stades de contractualisation sur son territoire (dont 12,2 GW sous accord de service électrique signé, 9,8 GW avec lettre d'autorisation de construction et 32,8 GW en ingénierie détaillée), soit une hausse de 6,3 GW (+13%) depuis fin 2025, portée principalement par la Virginie — un indicateur direct de la pression persistante sur le foncier énergisé/raccordable dans le premier marché mondial de data centers, alors que la fusion Dominion-NextEra (67 Md$) reste soumise à l'approbation de la Virginia State Corporation Commission (décision attendue avant le 11 janvier 2027).",
+      "source": "Baxtel / DataCenterDynamics",
+      "url": "https://baxtel.com/news/dominion-energy-reports-54-9gw-data-center-pipeline-up-13-since-december"
     },
     {
       "category": "legislation",
@@ -351,104 +425,6 @@
       "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-34bn-gas-generator-deal-to-support-17gw-of-data-center-power/",
       "mw": 1700,
       "inv": 3400
-    },
-    {
-      "category": "land",
-      "title": "États-Unis (comté de Laramie, Wyoming) : Google finalise le rachat du site Crusoe à Cheyenne et confirme un campus à 17 Md$ (« Project Tembo », 2,7 GW)",
-      "region": "Amérique du Nord",
-      "date": "2026-11-06",
-      "summary": "Crusoe a confirmé début novembre avoir cédé à Google son site de développement data center du sud-est du Wyoming (Switchgrass Industrial Park, près de Cheyenne), au lendemain de l'annonce par Google d'un plan de long terme de 17 Md$ pour son premier data center dans l'État (« Project Tembo », capacité visée de 2,7 GW alimentée notamment par Tallgrass/BFC Power) ; selon Bloomberg, Crusoe aurait été écarté du projet après ne pas avoir réussi à sécuriser Google comme client final. Crusoe reste développeur d'un autre site Google en construction près d'Amarillo (Texas). Montant de la transaction foncière elle-même non communiqué.",
-      "source": "Crusoe (communiqué) / Reuters / Bloomberg / w.media / TechCrunch",
-      "url": "https://www.webpronews.com/google-crusoe-wyoming-data-center-site-17-billion/",
-      "mw": 2700,
-      "inv": 17000,
-      "coords": [
-        41.14,
-        -104.72
-      ],
-      "poweredLand": true,
-      "owners": "Google (Jupiter Star Holdings LLC)",
-      "investors": "n.c. (Crusoe, développeur sortant du site)"
-    },
-    {
-      "category": "market",
-      "title": "Europe (Norvège, Finlande, Allemagne) : Polar DC Group (H.I.G. Capital) franchit 1 Md€ de financements cumulés en 2026, avec une facilité dédiée au foncier et au raccordement en Finlande et Allemagne",
-      "region": "Europe",
-      "date": "2026-11-05",
-      "summary": "Polar DC Group, contrôlé par H.I.G. Capital et LIAN Group, a annoncé le 5 novembre avoir dépassé 1 Md€ de financements cumulés sur 2026, combinant l'émission obligataire senior sécurisée de 800 M€ réalisée en juin (refinancement et achèvement de son site norvégien de Drangedal) et une nouvelle facilité de développement de 75 M€ auprès de Palistar Capital, extensible via de nouveaux prêteurs ; cette dernière est explicitement dédiée au travail de foncier, de raccordement réseau et de permitting nécessaire pour transformer des opportunités identifiées en Finlande et en Allemagne en sites prêts à construire — une illustration directe du financement amont du « powered land » en Europe du Nord.",
-      "source": "H.I.G. Capital (communiqué) / Dealroom / bebeez.eu",
-      "url": "https://dealroom.co/news/169947-polar-lands-75m-facility-crossing-1b-raised-for-european-ai-data-centres/",
-      "inv": 1080,
-      "poweredLand": true,
-      "owners": "Polar DC Group (H.I.G. Capital · LIAN Group)",
-      "investors": "H.I.G. Capital · LIAN Group · Palistar Capital (facilité foncier/raccordement 75 M€)"
-    },
-    {
-      "category": "land",
-      "title": "États-Unis (Corsicana, Texas) : Riot Platforms loue l'intégralité de son campus de 910 MW à Anthropic dans un bail foncier énergisé triple net de 28 Md$",
-      "region": "Amérique du Nord",
-      "date": "2026-11-04",
-      "summary": "Le rapport trimestriel (10-Q) de Riot Platforms, déposé début novembre, confirme qu'Anthropic PBC est le locataire derrière le bail de 15 ans signé le 28 octobre (effectif le 4 novembre) portant sur l'intégralité des 910 MW de son campus de Corsicana (Texas, 332 acres) : un bail foncier énergisé triple net à 130 $/kW/mois avec escalade annuelle de 3%, valorisé à environ 28 Md$ sur la durée initiale (jusqu'à 54 Md$ avec les deux extensions de 5 ans) ; Riot livre le foncier, la puissance et les dalles énergisées, Anthropic finançant et exploitant elle-même les modules de calcul. Avec son bail de 191 MW à Rockdale, Anthropic devient le locataire d'environ 1 101 MW sur les 1 151 MW sous contrat de Riot — un cas d'école de monétisation du foncier énergisé pur, sans exploitation de calcul par le propriétaire du site.",
-      "source": "Riot Platforms (10-Q) / Baxtel / FourWeekMBA / Blockspace Media",
-      "url": "https://baxtel.com/news/riot-leases-910mw-corsicana-campus-to-anthropic-in-28b-deal",
-      "mw": 910,
-      "inv": 28000,
-      "coords": [
-        32.0954,
-        -96.4689
-      ],
-      "poweredLand": true,
-      "owners": "Riot Platforms (foncier/infrastructure)",
-      "investors": "Anthropic PBC (locataire ; financement et exploitation du calcul)"
-    },
-    {
-      "category": "construction",
-      "title": "États-Unis (Lowndes County, Alabama) : Lambda ancre un campus data center de 33,1 Md$ (« Project Red Clay », ~1 GW), malgré une deuxième action en justice de riverains",
-      "region": "Amérique du Nord",
-      "date": "2026-11-04",
-      "summary": "Lambda a annoncé le 4 novembre un investissement pouvant atteindre 33,1 Md$ pour ancrer « Project Red Clay », un campus data center d'environ 1 GW développé par Cloverleaf Infrastructure sur environ 800 acres à Lowndes County (Alabama, le long de la route historique Selma-Montgomery) ; la commission du comté avait voté le 13 octobre, dans la précipitation selon des associations locales, un abattement fiscal de 1,15 Md$ sur 20 ans, mais le contrat d'approvisionnement avec Alabama Power reste soumis à l'approbation réglementaire et une deuxième action en justice de riverains a été déposée, contestant la transparence du processus d'approbation.",
-      "source": "Lambda (communiqué) / Baxtel / SELC / GovTech",
-      "url": "https://lambda.ai/blog/lambda-to-invest-33-billion-in-alabama-with-new-data-center",
-      "mw": 1000,
-      "inv": 33100,
-      "poweredLand": true,
-      "owners": "Cloverleaf Infrastructure (développeur) · Lambda (ancre/locataire)",
-      "investors": "n.c."
-    },
-    {
-      "category": "power",
-      "title": "Royaume-Uni (centrale de Drax, North Yorkshire) : Brookfield et le fonds qatari Qai investissent 2,5 Md£ dans un partenariat avec Drax et Radiant pour un campus data center à l'échelle du gigawatt sur la centrale existante",
-      "region": "Europe",
-      "date": "2026-11-03",
-      "summary": "Drax, Brookfield Asset Management, sa coentreprise avec le fonds souverain qatari QIA (« Qai ») et la société d'infrastructure IA Radiant (ex-Ori Industries) ont annoncé le 3 novembre un partenariat stratégique pouvant atteindre 20 Md£ (environ 27 Md$) pour développer un campus data center à l'échelle du gigawatt sur le site de la centrale électrique de Drax (North Yorkshire, raccordement existant de 2,58 GW) : Brookfield et Qai investissent dans un premier temps 2,5 Md£ (3,4 Md$), Drax apportant le foncier, la puissance et l'accès réseau, et Radiant l'expertise d'infrastructure IA ; la première phase (jusqu'à 100 MW) utiliserait le raccordement existant pour une mise en service visée au T1 2028, une deuxième phase d'environ 500 MW supplémentaires étant envisagée entre 2028 et 2031, directement alimentée par les générateurs de Drax — un exemple emblématique de foncier déjà énergisé (ancienne centrale charbon/biomasse) valorisé pour l'IA, sous le nouveau « Data Centre Covenant » du gouvernement britannique.",
-      "source": "Drax / Bloomberg / Place Yorkshire / AGBI",
-      "url": "https://www.drax.com/news/drax-brookfield-and-radiant-announce-20bn-partnership-to-deliver-gw-scale-data-centre-capacity-at-drax-power-station/",
-      "mw": 600,
-      "inv": 27000,
-      "coords": [
-        53.737,
-        -1.015
-      ],
-      "poweredLand": true,
-      "owners": "Drax (site/centrale)",
-      "investors": "Brookfield Asset Management · Qatar Investment Authority (Qai) · Radiant"
-    },
-    {
-      "category": "land",
-      "title": "Australie (Western Downs, Queensland) : Anthropic signe son premier bail data center australien, campus de 2,16 GW porté par Zerra DC, Dexus et Macquarie (31,9 Md$ AU)",
-      "region": "Océanie",
-      "date": "2026-11-03",
-      "summary": "La plateforme Australian Data Centres de Dexus (25% de participation), le promoteur singapourien Zerra DC et Macquarie Capital ont signé le 3 novembre une documentation de bail avec la filiale australienne d'Anthropic pour la première phase du « Western Downs Digital Park », un campus de 725 hectares (environ 1 790 acres, ancien feedlot bovin) situé à 37 km au nord-ouest de Dalby (Queensland), à proximité du pôle de production électrique de Braemar ; le projet, valorisé à environ 31,9 Md$ AU (environ 20,7 Md$), viserait une capacité de pointe de 2,16 GW livrée par phases à partir de 2027, et reste soumis à l'approbation du Foreign Investment Review Board (FIRB) ainsi qu'à celle du conseil régional de Western Downs — le premier accord data center d'Anthropic en Australie.",
-      "source": "Dexus / Reuters / Business News Australia / IT Brief Australia",
-      "url": "https://www.businessnewsaustralia.com/articles/dexus-data-centre-platform-secures-25pc-stake-in-32b-queensland-hyperscale-campus-for-ai-giant-anthropic.html",
-      "mw": 2160,
-      "inv": 20700,
-      "coords": [
-        -26.84,
-        150.9
-      ],
-      "owners": "Zerra DC · Dexus (Australian Data Centres, 25%) · Macquarie Capital",
-      "investors": "Anthropic (locataire)"
     },
     {
       "category": "market",
