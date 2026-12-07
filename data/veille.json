@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-07",
   "keyTakeaways": [
-    "Le foncier gazier hors réseau se généralise au Texas : au lendemain de la coentreprise Vistra/Diamondback/Helix (486 MW, Bryant Ranch, 2 décembre), le TCEQ a délivré le 19 novembre à VoltaGrid un permis pour 2 582 MW de génération gaz dédiée au campus Frontier de Vantage (25 Md$, Shackelford County) — deux nouveaux cas d'école de puissance captive sécurisée avant tout raccordement réseau, à rapprocher des dossiers déjà suivis (Fermi Matador, Aetheris Cottle County, STAK Alaska).",
-    "La financiarisation du foncier déjà énergisé s'accélère : Hut 8 a signé le 1er décembre un bail IA de 7,2 Md$ sur 18 ans portant sur 200 MW de capacité déjà raccordée (carnet de baux porté à 35,4 Md$), tandis que Dominion Energy affiche désormais 54,9 GW de demande data centers en file de contractualisation en Virginie (+13% depuis décembre 2025) — confirmation que les capitaux institutionnels et les baux longue durée se concentrent sur les sites déjà connectés plutôt que sur le foncier brut.",
-    "Europe : la Région wallonne a ordonné le 26 novembre l'arrêt du chantier du data center de Google à Farciennes après révocation partielle de son permis (foncier déjà engagé, désormais bloqué par un désaccord réglementaire) ; en Espagne, le PP et Vox ont confirmé leur majorité absolue (186 sièges) aux élections du 29 novembre, Alberto Núñez Feijóo devant former un gouvernement avant la réunion du Parlement le 23 décembre, ce qui devrait permettre de clarifier prochainement l'application du décret data centers du 20 novembre.",
-    "Aucune actualité nouvelle datée identifiée cette semaine sur les trois acteurs spécifiquement surveillés par Noémie malgré des recherches ciblées répétées incluant LinkedIn : Polarise reste sur son annonce du 12 novembre (150 MW en Allemagne), La Française de l'Énergie (FDE) n'a publié aucune communication liée aux data centers, et « Aurora Infra » reste introuvable comme acteur distinct.",
-    "France : le dossier du foncier énergisé reste stable sans nouveauté datée cette semaine sur le pipeline déjà suivi (EDF, Orange/Morrison, Fouju, ÆTHER Strasbourg, Marseille, Escaudain, Châteauroux) ; la contestation juridique et citoyenne (recours Fouju, opposition Marseille) demeure le principal risque d'exécution à rouvrir dès qu'une échéance produit un développement concret."
+    "Consolidation du foncier déjà énergisé en Europe : nLighten (I Squared Capital) a acquis le 1er décembre le data center Verizon de Stockholm, un site opérationnel et raccordé, sa première implantation nordique (parc porté à plus de 30 sites, 8 pays) — confirmation que les investisseurs financiers privilégient le rachat d'actifs déjà connectés plutôt que le foncier brut, y compris en Europe du Nord.",
+    "Multiplication des frictions locales sur le foncier américain en une semaine : rezonage approuvé sous contestation à Piedmont (Oklahoma, 1 270 acres, Cloverleaf/Beltline Energy), vote reporté au 5 janvier à Augusta (Géorgie, 383 acres, Nixon Technology Campus) et recours judiciaire de propriétaires fonciers en Louisiane contre 7 centrales gaz Entergy et 250 miles de lignes destinées au campus Meta/Hyperion — rappel que la sécurisation réglementaire du foncier+puissance reste le principal risque d'exécution aux États-Unis.",
+    "Aucune actualité nouvelle datée cette semaine sur les trois acteurs spécifiquement surveillés par Noémie : Polarise reste sur son annonce du 12 novembre (150 MW Allemagne), La Française de l'Énergie (FDE) n'a publié aucune communication liée aux data centers mais tient son assemblée générale stratégique le 10 décembre (à surveiller), et « Aurora Infra » reste introuvable comme acteur distinct du secteur.",
+    "Europe stable sans nouveau développement daté cette semaine : le chantier Google à Farciennes (Wallonie) reste à l'arrêt sans reprise annoncée, et l'application du décret data centers espagnol du 20 novembre reste suspendue à la formation du gouvernement Feijóo-Vox avant la réunion du Parlement le 23 décembre.",
+    "France : aucun développement nouveau daté cette semaine sur le pipeline déjà suivi (EDF, Orange/Morrison, Fouju, ÆTHER Strasbourg, Marseille, Escaudain) ; la contestation juridique (recours Fouju, opposition Marseille) demeure le principal risque d'exécution à rouvrir dès qu'une échéance produit un développement concret."
   ],
   "items": [
     {
@@ -26,6 +26,19 @@
       "investors": "n.c."
     },
     {
+      "category": "land",
+      "title": "États-Unis (Piedmont, Oklahoma) : le conseil municipal approuve définitivement le rezonage de deux campus data centers sur plus de 1 270 acres",
+      "region": "Amérique du Nord",
+      "date": "2026-12-03",
+      "summary": "Le conseil municipal de Piedmont (Oklahoma) a donné son feu vert définitif le 3 décembre au rezonage de deux projets distincts portant sur plus de 1 270 acres combinés : le campus Cloverleaf « Project Open Sky » (environ 633 acres, jusqu'à 500 MW visés) et le campus de Beltline Energy (environ 640 acres, jusqu'à 19 bâtiments) ; des études et accords de développement complémentaires restent nécessaires avant toute construction, malgré l'opposition de riverains sur les besoins en eau et électricité.",
+      "source": "News9 / OKCFOX / BlackRidge Research",
+      "url": "https://www.blackridgeresearch.com/news-releases/piedmont-city-council-greenlights-rezoning-for-two-data-center-projects-in-the-us",
+      "mw": 500,
+      "poweredLand": true,
+      "owners": "Cloverleaf Infrastructure (Project Open Sky) · Beltline Energy",
+      "investors": "n.c."
+    },
+    {
       "category": "power",
       "title": "États-Unis (Bryant Ranch, près de Midland, Texas) : Vistra, Diamondback Energy et Helix Digital Infrastructure lancent une coentreprise de 2,3 Md$ pour un « pont vers le réseau » de 486 MW sur un campus data center IA",
       "region": "Amérique du Nord",
@@ -38,6 +51,28 @@
       "poweredLand": true,
       "owners": "Diamondback Energy (foncier/gaz/eau, ranch de 30 000 acres)",
       "investors": "Vistra (centrales) · Helix Digital Infrastructure (Nvidia · KKR · Kuwait Investment Authority)"
+    },
+    {
+      "category": "power",
+      "title": "États-Unis (Louisiane) : des propriétaires fonciers saisissent la justice pour bloquer le vote sur 7 centrales gaz Entergy destinées au data center Meta",
+      "region": "Amérique du Nord",
+      "date": "2026-12-02",
+      "summary": "Des propriétaires fonciers et associations ont déposé le 2 décembre un recours à Baton Rouge pour empêcher la Louisiana Public Service Commission de voter (désormais prévu le 16 décembre) l'approbation accélérée de 7 centrales gaz Entergy et environ 250 miles de nouvelles lignes à haute tension au service du campus data center Meta/Hyperion, certains tracés menaçant d'exproprier leurs terres.",
+      "source": "WAFB / WWNO",
+      "url": "https://www.wafb.com/2026/12/02/louisiana-landowners-sue-block-psc-vote-power-plants-meta-data-center/",
+      "owners": "n.c.",
+      "investors": "n.c. (Meta/Entergy)"
+    },
+    {
+      "category": "legislation",
+      "title": "États-Unis (Augusta, Géorgie) : les commissaires reportent au 5 janvier 2027 le vote sur le rezonage du « Nixon Technology Campus » (383 acres)",
+      "region": "Amérique du Nord",
+      "date": "2026-12-02",
+      "summary": "Les commissaires d'Augusta-Richmond County ont voté le 2 décembre le report au 5 janvier 2027 de la décision sur la demande de rezonage de 3G Investments LLC (pour les Nixon Trusts) visant jusqu'à 7 bâtiments data centers sur environ 383 acres près de l'aéroport régional d'Augusta ; la commission d'urbanisme avait recommandé le rejet (6-4), les élus invoquant des questions non résolues sur les coûts d'infrastructure et les protections pour les riverains.",
+      "source": "WRDW",
+      "url": "https://www.wrdw.com/2026/12/02/questions-remain-about-costs-protections-augusta-data-center-after-delayed-vote/",
+      "owners": "3G Investments LLC (pour Nixon Trusts)",
+      "investors": "n.c."
     },
     {
       "category": "land",
@@ -66,6 +101,18 @@
       "poweredLand": true,
       "owners": "Hut 8 (bailleur, capacité déjà énergisée)",
       "investors": "n.c. (développeur IA de pointe non identifié, locataire)"
+    },
+    {
+      "category": "competition",
+      "title": "Suède (Stockholm) : nLighten (I Squared Capital) achète le data center Verizon de Stockholm, entrée sur le marché nordique",
+      "region": "Europe",
+      "date": "2026-12-01",
+      "summary": "nLighten, portefeuille d'I Squared Capital, a annoncé le 1er décembre l'acquisition du data center Verizon de Lunda (Stockholm), sa première implantation nordique, portant son parc à plus de 30 sites dans 8 pays européens ; montant non communiqué. Le site est déjà opérationnel et raccordé, nLighten prévoyant un raccordement au réseau de chaleur urbain de Stockholm.",
+      "source": "Dealroom / ITPro / Solutions Numériques",
+      "url": "https://dealroom.co/news/178144-nlighten-buys-verizon-s-stockholm-data-center-to-enter-sweden/",
+      "poweredLand": true,
+      "owners": "Verizon (vendeur)",
+      "investors": "nLighten (I Squared Capital)"
     },
     {
       "category": "legislation",
@@ -151,15 +198,6 @@
       "investors": "n.c."
     },
     {
-      "category": "legislation",
-      "title": "Espagne : le Conseil des ministres approuve le décret royal sur les data centers (80% de renouvelables additionnelles, seuil à 10 MW, label hydrique européen, souveraineté des données), quelques jours avant les élections",
-      "region": "Europe",
-      "date": "2026-11-20",
-      "summary": "Le gouvernement espagnol a approuvé le 20 novembre le décret royal encadrant les data centers : obligation de couvrir au moins 80% de la consommation électrique par de nouvelles capacités renouvelables (avec corrélation horaire et critères d'additionnalité, exigence levée si le mix électrique national dépasse 90% de renouvelables), seuil d'application resserré à 10 MW (contre 1 MW dans le projet initial), respect du label européen d'efficacité hydrique le plus élevé, obligation de conservation des données sensibles dans l'Espace économique européen, et maintien d'un pouvoir de délestage sans compensation financière dans certaines circonstances — disposition la plus contestée par le secteur, qui évoque un risque sur plus de 60 Md€ d'investissements prévus d'ici 2030. Le texte attend sa publication au BOE pour entrer en vigueur ; son application pratique dépend désormais de la formation du gouvernement issu des élections du 29 novembre.",
-      "source": "DataCenterDynamics / Euronews / Ara",
-      "url": "https://www.datacenterdynamics.com/en/news/spain-approves-decree-on-data-centers-to-curb-electricity-costs/"
-    },
-    {
       "category": "construction",
       "title": "France (Magny-les-Hameaux, Yvelines) : Cegedim met en service EB6, son 5e data center, sur l'emprise d'un ancien site météorologique",
       "region": "France",
@@ -234,15 +272,6 @@
       "investors": "n.c."
     },
     {
-      "category": "legislation",
-      "title": "États-Unis (Caroline du Nord) : la Utilities Commission approuve le tarif dédié aux data centers (« large load ») et une hausse tarifaire Duke Energy, nouvelles garanties contre les coûts échoués",
-      "region": "Amérique du Nord",
-      "date": "2026-11-17",
-      "summary": "La North Carolina Utilities Commission a approuvé le 16-17 novembre la hausse tarifaire de Duke Energy Carolinas et Duke Energy Progress (environ +3,4% et +3,7% en moyenne annuelle, effective au 1er janvier 2027) ainsi que le nouveau tarif « large load » négocié en octobre avec Amazon, Google, Meta et Microsoft pour les clients data centers de 50 MW et plus : paiements anticipés dédiés à l'infrastructure, garanties financières sur les renforcements réseau et un suivi distinct des coûts par catégorie de clientèle pour limiter le risque de coûts échoués (« stranded costs ») répercutés sur les autres abonnés. Des associations environnementales (Southern Environmental Law Center) jugent le dispositif encore insuffisant pour faire porter aux data centers une part suffisante des coûts — une décision désormais actée qui sécurise le cadre tarifaire du foncier énergisé en Caroline du Nord.",
-      "source": "WUNC / Axios / CryptoBriefing",
-      "url": "https://www.wunc.org/2026-11-17/duke-energy-rates-are-going-up-next-year-as-nc-utilities-commission-approves-increase"
-    },
-    {
       "category": "land",
       "title": "États-Unis (Hunt County, Texas) : Giga Energy signe un bail de 10 ans (1 Md$) pour 60 MW dédiés à un client cloud IA non identifié",
       "region": "Amérique du Nord",
@@ -269,23 +298,6 @@
       "poweredLand": true,
       "owners": "AWS (foncier/campus, 25% résiduel)",
       "investors": "Blackstone Digital Infrastructure Trust (75,1%)"
-    },
-    {
-      "category": "legislation",
-      "title": "États-Unis (Cameron County, Texas) : les commissaires du comté rejettent (3-2) la demande d'abattement fiscal de SpaceX pour son data center de 24 Md$ à Starbase",
-      "region": "Amérique du Nord",
-      "date": "2026-11-17",
-      "summary": "Les commissaires du comté de Cameron (Texas) ont voté le 17 novembre, par 3 voix contre 2, le rejet de la demande de SpaceX d'un abattement de taxe foncière de 10 ans à 100% pour son data center et sa centrale électrique au gaz de 24 Md$ près de Starbase (site de ~444 acres, port de Brownsville), empêchant la tenue d'une audience publique sur ce dossier ; SpaceX a averti qu'en l'absence d'abattement, elle pourrait rediriger ses investissements actuels ou futurs vers d'autres sites. Le projet lui-même se poursuit (la TCEQ avait délivré un permis air la veille du vote), et le site, annexé par la ville de Starbase, échappe par ailleurs au moratoire de 90 jours sur les data centers adopté par Brownsville le 4 novembre.",
-      "source": "DataCenterDynamics / Newsweek / wccftech",
-      "url": "https://datacenterdynamics.com/en/news/cameron-county-commissioners-reject-spacex-tax-break-request-for-24bn-texas-data-center",
-      "inv": 24000,
-      "coords": [
-        25.997,
-        -97.157
-      ],
-      "poweredLand": true,
-      "owners": "SpaceX (non confirmé officiellement)",
-      "investors": "n.c."
     },
     {
       "category": "power",
@@ -414,17 +426,6 @@
       "url": "https://baxtel.com/news/norway-grid-operator-statnett-halts-new-data-center-capacity-reservations",
       "owners": "n.c.",
       "investors": "n.c."
-    },
-    {
-      "category": "power",
-      "title": "États-Unis : Anthropic rachète pour 3,4 Md$ les commandes de générateurs gaz d'OnePWR Solutions, sécurisant 1,7 GW de puissance captive pour ses data centers",
-      "region": "Amérique du Nord",
-      "date": "2026-11-08",
-      "summary": "Selon le Financial Times (8 novembre), Anthropic a repris pour environ 3,4 Md$ les commandes de générateurs gaz Caterpillar passées il y a environ deux ans par le fournisseur texan OnePWR Solutions, sécurisant ainsi 1,7 GW de capacité de production électrique captive pour ses data centers IA sans attendre les délais de raccordement réseau ; les engagements avaient été obtenus fin septembre, livraison attendue dans les deux prochaines années — ce qui serait le plus gros achat unique d'équipements de génération électrique jamais recensé pour un acteur de l'IA.",
-      "source": "Financial Times / DataCenterDynamics / Tom's Hardware",
-      "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-34bn-gas-generator-deal-to-support-17gw-of-data-center-power/",
-      "mw": 1700,
-      "inv": 3400
     },
     {
       "category": "market",
