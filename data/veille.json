@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "keyTakeaways": [
-    "Le foncier ne suffit plus sans la puissance sécurisée : la commission d'urbanisme de Fairfax County (Virginie) a rejeté à l'unanimité le 3 décembre la sous-station 230 kV/300 MW de Dominion Energy destinée à un data center déjà autorisé de plein droit sur le site Plaza 500 (Starwood Capital) — rappel que l'autorisation du bâtiment n'emporte pas celle de la puissance associée, Dominion disposant de 10 jours pour faire appel.",
-    "SpaceX élargit son emprise à Cochise County (Arizona) à plus de 1 300 acres (+600 acres) trois jours après la clôture des commentaires publics, à deux jours du vote clé du 9 décembre, sous la pression maintenue de la procureure générale Kris Mayes qui réclame un report.",
-    "Nouvelle vague d'acquisitions foncières industrielles aux États-Unis : Google sécurise près de 800 acres à Rincon (Géorgie), à proximité immédiate du site « Project Camellia » d'OpenAI (20 Md$), tandis qu'Aligned fait avancer son campus de Coal City (Illinois, 300 acres, sous-station ComEd dédiée) — confirmation de la course au foncier pré-raccordé dans les corridors industriels américains.",
-    "L'Asie-Pacifique émerge comme relais de croissance pour le foncier énergisé : AirTrunk (Macquarie/Blackstone) annonce environ 20 Md$ et plus de 900 MW de nouveaux projets au Japon, alors que l'Europe (Norvège, Allemagne) et certains marchés américains montrent des signes de saturation réseau.",
-    "Aucune actualité nouvelle datée cette semaine sur les trois acteurs spécifiquement surveillés par Noémie : Polarise reste sur son annonce du 12 novembre (150 MW Allemagne), Aurora Infra demeure introuvable comme acteur data center distinct (seule « Aurora Infrastructure Oy », opérateur de réseaux électriques nordiques, s'en approche par le nom), et La Française de l'Énergie (FDE) n'a toujours publié aucune communication liée aux data centers malgré des recherches ciblées incluant LinkedIn."
+    "Le gel réglementaire du foncier énergisé s'étend à l'Europe du Nord : après la Norvège (9 novembre), la Suède a suspendu le 3 décembre tout nouveau raccordement réseau pour les charges de 50 MW et plus jusqu'au 30 juin 2027, rejoignant le Danemark — la Scandinavie, longtemps marché privilégié du « powered land », se referme progressivement aux data centers.",
+    "Aux États-Unis, le sort du méga-campus SpaceX de 6 GW (~50 Md$) en Arizona se précise à quelques heures de l'audience du 9 décembre : les services d'urbanisme du comté de Cochise ont recommandé l'approbation sous 13 conditions (dont un plafond d'eau strict), malgré la demande de report de la procureure générale de l'Arizona et l'extension de 600 acres demandée in extremis.",
+    "Le Texas continue d'absorber la demande de foncier pré-raccordé à grande échelle : Fluidstack dépose les permis pour ses deux premiers bâtiments (1,8 Md$ chacun) de son campus de 1 100 acres à Harlingen (Cameron County), première phase à 4 Md$ pour 1,5 GW, alimentée par une sous-station dédiée AEP Texas sans aide fiscale.",
+    "Les pauses réglementaires locales se multiplient aussi hors des États-Unis : le Queensland australien suspend pour 60 jours ouvrés la décision sur le campus de 1,44 GW de Zerra DC (premier site d'Anthropic en Australie) près de Dalby, tandis qu'aux États-Unis la pause de Nashville sur les permis data centers s'est achevée le 1er décembre sans résoudre le dossier contesté de DC Blox.",
+    "Toujours aucune actualité nouvelle sur les trois acteurs spécifiquement surveillés par Noémie : Polarise reste sur son annonce du 12 novembre (150 MW Allemagne), Aurora Infra ne correspond à aucun acteur data center identifié (Aurora Infrastructure Oy, opérateur de réseaux électriques nordiques basé à Espoo et filiale d'Equitix, reste la piste la plus proche par le nom, sans lien data center confirmé), et La Française de l'Énergie (FDE) n'a publié aucune communication liée aux data centers malgré des recherches ciblées incluant LinkedIn."
   ],
   "items": [
     {
@@ -59,6 +59,24 @@
     },
     {
       "category": "construction",
+      "title": "États-Unis (Cameron County, Texas) : Fluidstack dépose les permis pour deux bâtiments de 490 000 pieds carrés (1,8 Md$ chacun) sur son campus de 1 100 acres à Harlingen",
+      "region": "Amérique du Nord",
+      "date": "2026-12-05",
+      "summary": "Fluidstack (via Confluence Compute LLC) a déposé début décembre les permis de construction pour deux premiers bâtiments (HRL 101/102, environ 490 000 pieds carrés chacun, ~1,8 Md$ chacun) de son campus de 1 100 acres à Harlingen (Cameron County, Texas), première phase évaluée à 4 Md$ et jusqu'à 1,5 GW, alimentée via une sous-station dédiée raccordée à AEP Texas, sans aide fiscale demandée ; mise en service de la première phase visée mi-2028.",
+      "source": "DataCenterDynamics / Baxtel / KRGV",
+      "url": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/",
+      "mw": 1500,
+      "inv": 4000,
+      "coords": [
+        26.1906,
+        -97.6961
+      ],
+      "poweredLand": true,
+      "owners": "Fluidstack (Confluence Compute LLC)",
+      "investors": "n.c."
+    },
+    {
+      "category": "construction",
       "title": "Japon : AirTrunk (Macquarie/Blackstone) annonce environ 20 Md$ d'investissements additionnels pour plus de 900 MW de nouveaux campus data centers",
       "region": "Asie",
       "date": "2026-12-04",
@@ -69,6 +87,23 @@
       "inv": 20000,
       "poweredLand": true,
       "owners": "AirTrunk (Macquarie Asset Management · Blackstone)",
+      "investors": "n.c."
+    },
+    {
+      "category": "land",
+      "title": "États-Unis (Cochise County, Arizona) : les services de l'urbanisme recommandent l'approbation du campus data center de 6 GW de SpaceX sous 13 conditions, dont un plafond d'usage de l'eau",
+      "region": "Amérique du Nord",
+      "date": "2026-12-04",
+      "summary": "Les services d'urbanisme du comté de Cochise ont recommandé début décembre l'approbation du permis d'usage spécifique du campus data center de 6 GW (~50 Md$) attribué à SpaceX près de Willcox, sous 13 conditions portant notamment sur un plafond annuel d'usage de l'eau (environ 15 acre-pieds), l'interdiction du refroidissement par eau souterraine et des limites de hauteur des bâtiments (40 pieds) et de bruit ; l'audience de la commission de planification et de zonage reste fixée au 9 décembre, malgré la demande de report de la procureure générale Kris Mayes qui réclame une évaluation des impacts cumulés.",
+      "source": "Tesla North / FourWeekMBA / AZFamily",
+      "url": "https://teslanorth.com/2026/12/04/spacex-cochise-data-center-staff-recommendation/",
+      "mw": 6000,
+      "coords": [
+        32.098,
+        -109.89
+      ],
+      "poweredLand": true,
+      "owners": "Tombstone Resources LLC (lien SpaceX rapporté localement, non confirmé officiellement)",
       "investors": "n.c."
     },
     {
@@ -112,6 +147,34 @@
       "mw": 300,
       "poweredLand": true,
       "owners": "Starwood Capital Group (foncier/data center) · Dominion Energy (sous-station, demande rejetée)",
+      "investors": "n.c."
+    },
+    {
+      "category": "legislation",
+      "title": "Australie (Dalby, Queensland) : l'État suspend pour 60 jours ouvrés la décision sur le campus data center de 1,44 GW de Zerra DC destiné à Anthropic",
+      "region": "Océanie",
+      "date": "2026-12-03",
+      "summary": "Le gouvernement du Queensland a ordonné le 3 décembre au conseil régional en charge d'instruire le dossier du « Western Downs Digital Park » (Zerra DC, quatre bâtiments sur 725 hectares de terres agricoles près de Dalby, 1,44 GW visés pour héberger le premier data center australien d'Anthropic) de suspendre sa décision pour 60 jours ouvrés, le temps de finaliser un cadre d'instruction dédié aux grands data centers, sur fond d'opposition locale centrée sur l'électricité et l'eau ; l'État a annoncé en octobre reprendre directement aux conseils locaux l'instruction des dossiers data centers.",
+      "source": "Baxtel / The Next Web / Construction Review Online",
+      "url": "https://baxtel.com/news/queensland-pauses-decision-on-zerra-dc-s-1-44gw-campus-for-60-days",
+      "mw": 1440,
+      "coords": [
+        -27.1816,
+        151.2622
+      ],
+      "poweredLand": true,
+      "owners": "Zerra DC",
+      "investors": "n.c. (Anthropic, locataire ancre pressenti)"
+    },
+    {
+      "category": "power",
+      "title": "Suède : Svenska Kraftnät suspend toute nouvelle décision de raccordement réseau pour les charges de 50 MW et plus jusqu'au 30 juin 2027",
+      "region": "Europe",
+      "date": "2026-12-03",
+      "summary": "Le gestionnaire de réseau de transport suédois Svenska Kraftnät a annoncé le 3 décembre suspendre, jusqu'au 30 juin 2027, toute nouvelle décision de raccordement pour les consommateurs de 50 MW et plus (data centers au premier rang), sans remettre en cause les accords déjà signés ni les files d'attente existantes, le temps d'étudier des exigences favorisant l'investissement en nouvelle production couplée aux grandes charges ; la Suède rejoint ainsi le Danemark (pause depuis mars) et la Norvège (Statnett, pause depuis le 9 novembre) dans le freinage généralisé du foncier énergisable en Scandinavie.",
+      "source": "DataCenterDynamics / Baxtel / W.Media",
+      "url": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+      "owners": "n.c.",
       "investors": "n.c."
     },
     {
@@ -192,21 +255,23 @@
     },
     {
       "category": "legislation",
+      "title": "États-Unis (Nashville, Tennessee) : la pause sur les permis data centers prend fin le 1er décembre, le dossier DC Blox (près du zoo de Nashville) reste contesté",
+      "region": "Amérique du Nord",
+      "date": "2026-12-01",
+      "summary": "La pause de Metro Nashville sur l'instruction des nouveaux permis data centers a pris fin le 1er décembre sans être prolongée par le bureau du maire, malgré un rapport municipal identifiant 13 points encore à traiter ; le dossier distinct de DC Blox (site de 23 M$ acheté près du zoo de Nashville, avant l'entrée en vigueur du moratoire) reste bloqué, le Board of Zoning Appeals ayant jugé que l'entreprise n'avait pas de droits acquis face aux nouvelles règles, et un juge fédéral ayant rejeté son recours (avec possibilité d'amendement). Un signal que la réouverture du foncier data center aux États-Unis reste conditionnée au respect de nouvelles règles locales plus strictes, projet par projet.",
+      "source": "WSMV / Axios Nashville",
+      "url": "https://www.wsmv.com/2026/12/02/nashville-data-center-permit-pause-ends-group-calls-more-rules/",
+      "owners": "n.c.",
+      "investors": "n.c. (DC Blox)"
+    },
+    {
+      "category": "legislation",
       "title": "Espagne : le PP et Vox obtiennent la majorité absolue (186 sièges), Alberto Núñez Feijóo en position de former le gouvernement avant la réunion du Parlement le 23 décembre",
       "region": "Europe",
       "date": "2026-11-30",
       "summary": "Au lendemain des élections générales du 29 novembre, les décomptes confirmés situent le Parti Populaire d'Alberto Núñez Feijóo et ses alliés (Vox, UPN) autour de 186 sièges sur 350, une majorité absolue ; Pedro Sánchez a félicité son rival et ne formera pas de quatrième gouvernement. Feijóo doit désormais conclure un accord de coalition avec Santiago Abascal (Vox) avant la réunion du nouveau Parlement prévue le 23 décembre — une clarification politique qui devrait permettre de trancher dans les prochaines semaines le sort du décret data centers approuvé le 20 novembre (seuil 10 MW, 80% de renouvelables additionnelles, délestage sans compensation), jusqu'ici suspendu à la formation du gouvernement.",
       "source": "Euronews / Deseret News / SCMP",
       "url": "https://fr.euronews.com/2026/11/29/lespagne-choisit-lalternance-le-pp-et-vox-en-passe-de-decrocher-la-majorite-absolue"
-    },
-    {
-      "category": "legislation",
-      "title": "Espagne : le PP remporte les élections générales du 29 novembre sans majorité absolue, le sort du décret data centers reste suspendu",
-      "region": "Europe",
-      "date": "2026-11-29",
-      "summary": "Le scrutin anticipé du 29 novembre, provoqué par la perte de soutiens parlementaires de Pedro Sánchez, a été remporté par le Parti Populaire (environ 132-134 sièges selon les sources, en légère baisse par rapport à 2023) devant le PSOE (116 sièges, -5) ; PP et Vox (52 sièges) totaliseraient autour de 184-186 sièges, sous le seuil de majorité absolue de 176, laissant la formation d'un gouvernement incertaine. Aucune source fiable ne permet à ce stade de confirmer si le projet de décret royal sur les data centers (seuil relevé à 1 à 10 MW, dérogation hydrique pour les gigafactories IA comme Móra la Nova), en procédure d'urgence devant le Conseil d'État avant le scrutin, a été publié, retiré ou renvoyé au futur gouvernement — un institut économique avait demandé que la décision soit laissée à l'exécutif post-électoral. Point à rouvrir en priorité la semaine prochaine : il conditionne la trajectoire réglementaire de plusieurs dizaines de Md€ de projets fonciers espagnols (le secteur menaçait de retirer plus de 60 Md€ d'investissements).",
-      "source": "El Español / eldiario.es / La Nación / Ara",
-      "url": "https://www.elespanol.com/elecciones/generales/"
     },
     {
       "category": "legislation",
@@ -256,23 +321,6 @@
       "investors": "n.c."
     },
     {
-      "category": "land",
-      "title": "États-Unis (Cochise County, Arizona) : la procureure générale de l'Arizona demande un report du vote sur le campus data center de 6 GW lié à SpaceX, audience publique confirmée le 9 décembre",
-      "region": "Amérique du Nord",
-      "date": "2026-11-19",
-      "summary": "La procureure générale de l'Arizona, Kris Mayes, a demandé le 19 novembre au comté de Cochise de reporter sa décision sur le projet de campus data center de 6 GW (747 acres, ~50 Md$) porté par Tombstone Resources LLC le long de la Route 191, près de la centrale électrique AEPCO (Apache Generating Station) et largement attribué à SpaceX par la presse locale sans confirmation officielle ; elle demande une évaluation des impacts cumulés plutôt qu'un examen « phasé » projet par projet, et tiendra sa propre réunion publique le 3 décembre à Cochise. La Commission de planification et de zonage du comté maintient à ce stade son audience publique au 9 décembre (avancée à 14h à Bisbee en raison de l'affluence attendue) ; une pétition de plus de 2 400 signatures demande le rejet du permis d'usage spécifique déposé le 30 octobre, sur fond de tensions entre emplois promis (~5 500 emplois de construction) et inquiétudes sur l'eau.",
-      "source": "AZFamily / KJZZ / Construction Review Online",
-      "url": "https://www.azfamily.com/2026/11/19/ag-mayes-asks-cochise-county-delay-vote-50b-spacex-data-center/",
-      "mw": 6000,
-      "coords": [
-        32.098,
-        -109.89
-      ],
-      "poweredLand": true,
-      "owners": "Tombstone Resources LLC (lien SpaceX rapporté localement, non confirmé officiellement) · AEPCO (vendeur/fournisseur d'électricité)",
-      "investors": "n.c."
-    },
-    {
       "category": "power",
       "title": "États-Unis (Shackelford County, Texas) : le TCEQ autorise la centrale gaz de 2 582 MW de VoltaGrid alimentant le campus Frontier de Vantage (25 Md$), exploitation hors réseau",
       "region": "Amérique du Nord",
@@ -305,20 +353,6 @@
       "url": "https://www.loudounnow.com/news/loudoun-supervisors-approve-12-month-data-center-pause/article_595ee60a-6c09-427e-ac37-af7bde569964.html",
       "owners": "n.c.",
       "investors": "n.c."
-    },
-    {
-      "category": "land",
-      "title": "États-Unis (Hunt County, Texas) : Giga Energy signe un bail de 10 ans (1 Md$) pour 60 MW dédiés à un client cloud IA non identifié",
-      "region": "Amérique du Nord",
-      "date": "2026-11-17",
-      "summary": "Giga Energy a annoncé le 17 novembre un bail de 10 ans portant sur environ 1 Md$ pour 60 MW de capacité data center (« Project Clay » selon Reuters, « Project Marl » selon l'entreprise) dans le comté de Hunt (Texas), au profit d'un fournisseur cloud IA américain non identifié ; Giga Energy développe, détient et exploite le site, dont la construction a débuté en juillet 2026 pour une mise en service visée au printemps 2027. L'opération illustre la généralisation du modèle développeur-bailleur foncier+énergie à une échelle mid-size (hors méga-deals gigawatts).",
-      "source": "Giga Energy (communiqué) / Reuters / FourWeekMBA",
-      "url": "https://fourweekmba.com/ai-giga-energys-1b-60mw-texas-lease-1-67m-per-mw-a-year/",
-      "mw": 60,
-      "inv": 1000,
-      "poweredLand": true,
-      "owners": "Giga Energy (développeur/bailleur)",
-      "investors": "n.c. (client cloud IA non identifié)"
     },
     {
       "category": "market",
@@ -367,15 +401,6 @@
       "poweredLand": true,
       "owners": "Amazon Web Services",
       "investors": "n.c. (NIPSCO : centrale gaz et poste dédiés)"
-    },
-    {
-      "category": "market",
-      "title": "France (Île-de-France) : l'Institut Paris Région anticipe une puissance data centers multipliée par 6 à 8 d'ici 2040, l'énergie devient le critère clé d'implantation",
-      "region": "France",
-      "date": "2026-11",
-      "summary": "Une note rapide de l'Institut Paris Région publiée en novembre projette une hausse de la puissance installée des data centers franciliens d'environ 1 GW en 2025 à 6,5-8 GW en 2040, et une consommation passant de 1,7 TWh (2022) à environ 8,2 TWh en 2035 ; l'institut souligne que les data centers n'utilisent en moyenne que 20 à 40% de la puissance à laquelle ils sont raccordés et que la disponibilité du raccordement électrique devient le critère décisif d'implantation, RTE recensant fin 2025 environ 640 MW déjà raccordés sur 6 sites et près de 8 GW de raccordements en cours sur une cinquantaine de sites en Île-de-France.",
-      "source": "Institut Paris Région / Banque des Territoires / Les Énergies Renouvelables",
-      "url": "https://www.banquedesterritoires.fr/linstitut-paris-region-alerte-sur-lexplosion-des-besoins-electriques-des-datacenters-franciliens"
     },
     {
       "category": "land",
@@ -443,32 +468,26 @@
       "investors": "n.c."
     },
     {
-      "category": "land",
-      "title": "États-Unis (North Slope, Alaska) : l'État approuve un bail foncier de 50 ans pour le campus data center hors réseau de STAK Energy, jusqu'à 3 GW au gaz",
-      "region": "Amérique du Nord",
-      "date": "2026-11-10",
-      "summary": "Le Department of Natural Resources de l'Alaska a signé le 10 novembre la décision finale approuvant un bail de 50 ans sur 715,4 acres au profit de STAK Energy Corp, à environ 26 miles au sud de Deadhorse et 1 mile à l'ouest de la Dalton Highway, pour un campus data center alimenté par sa propre génération gazière (hors réseau Railbelt), avec un potentiel jusqu'à 3 GW ; STAK dispose d'un accord gazier de 15 ans avec ExxonMobil Alaska Production (approvisionnement encore à finaliser), l'investissement initial est estimé à environ 500 M$ par l'État, et aucun locataire final n'est encore nommé. 1 205 commentaires publics ont été reçus avant l'approbation ; des permis supplémentaires restent nécessaires avant toute construction.",
-      "source": "Alaska DNR / Alaska Beacon / Alaska Public Media / Baxtel",
-      "url": "https://alaskabeacon.com/2026/11/11/alaska-approves-50-year-land-lease-for-large-natural-gas-powered-data-center-in-the-arctic/",
-      "mw": 3000,
-      "inv": 500,
-      "coords": [
-        69.82,
-        -148.6
-      ],
-      "poweredLand": true,
-      "owners": "État de l'Alaska (foncier) · STAK Energy Corp (bail)",
-      "investors": "n.c. (locataire final non nommé ; accord gazier ExxonMobil Alaska Production)"
+      "category": "market",
+      "title": "France (Île-de-France) : l'Institut Paris Région anticipe une puissance data centers multipliée par 6 à 8 d'ici 2040, l'énergie devient le critère clé d'implantation",
+      "region": "France",
+      "date": "2026-11",
+      "summary": "Une note rapide de l'Institut Paris Région publiée en novembre projette une hausse de la puissance installée des data centers franciliens d'environ 1 GW en 2025 à 6,5-8 GW en 2040, et une consommation passant de 1,7 TWh (2022) à environ 8,2 TWh en 2035 ; l'institut souligne que les data centers n'utilisent en moyenne que 20 à 40% de la puissance à laquelle ils sont raccordés et que la disponibilité du raccordement électrique devient le critère décisif d'implantation, RTE recensant fin 2025 environ 640 MW déjà raccordés sur 6 sites et près de 8 GW de raccordements en cours sur une cinquantaine de sites en Île-de-France.",
+      "source": "Institut Paris Région / Banque des Territoires / Les Énergies Renouvelables",
+      "url": "https://www.banquedesterritoires.fr/linstitut-paris-region-alerte-sur-lexplosion-des-besoins-electriques-des-datacenters-franciliens"
     },
     {
-      "category": "power",
-      "title": "Norvège : Statnett suspend toute nouvelle réservation de capacité réseau pour les data centers jusqu'au 1er août 2027",
-      "region": "Europe",
-      "date": "2026-11-09",
-      "summary": "Le gestionnaire de réseau norvégien Statnett a annoncé le 9 novembre suspendre les nouvelles demandes de réservation de capacité et les nouvelles demandes d'agrément de fonctionnement pour les data centers, pause valable jusqu'au 1er août 2027 au plus tard, le temps d'élaborer des règles techniques sur la tenue aux perturbations réseau ; le pipeline norvégien affiche environ 800 MW déjà raccordés, 4 200 MW réservés, 9 100 MW en file d'attente et jusqu'à 18 000 MW de demandes additionnelles, pour une pointe de consommation nationale d'environ 25 000 MW. Le gouvernement norvégien a annoncé le même jour un projet de régime de licence obligatoire pour l'implantation de data centers — un coup de frein direct à la disponibilité de foncier énergisé en Scandinavie, marché jusqu'ici privilégié (notamment par Polar DC Group).",
-      "source": "Reuters / Baxtel / Enerdata / CMS Law",
-      "url": "https://baxtel.com/news/norway-grid-operator-statnett-halts-new-data-center-capacity-reservations",
-      "owners": "n.c.",
+      "category": "land",
+      "title": "France (Escaudain, Nord) : Data4 confirme son plus grand campus data centers (5 Md€, 700 MW) sur l'ancienne friche sidérurgique Usinor des Soufflantes",
+      "region": "France",
+      "date": "2026-Q2",
+      "summary": "Data4, désigné partenaire exclusif par l'agglomération de La Porte du Hainaut, a confirmé le 12 juin 2026 le lancement de son plus grand campus data centers en France (environ 5 Md€ d'investissement, 700 MW de puissance, quatre data centers, ~2 400 emplois permanents visés), sur l'ancienne friche industrielle sidérurgique Usinor du Parc des Soufflantes à Escaudain (33 à 38 hectares selon les sources, près de Valenciennes), raccordé au réseau RTE, mise en service visée à partir de 2030 — un cas emblématique de reconversion de foncier industriel déjà énergisé dans les Hauts-de-France, marché français jusqu'ici moins exposé que l'Île-de-France ou PACA.",
+      "source": "Data4 (communiqué) / Le Journal des Entreprises / La Gazette France",
+      "url": "https://www.data4group.com/en/?p=35873",
+      "mw": 700,
+      "inv": 5400,
+      "poweredLand": true,
+      "owners": "Data4",
       "investors": "n.c."
     },
     {
@@ -526,20 +545,6 @@
       "inv": 54000,
       "owners": "MGX (70%) · Bpifrance (25%) · NVIDIA (4%) · Mistral AI (1%)",
       "investors": "MGX · Bpifrance · NVIDIA"
-    },
-    {
-      "category": "land",
-      "title": "France (Escaudain, Nord) : Data4 confirme son plus grand campus data centers (5 Md€, 700 MW) sur l'ancienne friche sidérurgique Usinor des Soufflantes",
-      "region": "France",
-      "date": "2026-Q2",
-      "summary": "Data4, désigné partenaire exclusif par l'agglomération de La Porte du Hainaut, a confirmé le 12 juin 2026 le lancement de son plus grand campus data centers en France (environ 5 Md€ d'investissement, 700 MW de puissance, quatre data centers, ~2 400 emplois permanents visés), sur l'ancienne friche industrielle sidérurgique Usinor du Parc des Soufflantes à Escaudain (33 à 38 hectares selon les sources, près de Valenciennes), raccordé au réseau RTE, mise en service visée à partir de 2030 — un cas emblématique de reconversion de foncier industriel déjà énergisé dans les Hauts-de-France, marché français jusqu'ici moins exposé que l'Île-de-France ou PACA.",
-      "source": "Data4 (communiqué) / Le Journal des Entreprises / La Gazette France",
-      "url": "https://www.data4group.com/en/?p=35873",
-      "mw": 700,
-      "inv": 5400,
-      "poweredLand": true,
-      "owners": "Data4",
-      "investors": "n.c."
     }
   ]
 }
