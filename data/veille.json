@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-10",
   "keyTakeaways": [
-    "Le gel réglementaire du foncier énergisé s'étend à l'Europe du Nord : après la Norvège (9 novembre), la Suède a suspendu le 3 décembre tout nouveau raccordement réseau pour les charges de 50 MW et plus jusqu'au 30 juin 2027, rejoignant le Danemark — la Scandinavie, longtemps marché privilégié du « powered land », se referme progressivement aux data centers.",
-    "Aux États-Unis, le sort du méga-campus SpaceX de 6 GW (~50 Md$) en Arizona se précise à quelques heures de l'audience du 9 décembre : les services d'urbanisme du comté de Cochise ont recommandé l'approbation sous 13 conditions (dont un plafond d'eau strict), malgré la demande de report de la procureure générale de l'Arizona et l'extension de 600 acres demandée in extremis.",
-    "Le Texas continue d'absorber la demande de foncier pré-raccordé à grande échelle : Fluidstack dépose les permis pour ses deux premiers bâtiments (1,8 Md$ chacun) de son campus de 1 100 acres à Harlingen (Cameron County), première phase à 4 Md$ pour 1,5 GW, alimentée par une sous-station dédiée AEP Texas sans aide fiscale.",
-    "Les pauses réglementaires locales se multiplient aussi hors des États-Unis : le Queensland australien suspend pour 60 jours ouvrés la décision sur le campus de 1,44 GW de Zerra DC (premier site d'Anthropic en Australie) près de Dalby, tandis qu'aux États-Unis la pause de Nashville sur les permis data centers s'est achevée le 1er décembre sans résoudre le dossier contesté de DC Blox.",
-    "Toujours aucune actualité nouvelle sur les trois acteurs spécifiquement surveillés par Noémie : Polarise reste sur son annonce du 12 novembre (150 MW Allemagne), Aurora Infra ne correspond à aucun acteur data center identifié (Aurora Infrastructure Oy, opérateur de réseaux électriques nordiques basé à Espoo et filiale d'Equitix, reste la piste la plus proche par le nom, sans lien data center confirmé), et La Française de l'Énergie (FDE) n'a publié aucune communication liée aux data centers malgré des recherches ciblées incluant LinkedIn."
+    "Le foncier industriel « légataire de puissance » reste le schéma dominant du powered land : SoftBank dépose une demande de permis air TCEQ pour son campus « Southridge » sur l'ancien site de l'aluminerie Alcoa (comté de Milam/Lee, Texas), confirmant l'attractivité des friches énergo-industrielles à côté des sites Stargate/SB Energy déjà engagés dans le même bassin.",
+    "Le durcissement réglementaire se diffuse désormais au Royaume-Uni : le conseil de Hertsmere a rejeté le 26 novembre le campus de 200 MW (1,3 Md£) d'Ark Data Centres près de Watford malgré l'avis favorable des services d'urbanisme ; le statut d'« infrastructure critique nationale » des data centers au Royaume-Uni pourrait toutefois permettre un recours ministériel, une voie à surveiller pour les dossiers bloqués localement. Parallèlement, l'audience tant attendue du 9 décembre sur le campus SpaceX de 6 GW en Arizona (Cochise County) s'est bien tenue, mais aucun résultat de vote n'était encore rapporté publiquement à la date de cette veille.",
+    "Le Wyoming illustre la fragilité des dossiers même avancés : le State Board of Land Commissioners a ajourné sans nouvelle date, le 3 décembre, son vote sur la fermeture au public de 1 700 acres de terres domaniales destinées au micro-réseau gaz de 2 GW de Tallgrass et à une filiale de Google (Jupiter Star Holdings), sur fond de désaccord entre le gouverneur Gordon et le secrétaire d'État Gray concernant l'évaluation du foncier (27 000 $/acre contestés).",
+    "L'Asie-Pacifique continue de monter en puissance comme relais de croissance : le groupe Adani évoque un projet de data center IA avec Microsoft dans le hub industriel de Dholera (Gujarat), aux côtés des 20 Md$ d'investissements additionnels d'AirTrunk au Japon — une diversification géographique qui pourrait à terme desserrer la pression sur le foncier énergisé nord-américain et européen.",
+    "Toujours aucune actualité nouvelle confirmée sur les trois acteurs spécifiquement surveillés par Noémie : Polarise reste sur son annonce du 12 novembre (150 MW Allemagne), Aurora Infra ne correspond à aucun acteur data center identifié avec certitude (une start-up finlandaise distincte, Aurora Energy Valley Oy, dit chercher du foncier pour des « AI Factories » de 10 MW à 1 GW en Finlande, sans lien confirmé), et La Française de l'Énergie (FDE) n'a publié aucune communication liée aux data centers malgré des recherches ciblées incluant LinkedIn."
   ],
   "items": [
     {
@@ -13,7 +13,7 @@
       "title": "États-Unis (Cochise County, Arizona) : SpaceX demande le rezonage de 600 acres supplémentaires pour son campus data center de 6 GW, trois jours après la clôture des commentaires publics",
       "region": "Amérique du Nord",
       "date": "2026-12-07",
-      "summary": "Selon KJZZ et KOLD, SpaceX (via Tombstone Resources LLC) a déposé le 4 décembre une demande portant la superficie totale de son projet de campus data center de 6 GW (~50 Md$) près de Willcox (Cochise County, Arizona) à plus de 1 300 acres (747 acres initiaux + 600 acres supplémentaires en cours d'acquisition), pour accueillir notamment un parc de batteries et des infrastructures de sous-station, trois jours après la clôture de la période de commentaires publics ; l'audience de la commission de planification et de zonage reste fixée au 9 décembre à Bisbee, malgré la demande de report de la procureure générale Kris Mayes.",
+      "summary": "Selon KJZZ et KOLD, SpaceX (via Tombstone Resources LLC) a déposé le 4 décembre une demande portant la superficie totale de son projet de campus data center de 6 GW (~50 Md$) près de Willcox (Cochise County, Arizona) à plus de 1 300 acres (747 acres initiaux + 600 acres supplémentaires en cours d'acquisition), pour accueillir notamment un parc de batteries et des infrastructures de sous-station, trois jours après la clôture de la période de commentaires publics ; l'audience de la commission de planification et de zonage s'est tenue le 9 décembre à Bisbee, malgré la demande de report de la procureure générale Kris Mayes, mais aucun résultat de vote n'était encore publiquement rapporté au 10 décembre.",
       "source": "KJZZ / KOLD News 13",
       "url": "https://www.kjzz.org/business/2026-12-07/spacex-adds-600-acres-to-cochise-county-data-center-proposal-3-days-after-public-comment-closed",
       "mw": 6000,
@@ -76,6 +76,22 @@
       "investors": "n.c."
     },
     {
+      "category": "land",
+      "title": "États-Unis (comté de Milam/Lee, Texas) : SoftBank dépose une demande de permis air TCEQ pour son campus data center « Southridge » sur l'ancien site industriel de l'aluminerie Alcoa",
+      "region": "Amérique du Nord",
+      "date": "2026-12-05",
+      "summary": "SoftBank (SB Energy) a déposé auprès de la Texas Commission on Environmental Quality une demande de permis air pour un campus data center baptisé « Southridge », sur une partie de l'ancien site de l'aluminerie Alcoa (fermée en 2008) près de Rockdale, dans le cadre de la reconversion « Sandow Lakes Ranch » (31 000 à 33 000 acres selon les sources, dont environ 4 709 acres déjà acquis par des entités liées à SoftBank) ; le dossier reste en instruction (reçu le 19 novembre), un collectif local (« Move the Gas Plant ») contestant la demande, et ni la puissance ni le mode d'alimentation électrique (possible centrale gaz dédiée déjà permise sur le site) n'ont été confirmés par SoftBank. Le site se trouve dans le même bassin que le campus Freebird de SB Energy pour le programme Stargate d'OpenAI, également dans le comté de Milam.",
+      "source": "DataCenterDynamics / Baxtel / The Real Deal",
+      "url": "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/",
+      "coords": [
+        30.6577,
+        -97.0122
+      ],
+      "poweredLand": true,
+      "owners": "SoftBank / SB Energy (via entités foncières sur l'ancien site Alcoa « Sandow Lakes Ranch »)",
+      "investors": "n.c."
+    },
+    {
       "category": "construction",
       "title": "Japon : AirTrunk (Macquarie/Blackstone) annonce environ 20 Md$ d'investissements additionnels pour plus de 900 MW de nouveaux campus data centers",
       "region": "Asie",
@@ -104,23 +120,6 @@
       ],
       "poweredLand": true,
       "owners": "Tombstone Resources LLC (lien SpaceX rapporté localement, non confirmé officiellement)",
-      "investors": "n.c."
-    },
-    {
-      "category": "power",
-      "title": "États-Unis (Cochise County, Arizona) : la coopérative électrique SSVEC indique que l'alimentation du campus SpaceX de 6 GW serait entièrement interruptible",
-      "region": "Amérique du Nord",
-      "date": "2026-12-03",
-      "summary": "À quelques jours de l'audience publique du 9 décembre sur le campus data center de 6 GW (~50 Md$) attribué localement à SpaceX près de Willcox, la coopérative Sulphur Springs Valley Electric Cooperative a indiqué au comté de Cochise que toute puissance qu'elle fournirait au projet serait entièrement interruptible, l'Arizona Electric Power Cooperative assurant la fourniture de gros et le transport ; SpaceX propose par ailleurs de transférer 3,6 Md$ de travaux de renforcement réseau à AEPCO, sans centrale sur site. La procureure générale de l'Arizona maintient sa demande de report du vote du 9 décembre et doit tenir sa propre réunion publique le 3 décembre.",
-      "source": "Data Center View / Tesla North / Political.org",
-      "url": "https://datacenterview.substack.com/p/data-center-view-december-3-2026",
-      "mw": 6000,
-      "coords": [
-        32.098,
-        -109.89
-      ],
-      "poweredLand": true,
-      "owners": "n.c. (lien SpaceX rapporté localement, non confirmé officiellement)",
       "investors": "n.c."
     },
     {
@@ -178,6 +177,20 @@
       "investors": "n.c."
     },
     {
+      "category": "land",
+      "title": "États-Unis (Laramie County, Wyoming) : le State Board of Land Commissioners ajourne sans nouvelle date son vote sur la fermeture au public de 1 700 acres de terres domaniales destinées au micro-réseau gaz de 2 GW de Tallgrass et à une filiale de Google",
+      "region": "Amérique du Nord",
+      "date": "2026-12-03",
+      "summary": "Réuni le 3 décembre, le Wyoming State Board of Land Commissioners a ajourné, sans fixer de nouvelle date, sa décision sur deux baux spéciaux portant sur environ 1 700 acres de terres domaniales (trust land, auparavant louées pour le pâturage) au sud de Cheyenne : l'un pour Cheyenne Power Hub LLC (filiale de Tallgrass Energy, micro-réseau gaz d'environ 2 GW, projet « Cheyenne Power Hub II » évalué à ~7 Md$), l'autre pour Jupiter Star Holdings LLC, filiale de Google ; le gouverneur Mark Gordon et le secrétaire d'État Chuck Gray s'y sont à nouveau opposés publiquement, un élu de Cheyenne demandant de vérifier l'évaluation foncière de 27 000 $/acre retenue avant tout engagement. L'Office of State Lands and Investments avait pourtant recommandé l'approbation ; le dossier illustre la fragilité des transactions de foncier énergisé même à un stade avancé.",
+      "source": "Cowboy State Daily / WyoFile / States Newsroom",
+      "url": "https://cowboystatedaily.com/2026/12/03/gordon-gray-clash-again-as-board-delays-vote-on-public-land-data-center-lease/",
+      "mw": 2000,
+      "inv": 7000,
+      "poweredLand": true,
+      "owners": "Tallgrass Energy (Cheyenne Power Hub LLC) · Jupiter Star Holdings LLC (filiale de Google)",
+      "investors": "n.c."
+    },
+    {
       "category": "power",
       "title": "États-Unis (Bryant Ranch, près de Midland, Texas) : Vistra, Diamondback Energy et Helix Digital Infrastructure lancent une coentreprise de 2,3 Md$ pour un « pont vers le réseau » de 486 MW sur un campus data center IA",
       "region": "Amérique du Nord",
@@ -196,7 +209,7 @@
       "title": "États-Unis (Louisiane) : des propriétaires fonciers saisissent la justice pour bloquer le vote sur 7 centrales gaz Entergy destinées au data center Meta",
       "region": "Amérique du Nord",
       "date": "2026-12-02",
-      "summary": "Des propriétaires fonciers et associations ont déposé le 2 décembre un recours à Baton Rouge pour empêcher la Louisiana Public Service Commission de voter (désormais prévu le 16 décembre) l'approbation accélérée de 7 centrales gaz Entergy et environ 250 miles de nouvelles lignes à haute tension au service du campus data center Meta/Hyperion, certains tracés menaçant d'exproprier leurs terres.",
+      "summary": "Des propriétaires fonciers et associations ont déposé le 2 décembre un recours à Baton Rouge pour empêcher la Louisiana Public Service Commission de voter (désormais prévu le 16 décembre) l'approbation accélérée de 7 centrales gaz Entergy et environ 250 miles de nouvelles lignes à haute tension au service du campus data center Meta/Hyperion, certains tracés menaçant d'exproprier leurs terres ; la coalition de riverains demande en parallèle une injonction pour suspendre tout vote fondé sur la « Lightning Directive », qu'elle juge inconstitutionnelle, sans qu'une décision du juge n'ait encore été rapportée à la date de cette veille.",
       "source": "WAFB / WWNO",
       "url": "https://www.wafb.com/2026/12/02/louisiana-landowners-sue-block-psc-vote-power-plants-meta-data-center/",
       "owners": "n.c.",
@@ -214,20 +227,6 @@
       "investors": "n.c."
     },
     {
-      "category": "land",
-      "title": "États-Unis (Laramie County, Wyoming) : le State Board of Land Commissioners vote le 3 décembre sur la fermeture au public de 1 700 acres de terres domaniales pour le micro-réseau gaz de 2 GW de Tallgrass (« Cheyenne Power Hub II », ~7 Md$)",
-      "region": "Amérique du Nord",
-      "date": "2026-12-01",
-      "summary": "Le Wyoming State Board of Land Commissioners doit voter le 3 décembre sur un bail spécial, recommandé par l'Office of State Lands and Investments, fermant au public environ 1 700 acres de terres domaniales (trust land) au sud de Cheyenne, auparavant louées pour le pâturage, au profit de Jupiter Star Holdings LLC et Cheyenne Power Hub LLC (filiales de Tallgrass Energy) : un micro-réseau gaz d'environ 2 GW (projet évalué à ~7 Md$) alimentant directement des campus data centers, avec un premier terme de 5 ans à partir du 1er janvier 2027 pouvant s'étendre jusqu'à 70 ans ; le dossier suscite une opposition citoyenne croissante (pétition Change.org, sondage de l'Université du Wyoming ne recensant que 30% de soutien aux grands projets data centers IA dans l'État).",
-      "source": "Construction Review Online / Wisevoter / GSM Global News / Buffalo Bulletin",
-      "url": "https://constructionreviewonline.com/cheyenne-power-hub-project-7bn-energy-build-faces-1700-acre-public-land-closure-in-wyoming/",
-      "mw": 2000,
-      "inv": 7000,
-      "poweredLand": true,
-      "owners": "Tallgrass Energy (Jupiter Star Holdings LLC · Cheyenne Power Hub LLC)",
-      "investors": "n.c."
-    },
-    {
       "category": "market",
       "title": "États-Unis : Hut 8 signe un bail IA de 7,2 Md$ sur 18 ans portant sur 200 MW de capacité déjà énergisée, portant son carnet de baux à 35,4 Md$",
       "region": "Amérique du Nord",
@@ -242,16 +241,19 @@
       "investors": "n.c. (développeur IA de pointe non identifié, locataire)"
     },
     {
-      "category": "competition",
-      "title": "Suède (Stockholm) : nLighten (I Squared Capital) achète le data center Verizon de Stockholm, entrée sur le marché nordique",
-      "region": "Europe",
+      "category": "construction",
+      "title": "Inde (Dholera, Gujarat) : Gautam Adani annonce un projet de data center IA avec Microsoft dans le hub industriel de Dholera",
+      "region": "Asie",
       "date": "2026-12-01",
-      "summary": "nLighten, portefeuille d'I Squared Capital, a annoncé le 1er décembre l'acquisition du data center Verizon de Lunda (Stockholm), sa première implantation nordique, portant son parc à plus de 30 sites dans 8 pays européens ; montant non communiqué. Le site est déjà opérationnel et raccordé, nLighten prévoyant un raccordement au réseau de chaleur urbain de Stockholm.",
-      "source": "Dealroom / ITPro / Solutions Numériques",
-      "url": "https://dealroom.co/news/178144-nlighten-buys-verizon-s-stockholm-data-center-to-enter-sweden/",
-      "poweredLand": true,
-      "owners": "Verizon (vendeur)",
-      "investors": "nLighten (I Squared Capital)"
+      "summary": "Le président du groupe Adani, Gautam Adani, a déclaré dans un entretien au Hindu BusinessLine qu'un projet de data center IA avec Microsoft était prévu à Dholera (Gujarat), sans en préciser l'investissement, la puissance ni le calendrier ; Dholera, où Tata Electronics construit la première usine de semi-conducteurs commerciale d'Inde, s'affirme comme un nouveau hub industriel et numérique. Le projet s'inscrit dans l'engagement plus large d'Adani (100 Md$ d'ici 2035 pour 5 GW de capacité data center IA alimentée en énergies vertes, annoncé en février 2026) et dans ses partenariats existants avec Microsoft (Hyderabad, Pune) et Google (Visakhapatnam).",
+      "source": "Hindu BusinessLine (via Indian Infrastructure / Baxtel / W.Media)",
+      "url": "https://indianinfrastructure.com/news/microsoft-partners-adani-group-to-build-a-data-centre-in-dholera-gujarat-12873099",
+      "coords": [
+        22.2587,
+        72.1925
+      ],
+      "owners": "Adani Group",
+      "investors": "Microsoft (partenaire pressenti) · n.c."
     },
     {
       "category": "legislation",
@@ -272,6 +274,23 @@
       "summary": "Au lendemain des élections générales du 29 novembre, les décomptes confirmés situent le Parti Populaire d'Alberto Núñez Feijóo et ses alliés (Vox, UPN) autour de 186 sièges sur 350, une majorité absolue ; Pedro Sánchez a félicité son rival et ne formera pas de quatrième gouvernement. Feijóo doit désormais conclure un accord de coalition avec Santiago Abascal (Vox) avant la réunion du nouveau Parlement prévue le 23 décembre — une clarification politique qui devrait permettre de trancher dans les prochaines semaines le sort du décret data centers approuvé le 20 novembre (seuil 10 MW, 80% de renouvelables additionnelles, délestage sans compensation), jusqu'ici suspendu à la formation du gouvernement.",
       "source": "Euronews / Deseret News / SCMP",
       "url": "https://fr.euronews.com/2026/11/29/lespagne-choisit-lalternance-le-pp-et-vox-en-passe-de-decrocher-la-majorite-absolue"
+    },
+    {
+      "category": "legislation",
+      "title": "Royaume-Uni (Watford, Hertfordshire) : le conseil de Hertsmere rejette le campus data center de 200 MW (1,3 Md£) d'Ark Data Centres malgré l'avis favorable des services d'urbanisme",
+      "region": "Europe",
+      "date": "2026-11-26",
+      "summary": "La commission d'urbanisme du Hertsmere Borough Council a voté le 26 novembre (8 voix contre, 5 pour) le rejet du campus data center de 200 MW proposé par Ark Data Centres sur l'ancien site de l'hôtel Mercure (Tylers Way, près de Watford, Royaume-Uni), évalué à environ 1,3 Md£ (~1,7 Md$), malgré la recommandation d'approbation des services d'urbanisme ; la décision reste contestable, le gouvernement britannique ayant classé les data centers comme « infrastructure critique nationale », statut qui permettrait en théorie à l'État de passer outre un refus local en appel.",
+      "source": "Baxtel / DataCenterDynamics / ITPro",
+      "url": "https://www.itpro.com/uk/infrastructure/data-centres/permission-for-pound1-billion-hertfordshire-data-center-refused-over-environmental-concerns",
+      "mw": 200,
+      "inv": 1300,
+      "coords": [
+        51.656,
+        -0.396
+      ],
+      "owners": "Ark Data Centres",
+      "investors": "n.c."
     },
     {
       "category": "legislation",
