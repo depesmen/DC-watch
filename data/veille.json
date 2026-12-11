@@ -1,13 +1,30 @@
 {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "keyTakeaways": [
-    "Le foncier industriel « légataire de puissance » reste le schéma dominant du powered land : SoftBank dépose une demande de permis air TCEQ pour son campus « Southridge » sur l'ancien site de l'aluminerie Alcoa (comté de Milam/Lee, Texas), confirmant l'attractivité des friches énergo-industrielles à côté des sites Stargate/SB Energy déjà engagés dans le même bassin.",
-    "Le durcissement réglementaire se diffuse désormais au Royaume-Uni : le conseil de Hertsmere a rejeté le 26 novembre le campus de 200 MW (1,3 Md£) d'Ark Data Centres près de Watford malgré l'avis favorable des services d'urbanisme ; le statut d'« infrastructure critique nationale » des data centers au Royaume-Uni pourrait toutefois permettre un recours ministériel, une voie à surveiller pour les dossiers bloqués localement. Parallèlement, l'audience tant attendue du 9 décembre sur le campus SpaceX de 6 GW en Arizona (Cochise County) s'est bien tenue, mais aucun résultat de vote n'était encore rapporté publiquement à la date de cette veille.",
-    "Le Wyoming illustre la fragilité des dossiers même avancés : le State Board of Land Commissioners a ajourné sans nouvelle date, le 3 décembre, son vote sur la fermeture au public de 1 700 acres de terres domaniales destinées au micro-réseau gaz de 2 GW de Tallgrass et à une filiale de Google (Jupiter Star Holdings), sur fond de désaccord entre le gouverneur Gordon et le secrétaire d'État Gray concernant l'évaluation du foncier (27 000 $/acre contestés).",
-    "L'Asie-Pacifique continue de monter en puissance comme relais de croissance : le groupe Adani évoque un projet de data center IA avec Microsoft dans le hub industriel de Dholera (Gujarat), aux côtés des 20 Md$ d'investissements additionnels d'AirTrunk au Japon — une diversification géographique qui pourrait à terme desserrer la pression sur le foncier énergisé nord-américain et européen.",
-    "Toujours aucune actualité nouvelle confirmée sur les trois acteurs spécifiquement surveillés par Noémie : Polarise reste sur son annonce du 12 novembre (150 MW Allemagne), Aurora Infra ne correspond à aucun acteur data center identifié avec certitude (une start-up finlandaise distincte, Aurora Energy Valley Oy, dit chercher du foncier pour des « AI Factories » de 10 MW à 1 GW en Finlande, sans lien confirmé), et La Française de l'Énergie (FDE) n'a publié aucune communication liée aux data centers malgré des recherches ciblées incluant LinkedIn."
+    "Le foncier industriel énergisé continue d'attirer les grands opérateurs en Europe : Digital Realty a sécurisé le 8 décembre 65 acres sur le site aluminium de Speira à Neuss (Allemagne, bassin Rhin-Ruhr), pour un campus pouvant atteindre 264 MW — nouvel exemple de reconversion de friche industrielle, dans la continuité des cas Farciennes (Google, Belgique) et Saint-Louis (Marseille).",
+    "Google a confirmé le 2 décembre un investissement de 17 Md$ sur son campus déjà engagé de Columbia County (Géorgie), avec 1,9 GW de puissance approuvée par Georgia Power et un volet social (formation d'électriciens, aide à la facture énergétique) — illustrant la stratégie désormais systématique des hyperscalers consistant à sécuriser puissance et acceptabilité locale sur des sites déjà engagés plutôt que sur du foncier brut.",
+    "Le mouvement de pauses réglementaires locales aux États-Unis continue de s'étendre : Denton (Texas) a voté le 1er décembre un moratoire de 90 jours sur les nouveaux data centers (projets Core Scientific et WAHA/Qumulus AI exemptés), et Bulloch County (Géorgie) a prolongé le sien jusqu'à mi-2027 — un signal supplémentaire que le foncier déjà engagé reste mieux protégé que les nouvelles implantations.",
+    "Aucun résultat du vote du 9 décembre de la commission de Cochise County sur le campus SpaceX de 6 GW (Arizona) n'a encore été rapporté publiquement malgré la tenue de l'audience — un dossier toujours à surveiller pour son issue et ses implications sur le foncier élargi (+600 acres demandés).",
+    "Toujours aucune actualité nouvelle confirmée sur Aurora Infra ou La Française de l'Énergie (FDE) en lien avec les data centers malgré des recherches ciblées incluant LinkedIn ; Polarise reste sur son annonce du 12 novembre (150 MW Allemagne)."
   ],
   "items": [
+    {
+      "category": "land",
+      "title": "Allemagne (Neuss, Rhénanie) : Digital Realty acquiert 65 acres sur le site aluminium de Speira pour un campus pouvant atteindre 264 MW",
+      "region": "Europe",
+      "date": "2026-12-08",
+      "summary": "Digital Realty a annoncé le 8 décembre un accord pour acquérir une parcelle de 65 acres sur le site industriel de Speira (aluminium, Rheinwerk) à Neuss, près de Düsseldorf, afin d'y développer un campus data center de trois bâtiments pouvant atteindre 264 MW de capacité combinée (hyperscale, IA, colocation entreprise) ; l'acquisition reste soumise aux conditions de closing habituelles, et Digital Realty évalue une valorisation de la chaleur résiduelle pour le réseau de chaleur local de Neuss.",
+      "source": "DataCenterDynamics / bebeez / BlackRidge Research",
+      "url": "https://bebeez.eu/2026/12/08/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/",
+      "mw": 264,
+      "coords": [
+        51.1981,
+        6.6936
+      ],
+      "poweredLand": true,
+      "owners": "Speira (foncier, cédant) · Digital Realty (acquéreur)",
+      "investors": "n.c."
+    },
     {
       "category": "land",
       "title": "États-Unis (Cochise County, Arizona) : SpaceX demande le rezonage de 600 acres supplémentaires pour son campus data center de 6 GW, trois jours après la clôture des commentaires publics",
@@ -191,6 +208,24 @@
       "investors": "n.c."
     },
     {
+      "category": "construction",
+      "title": "États-Unis (Columbia County, Géorgie) : Google confirme un investissement de 17 Md$ sur son campus data center déjà engagé, 1,9 GW approuvés par Georgia Power",
+      "region": "Amérique du Nord",
+      "date": "2026-12-02",
+      "summary": "Google a précisé le 2 décembre que son campus data center en construction à Columbia County (Géorgie, près d'Augusta), déjà engagé via un accord approuvé en août par l'autorité de développement économique locale, représente un investissement d'au moins 17 Md$ ; Georgia Power a approuvé une demande de puissance de 1,9 GW pour le site. Google accompagne l'annonce de 1 M$ versés à chaque centre d'apprentissage IBEW/NECA de Géorgie (objectif 2 700 nouveaux électriciens formés d'ici 2030) et porte son fonds d'aide à la facture énergétique locale à 15 M$ ; aucun calendrier de mise en service ni accord tarifaire avec Georgia Power n'a été communiqué.",
+      "source": "WRDW / American Bazaar / ConstructConnect",
+      "url": "https://www.wrdw.com/2026/12/02/google-announces-new-investments-columbia-county-tied-17b-data-center/",
+      "inv": 17000,
+      "mw": 1900,
+      "coords": [
+        33.5,
+        -82.15
+      ],
+      "poweredLand": true,
+      "owners": "Google (Alphabet)",
+      "investors": "n.c."
+    },
+    {
       "category": "power",
       "title": "États-Unis (Bryant Ranch, près de Midland, Texas) : Vistra, Diamondback Energy et Helix Digital Infrastructure lancent une coentreprise de 2,3 Md$ pour un « pont vers le réseau » de 486 MW sur un campus data center IA",
       "region": "Amérique du Nord",
@@ -224,6 +259,28 @@
       "source": "WRDW",
       "url": "https://www.wrdw.com/2026/12/02/questions-remain-about-costs-protections-augusta-data-center-after-delayed-vote/",
       "owners": "3G Investments LLC (pour Nixon Trusts)",
+      "investors": "n.c."
+    },
+    {
+      "category": "legislation",
+      "title": "États-Unis (Denton, Texas) : le conseil municipal adopte un moratoire de 90 jours sur les nouveaux data centers, extensible à 180 jours",
+      "region": "Amérique du Nord",
+      "date": "2026-12-01",
+      "summary": "Le conseil municipal de Denton (Texas) a voté à l'unanimité (6-0) le 1er décembre un moratoire de 90 jours sur l'acceptation et l'instruction des nouvelles demandes de data centers (permis de construire, accords de service public), extensible une fois à 180 jours selon le droit texan ; les deux grands projets déjà approuvés sur du foncier municipal (Core Scientific et WAHA/Qumulus AI) restent exemptés. La loi texane interdit toute nouvelle pause pendant deux ans après l'expiration de celle-ci.",
+      "source": "Community Impact / Fox4 / GovTech",
+      "url": "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/",
+      "owners": "n.c.",
+      "investors": "n.c."
+    },
+    {
+      "category": "legislation",
+      "title": "États-Unis (Bulloch County, Géorgie) : les commissaires prolongent la pause sur les permis data centers jusqu'à mi-2027",
+      "region": "Amérique du Nord",
+      "date": "2026-12-01",
+      "summary": "Les commissaires de Bulloch County (Géorgie) ont voté le 1er décembre la prolongation de leur moratoire sur les nouveaux permis data centers, qui devait expirer le 31 décembre ; les sources divergent sur l'échéance exacte (fin juin 2027 selon WTOC, 1er juillet 2027 ou adoption d'une ordonnance dédiée selon BlackRidge Research). Le comté avait précédemment échoué en août à adopter un amendement définissant le cadre réglementaire applicable aux data centers.",
+      "source": "WTOC / BlackRidge Research / Statesboro Herald",
+      "url": "https://www.wtoc.com/2026/12/02/bulloch-county-extends-data-center-permit-pause-through-june-2027/",
+      "owners": "n.c.",
       "investors": "n.c."
     },
     {
@@ -388,66 +445,6 @@
       "investors": "Blackstone Digital Infrastructure Trust (75,1%)"
     },
     {
-      "category": "power",
-      "title": "États-Unis (Starbase, Texas) : le régulateur environnemental texan (TCEQ) reprend l'instruction des permis data centers et délivre à SpaceX un permis air pour 43 turbines gaz (1 456 MW) au projet Starbase",
-      "region": "Amérique du Nord",
-      "date": "2026-11-16",
-      "summary": "Après la pause générale sur les nouveaux permis environnementaux pour data centers décrétée par le gouverneur Abbott le 21 septembre (en attente d'un audit de l'ERCOT sur les files d'attente de raccordement), la Texas Commission on Environmental Quality a repris l'instruction des dossiers le 16 novembre et délivré dans la foulée à SpaceX un permis air portant sur 43 turbines gaz pour une capacité totale de 1 456 MW, destiné au projet de data center de 24 Md$ à Starbase (Cameron County) ; l'association Public Citizen dénonce une procédure sans avis public préalable.",
-      "source": "DataCenterDynamics / Fox4/Fox7/Fox26 / Public Citizen",
-      "url": "https://datacenterdynamics.com/en/news/texas-environmental-regulator-resumes-data-center-permitting-following-ercot-review",
-      "mw": 1456,
-      "coords": [
-        25.997,
-        -97.157
-      ],
-      "poweredLand": true,
-      "owners": "SpaceX (non confirmé officiellement)",
-      "investors": "n.c."
-    },
-    {
-      "category": "construction",
-      "title": "États-Unis (Wheatfield, Jasper County, Indiana) : AWS démarre la construction du campus « Project Rise » (7 Md$), centrale gaz et poste électrique dédiés de NIPSCO",
-      "region": "Amérique du Nord",
-      "date": "2026-11-16",
-      "summary": "Amazon Web Services a démarré la construction de son campus « Project Rise » à Wheatfield (comté de Jasper, Indiana), sur 304 acres rachetés à l'utility NIPSCO à proximité de sa centrale Schahfer ; l'investissement est évalué à environ 7 Md$ (jusqu'à 9 bâtiments), pour environ 250 emplois permanents, AWS versant 98 M$ de taxes anticipées et 25 M$ pour l'eau publique de la commune. NIPSCO construit en parallèle une centrale gaz et un poste de pointe dédiés pour alimenter le site, un nouvel exemple de foncier énergisé co-développé avec l'utility locale.",
-      "source": "DataCenterDynamics / Baxtel / FourWeekMBA",
-      "url": "https://baxtel.com/news/aws-breaks-ground-on-7-billion-project-rise-campus-in-indiana",
-      "inv": 7000,
-      "coords": [
-        41.218,
-        -87.084
-      ],
-      "poweredLand": true,
-      "owners": "Amazon Web Services",
-      "investors": "n.c. (NIPSCO : centrale gaz et poste dédiés)"
-    },
-    {
-      "category": "land",
-      "title": "États-Unis (Cottle County, Texas) : le comté approuve le bail « Project Matter » d'Aetheris sur des terres de la Farmland Reserve (Église mormone), data center 96 MW + centrale gaz dédiée 180 MW",
-      "region": "Amérique du Nord",
-      "date": "2026-11-13",
-      "summary": "Le comté de Cottle County (Texas) a approuvé le 13 novembre deux étapes clés d'un projet porté par Aetheris (via RS 70 Land Holdings LLC) sur jusqu'à 3 710 acres du ranch Triangle appartenant à Farmland Reserve/AgReserve, bras foncier de l'Église mormone (LDS) : un data center de 96 MW couplé à une centrale gaz dédiée de 180 MW ; le locataire final reste confidentiel. Un nouvel exemple de foncier agricole à grande échelle sécurisé avec génération captive avant tout engagement d'un hyperscaler nommé.",
-      "source": "Salt Lake Tribune / DataCenterDynamics",
-      "url": "https://www.sltrib.com/religion/2026/11/13/texas-officials-advance-plan-data/",
-      "mw": 96,
-      "poweredLand": true,
-      "owners": "Farmland Reserve / AgReserve (foncier) · Aetheris / RS 70 Land Holdings LLC (développeur)",
-      "investors": "n.c."
-    },
-    {
-      "category": "power",
-      "title": "États-Unis (Carson County, Texas) : Fermi signe un accord avec un hyperscaler non identifié pour 600 MW à Project Matador, résilie le bail TensorWave",
-      "region": "Amérique du Nord",
-      "date": "2026-11-12",
-      "summary": "Fermi Inc. a annoncé le 12 novembre un accord avec un client hyperscaler non identifié (qualifié d'investment-grade) portant sur 600 MW de capacité électrique à son campus Project Matador (plateforme HyperGrid, Carson County, près d'Amarillo, Texas), mise en service visée à partir de 2027 ; l'accord inclut un prépaiement client de 200 M$ et un contrat distinct de 15 M$ pour les travaux préparatoires et le développement anticipé du site. Fermi a dans le même temps annoncé la résiliation de son bail de data center avec TensorWave (qui portait sur jusqu'à 650 MW sur ce même site), les deux parties vers le nouveau client continuant de travailler à un bail définitif de long terme.",
-      "source": "Fermi Inc. (communiqué) / Investing.com",
-      "url": "https://investing.com/news/company-news/fermi-secures-600-mw-hyperscaler-deal-terminates-tensorwave-lease-93CH-5021319",
-      "mw": 600,
-      "poweredLand": true,
-      "owners": "Fermi Inc. (Project Matador / HyperGrid)",
-      "investors": "n.c. (client hyperscaler confidentiel ; prépaiement de 200 M$)"
-    },
-    {
       "category": "market",
       "title": "États-Unis : Rowan Digital Infrastructure (Blackstone, Quinbrook) sécurise plus de 1,5 Md$ de financement additionnel pour son pipeline foncier et réseau de 5,5 GW",
       "region": "Amérique du Nord",
@@ -472,18 +469,6 @@
       "mw": 150,
       "poweredLand": true,
       "owners": "Polarise",
-      "investors": "n.c."
-    },
-    {
-      "category": "land",
-      "title": "États-Unis (Carbon County, Utah) : la commission de planification approuve le permis d'usage conditionnel du « Raceway Energy Campus » de Valar Atomics (640 acres de terres domaniales, centrale gaz puis jusqu'à 120 petits réacteurs nucléaires, data centers)",
-      "region": "Amérique du Nord",
-      "date": "2026-11-12",
-      "summary": "La commission de planification du comté de Carbon (Utah) a approuvé le 12 novembre, sans audience publique obligatoire selon l'avocat du comté, le permis d'usage conditionnel du « Raceway Energy Campus » porté par la start-up Valar Atomics : un campus de 640 acres sur des terres domaniales (Utah Trust Lands Administration, bail pouvant aller jusqu'à 100 ans) combinant une centrale au gaz naturel (apparue tardivement dans le dossier selon un sénateur local) pour alimenter dans un premier temps des bâtiments de fabrication, de laboratoires et de data centers, avant la construction visée de 40 à 120 petits réacteurs modulaires. Le projet s'inscrit dans une série de dossiers data centers contestés localement dans le comté, après une pétition antérieure de riverains pour un moratorium sur les grands projets énergétiques.",
-      "source": "Salt Lake Tribune / KPCW / Canary Media / BizPacReview",
-      "url": "https://www.sltrib.com/news/environment/2026/11/13/carbon-county-approves-permit/",
-      "poweredLand": true,
-      "owners": "Utah Trust Lands Administration (foncier) · Valar Atomics (développeur)",
       "investors": "n.c."
     },
     {
