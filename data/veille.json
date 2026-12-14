@@ -1,13 +1,58 @@
 {
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-14",
   "keyTakeaways": [
-    "Le foncier industriel énergisé continue d'attirer les grands opérateurs en Europe : Digital Realty a sécurisé le 8 décembre 65 acres sur le site aluminium de Speira à Neuss (Allemagne, bassin Rhin-Ruhr), pour un campus pouvant atteindre 264 MW — nouvel exemple de reconversion de friche industrielle, dans la continuité des cas Farciennes (Google, Belgique) et Saint-Louis (Marseille).",
-    "Google a confirmé le 2 décembre un investissement de 17 Md$ sur son campus déjà engagé de Columbia County (Géorgie), avec 1,9 GW de puissance approuvée par Georgia Power et un volet social (formation d'électriciens, aide à la facture énergétique) — illustrant la stratégie désormais systématique des hyperscalers consistant à sécuriser puissance et acceptabilité locale sur des sites déjà engagés plutôt que sur du foncier brut.",
-    "Le mouvement de pauses réglementaires locales aux États-Unis continue de s'étendre : Denton (Texas) a voté le 1er décembre un moratoire de 90 jours sur les nouveaux data centers (projets Core Scientific et WAHA/Qumulus AI exemptés), et Bulloch County (Géorgie) a prolongé le sien jusqu'à mi-2027 — un signal supplémentaire que le foncier déjà engagé reste mieux protégé que les nouvelles implantations.",
-    "Aucun résultat du vote du 9 décembre de la commission de Cochise County sur le campus SpaceX de 6 GW (Arizona) n'a encore été rapporté publiquement malgré la tenue de l'audience — un dossier toujours à surveiller pour son issue et ses implications sur le foncier élargi (+600 acres demandés).",
+    "Le dossier SpaceX « Colossus 3 » (Cochise County, Arizona, 6 GW, ~50 Md$) franchit une étape clé : la commission de planification a voté 7-2 le 9 décembre l'approbation du permis d'usage malgré une opposition locale massive (71% des intervenants défavorables) et la demande de report de la procureure générale ; le dossier passe désormais au Board of Supervisors, confirmant que les méga-projets de foncier+puissance continuent d'avancer malgré la contestation, projet par projet.",
+    "Nouveau front réglementaire au niveau fédéral américain : le sénateur Josh Hawley (R-Missouri) a déposé le 9 décembre une proposition de loi de moratoire d'un an sur les data centers IA de 20 MW et plus (sans coparrainant à ce stade, opposée par l'administration Trump) — un signal à surveiller pour le risque politique du foncier déjà engagé, au-delà des pauses locales/étatiques déjà recensées.",
+    "La Tennessee Valley Authority a confirmé le 29 novembre le raccordement réseau 500 kV du campus Colossus 2 de xAI/SpaceX à Memphis, ajoutant près de 1 GW à la centrale gaz déjà exploitée sur site (~1,2 GW permis en mars) — un modèle de sécurisation hybride (génération captive + raccordement réseau) sur un site déjà engagé, à retenir pour le sourcing.",
+    "Amazon (AWS) a acquis début décembre environ 150 acres près de l'aéroport de Denver à Aurora (Colorado, 78,7 M$) sans puissance ni projet confirmés — nouvel exemple de foncier « optionnel » accumulé par les hyperscalers en périphérie de hubs aéroportuaires/logistiques, en l'absence de garantie de raccordement.",
     "Toujours aucune actualité nouvelle confirmée sur Aurora Infra ou La Française de l'Énergie (FDE) en lien avec les data centers malgré des recherches ciblées incluant LinkedIn ; Polarise reste sur son annonce du 12 novembre (150 MW Allemagne)."
   ],
   "items": [
+    {
+      "category": "land",
+      "title": "États-Unis (Cochise County, Arizona) : la commission de planification approuve (7-2) le permis d'usage du campus SpaceX « Colossus 3 » de 6 GW (50 Md$), le dossier passe au Board of Supervisors",
+      "region": "Amérique du Nord",
+      "date": "2026-12-09",
+      "summary": "Après une audience de 8 heures et malgré une opposition locale massive (71% des intervenants défavorables) et la demande de report de la procureure générale Kris Mayes, la commission de planification et de zonage du comté de Cochise a voté 7-2 le 9 décembre l'approbation du permis d'usage spécifique du campus data center SpaceX « Colossus 3 » (environ 1 300 acres, 6 GW, ~50 Md$) près de Willcox ; la décision n'est pas définitive et le dossier passe désormais devant le Board of Supervisors, SpaceX visant un début de construction au printemps 2027.",
+      "source": "AZFamily / KOLD News 13 / KJZZ",
+      "url": "https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/",
+      "mw": 6000,
+      "inv": 50000,
+      "coords": [
+        32.098,
+        -109.89
+      ],
+      "poweredLand": true,
+      "owners": "Tombstone Resources LLC (lien SpaceX rapporté localement, non confirmé officiellement)",
+      "investors": "n.c."
+    },
+    {
+      "category": "land",
+      "title": "États-Unis (Aurora, Colorado) : AWS achète environ 150 acres près de l'aéroport de Denver pour un site data center potentiel (78,7 M$)",
+      "region": "Amérique du Nord",
+      "date": "2026-12-09",
+      "summary": "Amazon (AWS) a acquis début décembre environ 150 acres près de l'aéroport international de Denver à Aurora (Colorado) pour environ 78,7 M$ (~525 000 $/acre), alors que la municipalité étudie en parallèle un encadrement plus strict des data centers ; Amazon indique étudier le site sans avoir confirmé de projet formel, de puissance ni de calendrier.",
+      "source": "Wisevoter / Bisnow / CryptoBriefing",
+      "url": "https://wisevoter.com/world/us/co/aurora/2026/12/09/amazon-buys-aurora-data-center-site",
+      "inv": 79,
+      "coords": [
+        39.729,
+        -104.831
+      ],
+      "owners": "Amazon (AWS)",
+      "investors": "n.c."
+    },
+    {
+      "category": "legislation",
+      "title": "États-Unis (Sénat fédéral) : le sénateur Josh Hawley dépose une proposition de loi de moratoire d'un an sur les data centers IA de 20 MW et plus",
+      "region": "Amérique du Nord",
+      "date": "2026-12-09",
+      "summary": "Le sénateur républicain Josh Hawley (Missouri) a déposé le 9 décembre le « Moratorium on AI Data Centers Act », visant à suspendre pour un an la construction et les mises à niveau de data centers IA de 20 MW et plus, sauf respect de conditions sur la protection tarifaire des consommateurs, la transparence et l'impact local ; le texte n'a recueilli aucun coparrainant à ce stade et se heurte à l'opposition de l'administration Trump, favorable à l'accélération des data centers — premier sénateur républicain à porter ce type de pause au niveau fédéral, distinct du texte Sanders/Ocasio-Cortez de mars resté sans suite.",
+      "source": "Bloomberg Law / The AI Insider / FourWeekMBA",
+      "url": "https://theaiinsider.tech/2026/12/11/senator-josh-hawley-proposes-one-year-moratorium-on-ai-data-centers/",
+      "owners": "n.c.",
+      "investors": "n.c."
+    },
     {
       "category": "land",
       "title": "Allemagne (Neuss, Rhénanie) : Digital Realty acquiert 65 acres sur le site aluminium de Speira pour un campus pouvant atteindre 264 MW",
@@ -23,23 +68,6 @@
       ],
       "poweredLand": true,
       "owners": "Speira (foncier, cédant) · Digital Realty (acquéreur)",
-      "investors": "n.c."
-    },
-    {
-      "category": "land",
-      "title": "États-Unis (Cochise County, Arizona) : SpaceX demande le rezonage de 600 acres supplémentaires pour son campus data center de 6 GW, trois jours après la clôture des commentaires publics",
-      "region": "Amérique du Nord",
-      "date": "2026-12-07",
-      "summary": "Selon KJZZ et KOLD, SpaceX (via Tombstone Resources LLC) a déposé le 4 décembre une demande portant la superficie totale de son projet de campus data center de 6 GW (~50 Md$) près de Willcox (Cochise County, Arizona) à plus de 1 300 acres (747 acres initiaux + 600 acres supplémentaires en cours d'acquisition), pour accueillir notamment un parc de batteries et des infrastructures de sous-station, trois jours après la clôture de la période de commentaires publics ; l'audience de la commission de planification et de zonage s'est tenue le 9 décembre à Bisbee, malgré la demande de report de la procureure générale Kris Mayes, mais aucun résultat de vote n'était encore publiquement rapporté au 10 décembre.",
-      "source": "KJZZ / KOLD News 13",
-      "url": "https://www.kjzz.org/business/2026-12-07/spacex-adds-600-acres-to-cochise-county-data-center-proposal-3-days-after-public-comment-closed",
-      "mw": 6000,
-      "coords": [
-        32.098,
-        -109.89
-      ],
-      "poweredLand": true,
-      "owners": "Tombstone Resources LLC (lien SpaceX rapporté localement, non confirmé officiellement)",
       "investors": "n.c."
     },
     {
@@ -120,23 +148,6 @@
       "inv": 20000,
       "poweredLand": true,
       "owners": "AirTrunk (Macquarie Asset Management · Blackstone)",
-      "investors": "n.c."
-    },
-    {
-      "category": "land",
-      "title": "États-Unis (Cochise County, Arizona) : les services de l'urbanisme recommandent l'approbation du campus data center de 6 GW de SpaceX sous 13 conditions, dont un plafond d'usage de l'eau",
-      "region": "Amérique du Nord",
-      "date": "2026-12-04",
-      "summary": "Les services d'urbanisme du comté de Cochise ont recommandé début décembre l'approbation du permis d'usage spécifique du campus data center de 6 GW (~50 Md$) attribué à SpaceX près de Willcox, sous 13 conditions portant notamment sur un plafond annuel d'usage de l'eau (environ 15 acre-pieds), l'interdiction du refroidissement par eau souterraine et des limites de hauteur des bâtiments (40 pieds) et de bruit ; l'audience de la commission de planification et de zonage reste fixée au 9 décembre, malgré la demande de report de la procureure générale Kris Mayes qui réclame une évaluation des impacts cumulés.",
-      "source": "Tesla North / FourWeekMBA / AZFamily",
-      "url": "https://teslanorth.com/2026/12/04/spacex-cochise-data-center-staff-recommendation/",
-      "mw": 6000,
-      "coords": [
-        32.098,
-        -109.89
-      ],
-      "poweredLand": true,
-      "owners": "Tombstone Resources LLC (lien SpaceX rapporté localement, non confirmé officiellement)",
       "investors": "n.c."
     },
     {
@@ -244,7 +255,7 @@
       "title": "États-Unis (Louisiane) : des propriétaires fonciers saisissent la justice pour bloquer le vote sur 7 centrales gaz Entergy destinées au data center Meta",
       "region": "Amérique du Nord",
       "date": "2026-12-02",
-      "summary": "Des propriétaires fonciers et associations ont déposé le 2 décembre un recours à Baton Rouge pour empêcher la Louisiana Public Service Commission de voter (désormais prévu le 16 décembre) l'approbation accélérée de 7 centrales gaz Entergy et environ 250 miles de nouvelles lignes à haute tension au service du campus data center Meta/Hyperion, certains tracés menaçant d'exproprier leurs terres ; la coalition de riverains demande en parallèle une injonction pour suspendre tout vote fondé sur la « Lightning Directive », qu'elle juge inconstitutionnelle, sans qu'une décision du juge n'ait encore été rapportée à la date de cette veille.",
+      "summary": "Des propriétaires fonciers et associations ont déposé le 2 décembre un recours à Baton Rouge pour empêcher la Louisiana Public Service Commission de voter (désormais prévu le 16 décembre) l'approbation accélérée de 7 centrales gaz Entergy et environ 250 miles de nouvelles lignes à haute tension au service du campus data center Meta/Hyperion, certains tracés menaçant d'exproprier leurs terres ; la coalition de riverains demande en parallèle une injonction pour suspendre tout vote fondé sur la « Lightning Directive », qu'elle juge inconstitutionnelle. Le vote de la commission reste à ce stade fixé au 16 décembre.",
       "source": "WAFB / WWNO",
       "url": "https://www.wafb.com/2026/12/02/louisiana-landowners-sue-block-psc-vote-power-plants-meta-data-center/",
       "owners": "n.c.",
@@ -331,6 +342,23 @@
       "summary": "Au lendemain des élections générales du 29 novembre, les décomptes confirmés situent le Parti Populaire d'Alberto Núñez Feijóo et ses alliés (Vox, UPN) autour de 186 sièges sur 350, une majorité absolue ; Pedro Sánchez a félicité son rival et ne formera pas de quatrième gouvernement. Feijóo doit désormais conclure un accord de coalition avec Santiago Abascal (Vox) avant la réunion du nouveau Parlement prévue le 23 décembre — une clarification politique qui devrait permettre de trancher dans les prochaines semaines le sort du décret data centers approuvé le 20 novembre (seuil 10 MW, 80% de renouvelables additionnelles, délestage sans compensation), jusqu'ici suspendu à la formation du gouvernement.",
       "source": "Euronews / Deseret News / SCMP",
       "url": "https://fr.euronews.com/2026/11/29/lespagne-choisit-lalternance-le-pp-et-vox-en-passe-de-decrocher-la-majorite-absolue"
+    },
+    {
+      "category": "power",
+      "title": "États-Unis (Memphis, Tennessee) : le réseau TVA raccorde le data center Colossus 2 de xAI/SpaceX, ajoutant près de 1 GW à la centrale gaz déjà sur site",
+      "region": "Amérique du Nord",
+      "date": "2026-11-29",
+      "summary": "La Tennessee Valley Authority a confirmé le 29 novembre le raccordement de son réseau de transport 500 kV au campus Colossus 2 de xAI à Memphis, ajoutant selon Elon Musk près d'1 GW de puissance supplémentaire à la centrale gaz on-site déjà en exploitation (environ 1,2 GW permis en mars 2026), aux côtés d'un important système de batteries installé par Tesla ; TVA a confirmé le raccordement et le stockage mais pas le chiffre de puissance avancé par Musk. Un exemple de sécurisation hybride de puissance (génération captive + raccordement réseau) sur un site déjà engagé.",
+      "source": "WSMV / Baxtel / Canary Media",
+      "url": "https://baxtel.com/news/tva-connects-spacex-s-colossus-2-campus-to-grid-adding-nearly-1-gw",
+      "mw": 1000,
+      "coords": [
+        35.017,
+        -90.09
+      ],
+      "poweredLand": true,
+      "owners": "xAI / SpaceX (campus Colossus 2)",
+      "investors": "n.c."
     },
     {
       "category": "legislation",
@@ -445,25 +473,11 @@
       "investors": "Blackstone Digital Infrastructure Trust (75,1%)"
     },
     {
-      "category": "market",
-      "title": "États-Unis : Rowan Digital Infrastructure (Blackstone, Quinbrook) sécurise plus de 1,5 Md$ de financement additionnel pour son pipeline foncier et réseau de 5,5 GW",
-      "region": "Amérique du Nord",
-      "date": "2026-11-12",
-      "summary": "Rowan Digital Infrastructure, recapitalisée par Blackstone (participation minoritaire d'environ 49%, valorisation ~3,8 Md$) aux côtés de Quinbrook, a annoncé le 12 novembre plus de 1,5 Md$ de financements additionnels menés par Citibank et Apterra Infrastructure Capital ; les fonds sont explicitement destinés à l'acquisition de foncier, au raccordement réseau et aux équipements à long délai de livraison en amont de la construction, sur un pipeline revendiqué de 5,5 GW (Texas, Maryland, Oregon notamment). Rowan a levé plus de 8 Md$ auprès de plus de 40 prêteurs en 18 mois — un signal fort de la montée en puissance du financement dédié au foncier pré-développement.",
-      "source": "Bloomberg / Power Magazine / drweb.de",
-      "url": "https://www.powermag.com/rowan-digital-infrastructure-secures-1-5-billion-in-financing-for-hyperscale-development-platform",
-      "mw": 5500,
-      "inv": 1500,
-      "poweredLand": true,
-      "owners": "Rowan Digital Infrastructure (Quinbrook)",
-      "investors": "Blackstone (participation minoritaire ~49%) · Citibank · Apterra Infrastructure Capital · +40 prêteurs"
-    },
-    {
       "category": "power",
       "title": "Allemagne : Polarise prévoit d'ajouter environ 150 MW de capacité IA d'ici fin 2028, principalement sur des bâtiments existants déjà raccordés",
       "region": "Europe",
       "date": "2026-11-12",
-      "summary": "Polarise (Paderborn, Allemagne), surveillé spécifiquement par Noémie comme acteur du foncier énergisé européen, a annoncé le 12 novembre un plan d'extension d'environ 150 MW de capacité IA en Allemagne d'ici fin 2028, en s'appuyant principalement sur des bâtiments existants pouvant être raccordés rapidement au réseau plutôt que sur l'artificialisation de nouveaux terrains ; l'entreprise a par ailleurs été distinguée « Hidden Champion » par l'association allemande de l'IA. Aucune actualité spécifique n'a en revanche été trouvée cette semaine sur Aurora Infra ou La Française de l'Énergie (FDE) en lien avec les data centers, malgré des recherches ciblées incluant LinkedIn.",
+      "summary": "Polarise (Paderborn, Allemagne), surveillé spécifiquement par Noémie comme acteur du foncier énergisé européen, a annoncé le 12 novembre un plan d'extension d'environ 150 MW de capacité IA en Allemagne d'ici fin 2028, en s'appuyant principalement sur des bâtiments existants pouvant être raccordés rapidement au réseau plutôt que sur l'artificialisation de nouveaux terrains ; l'entreprise a par ailleurs été distinguée « Hidden Champion » par l'association allemande de l'IA. Aucune actualité spécifique n'a en revanche été trouvée depuis sur Aurora Infra ou La Française de l'Énergie (FDE) en lien avec les data centers, malgré des recherches ciblées répétées incluant LinkedIn.",
       "source": "TT (communiqué syndiqué) / German AI Association",
       "url": "https://via.tt.se/pressmeddelande/4638331/polarise-plans-to-add-roughly-150-megawatts-of-new-ai-capacity-in-germany-by-the-end-of-2028-named-hidden-champion-by-the-german-ai-association?lang=en",
       "mw": 150,
