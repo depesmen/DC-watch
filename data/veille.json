@@ -1,13 +1,24 @@
 {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-15",
   "keyTakeaways": [
-    "Le dossier SpaceX « Colossus 3 » (Cochise County, Arizona, 6 GW, ~50 Md$) franchit une étape clé : la commission de planification a voté 7-2 le 9 décembre l'approbation du permis d'usage malgré une opposition locale massive (71% des intervenants défavorables) et la demande de report de la procureure générale ; le dossier passe désormais au Board of Supervisors, confirmant que les méga-projets de foncier+puissance continuent d'avancer malgré la contestation, projet par projet.",
-    "Nouveau front réglementaire au niveau fédéral américain : le sénateur Josh Hawley (R-Missouri) a déposé le 9 décembre une proposition de loi de moratoire d'un an sur les data centers IA de 20 MW et plus (sans coparrainant à ce stade, opposée par l'administration Trump) — un signal à surveiller pour le risque politique du foncier déjà engagé, au-delà des pauses locales/étatiques déjà recensées.",
-    "La Tennessee Valley Authority a confirmé le 29 novembre le raccordement réseau 500 kV du campus Colossus 2 de xAI/SpaceX à Memphis, ajoutant près de 1 GW à la centrale gaz déjà exploitée sur site (~1,2 GW permis en mars) — un modèle de sécurisation hybride (génération captive + raccordement réseau) sur un site déjà engagé, à retenir pour le sourcing.",
-    "Amazon (AWS) a acquis début décembre environ 150 acres près de l'aéroport de Denver à Aurora (Colorado, 78,7 M$) sans puissance ni projet confirmés — nouvel exemple de foncier « optionnel » accumulé par les hyperscalers en périphérie de hubs aéroportuaires/logistiques, en l'absence de garantie de raccordement.",
-    "Toujours aucune actualité nouvelle confirmée sur Aurora Infra ou La Française de l'Énergie (FDE) en lien avec les data centers malgré des recherches ciblées incluant LinkedIn ; Polarise reste sur son annonce du 12 novembre (150 MW Allemagne)."
+    "L'audit ERCOT déposé le 10 décembre (commandé par le gouverneur Abbott) chiffre à 177,4 GW la demande data centers revendiquée par 429 projets texans d'ici 2032 — près du double du pic historique du réseau — avec une part significative sans client final identifié et 18 dossiers déjà disqualifiés sur la file de raccordement (« Batch Zero ») ; la PUCT examine ces conclusions le 17 décembre, un rendez-vous clé pour distinguer foncier adossé à un client ancre et foncier spéculatif au Texas.",
+    "San José (Californie) choisit l'encadrement plutôt que le gel : son conseil municipal a voté le 8 décembre (10-1) des normes strictes (électricité neutre en carbone, limites sur les groupes électrogènes, clauses sociales) d'application immédiate à 12 projets en instruction, plutôt que le moratoire de 45 jours proposé — un contre-modèle à suivre face à la vague de pauses municipales (Denton, Bulloch, Jacksonville en préparation).",
+    "OpenAI ouvre un nouveau front foncier texan à Carbon (comté d'Eastland, « Cross Timber »/Project Primrose), au-delà d'Abilene, avec négociation d'exonération fiscale en cours (réunion du comté le 14 décembre) — à surveiller comme nouvel indicateur de la poursuite de l'appétit foncier malgré la saturation croissante du réseau texan.",
+    "Le dossier SpaceX « Colossus 3 » (Arizona, 6 GW, ~50 Md$) n'est pas définitivement acquis malgré le vote 7-2 du 9 décembre : la fenêtre d'appel devant le Board of Supervisors court jusqu'au 24 décembre, un point de vigilance avant de considérer ce foncier comme sécurisé.",
+    "Toujours aucune actualité nouvelle confirmée sur Polarise, Aurora Infra ou La Française de l'Énergie (FDE) en lien avec les data centers malgré des recherches répétées incluant LinkedIn ; l'item Polarise du 12 novembre est retiré du tableau (règle des ~30 jours) faute de nouveau développement."
   ],
   "items": [
+    {
+      "category": "power",
+      "title": "États-Unis (Texas) : l'audit ERCOT commandé par le gouverneur Abbott recense 177,4 GW de demande data centers revendiquée par 429 projets, dont seulement un tiers avec client final identifié",
+      "region": "Amérique du Nord",
+      "date": "2026-12-10",
+      "summary": "ERCOT a déposé le 10 décembre auprès de la Public Utility Commission of Texas son audit des grandes charges électriques commandé par le gouverneur Greg Abbott : 429 data centers et sites de minage recensés en octobre revendiquent au total 177,4 GW de puissance d'ici 2032 (soit près du double du pic de consommation historique du Texas, 91,1 GW), dont environ 74% visant une mise en service d'ici fin 2028 ; une part significative de ces projets n'aurait toujours pas de client final identifié. Un audit distinct « Batch Zero » portant sur 252 grands projets (75 MW et plus) a disqualifié 18 dossiers pour la file d'attente de raccordement tout en validant les autres ; ERCOT doit présenter ces conclusions à la PUCT lors de sa réunion publique du 17 décembre. Un signal clé pour distinguer, dans le pipeline texan, le foncier réellement adossé à un client ancre du foncier spéculatif.",
+      "source": "ERCOT / GovTech / Houston Public Media / Data Center Dynamics",
+      "url": "https://www.govtech.com/policy/texas-data-center-boom-could-triple-power-grid-demand",
+      "owners": "n.c.",
+      "investors": "n.c."
+    },
     {
       "category": "land",
       "title": "États-Unis (Cochise County, Arizona) : la commission de planification approuve (7-2) le permis d'usage du campus SpaceX « Colossus 3 » de 6 GW (50 Md$), le dossier passe au Board of Supervisors",
@@ -55,6 +66,22 @@
     },
     {
       "category": "land",
+      "title": "États-Unis (Carbon, comté d'Eastland, Texas) : OpenAI propose deux nouveaux sites data centers (« Cross Timber » / Project Primrose), le comté négocie une exonération fiscale",
+      "region": "Amérique du Nord",
+      "date": "2026-12-09",
+      "summary": "OpenAI a annoncé début décembre un projet de deux data centers sur des terrains adjacents à la petite ville de Carbon, dans le comté d'Eastland (Texas), présenté comme un nouveau front au-delà de son site pionnier d'Abilene ; la société a tenu une réunion publique à Eastland pour répondre aux riverains, et prend en charge intégralement le coût de la nouvelle infrastructure électrique nécessaire selon sa page officielle « Project Primrose ». Le juge du comté, David Hullum, a averti qu'un afflux de plusieurs milliers d'ouvriers pourrait saturer les services locaux ; les commissaires du comté devaient se réunir le 14 décembre pour examiner un accord d'exonération fiscale et de zone de réinvestissement, sans puissance ni investissement officiellement chiffrés à ce stade.",
+      "source": "Blackridge Research / OpenAI",
+      "url": "https://www.blackridgeresearch.com/news-releases/openai-proposes-two-new-data-centers-near-carbon-sparking-mixed-reactions-in-eastland-county-us",
+      "coords": [
+        32.2459,
+        -98.8364
+      ],
+      "poweredLand": true,
+      "owners": "OpenAI",
+      "investors": "n.c."
+    },
+    {
+      "category": "land",
       "title": "Allemagne (Neuss, Rhénanie) : Digital Realty acquiert 65 acres sur le site aluminium de Speira pour un campus pouvant atteindre 264 MW",
       "region": "Europe",
       "date": "2026-12-08",
@@ -68,6 +95,17 @@
       ],
       "poweredLand": true,
       "owners": "Speira (foncier, cédant) · Digital Realty (acquéreur)",
+      "investors": "n.c."
+    },
+    {
+      "category": "legislation",
+      "title": "États-Unis (San José, Californie) : le conseil municipal adopte (10-1) des normes strictes pour data centers plutôt qu'un moratoire, applicables immédiatement à 12 projets en instruction",
+      "region": "Amérique du Nord",
+      "date": "2026-12-08",
+      "summary": "Le conseil municipal de San José a voté le 8 décembre (10 voix contre 1, la conseillère Pamela Campos votant contre) l'adoption, sous forme d'ordonnance d'urgence d'application immédiate, de normes de développement pour les data centers (électricité neutre en carbone à 100%, interdiction de certains systèmes de refroidissement consommant de l'eau potable, limites sur les groupes électrogènes de secours, clauses sociales pour la construction, redevances d'impact communautaire) plutôt que le moratoire de 45 jours initialement envisagé ; ces règles s'appliquent dès maintenant aux 12 projets actuellement en instruction dans la ville (jusqu'à 16 selon certaines sources). Un contre-exemple notable à la vague de pauses municipales observée ailleurs aux États-Unis, misant sur l'encadrement plutôt que le gel.",
+      "source": "KQED / NBC Bay Area / GovTech",
+      "url": "https://www.kqed.org/news/12113263/san-jose-approves-data-center-standards-bucking-moratorium-trend",
+      "owners": "n.c.",
       "investors": "n.c."
     },
     {
@@ -309,41 +347,6 @@
       "investors": "n.c. (développeur IA de pointe non identifié, locataire)"
     },
     {
-      "category": "construction",
-      "title": "Inde (Dholera, Gujarat) : Gautam Adani annonce un projet de data center IA avec Microsoft dans le hub industriel de Dholera",
-      "region": "Asie",
-      "date": "2026-12-01",
-      "summary": "Le président du groupe Adani, Gautam Adani, a déclaré dans un entretien au Hindu BusinessLine qu'un projet de data center IA avec Microsoft était prévu à Dholera (Gujarat), sans en préciser l'investissement, la puissance ni le calendrier ; Dholera, où Tata Electronics construit la première usine de semi-conducteurs commerciale d'Inde, s'affirme comme un nouveau hub industriel et numérique. Le projet s'inscrit dans l'engagement plus large d'Adani (100 Md$ d'ici 2035 pour 5 GW de capacité data center IA alimentée en énergies vertes, annoncé en février 2026) et dans ses partenariats existants avec Microsoft (Hyderabad, Pune) et Google (Visakhapatnam).",
-      "source": "Hindu BusinessLine (via Indian Infrastructure / Baxtel / W.Media)",
-      "url": "https://indianinfrastructure.com/news/microsoft-partners-adani-group-to-build-a-data-centre-in-dholera-gujarat-12873099",
-      "coords": [
-        22.2587,
-        72.1925
-      ],
-      "owners": "Adani Group",
-      "investors": "Microsoft (partenaire pressenti) · n.c."
-    },
-    {
-      "category": "legislation",
-      "title": "États-Unis (Nashville, Tennessee) : la pause sur les permis data centers prend fin le 1er décembre, le dossier DC Blox (près du zoo de Nashville) reste contesté",
-      "region": "Amérique du Nord",
-      "date": "2026-12-01",
-      "summary": "La pause de Metro Nashville sur l'instruction des nouveaux permis data centers a pris fin le 1er décembre sans être prolongée par le bureau du maire, malgré un rapport municipal identifiant 13 points encore à traiter ; le dossier distinct de DC Blox (site de 23 M$ acheté près du zoo de Nashville, avant l'entrée en vigueur du moratoire) reste bloqué, le Board of Zoning Appeals ayant jugé que l'entreprise n'avait pas de droits acquis face aux nouvelles règles, et un juge fédéral ayant rejeté son recours (avec possibilité d'amendement). Un signal que la réouverture du foncier data center aux États-Unis reste conditionnée au respect de nouvelles règles locales plus strictes, projet par projet.",
-      "source": "WSMV / Axios Nashville",
-      "url": "https://www.wsmv.com/2026/12/02/nashville-data-center-permit-pause-ends-group-calls-more-rules/",
-      "owners": "n.c.",
-      "investors": "n.c. (DC Blox)"
-    },
-    {
-      "category": "legislation",
-      "title": "Espagne : le PP et Vox obtiennent la majorité absolue (186 sièges), Alberto Núñez Feijóo en position de former le gouvernement avant la réunion du Parlement le 23 décembre",
-      "region": "Europe",
-      "date": "2026-11-30",
-      "summary": "Au lendemain des élections générales du 29 novembre, les décomptes confirmés situent le Parti Populaire d'Alberto Núñez Feijóo et ses alliés (Vox, UPN) autour de 186 sièges sur 350, une majorité absolue ; Pedro Sánchez a félicité son rival et ne formera pas de quatrième gouvernement. Feijóo doit désormais conclure un accord de coalition avec Santiago Abascal (Vox) avant la réunion du nouveau Parlement prévue le 23 décembre — une clarification politique qui devrait permettre de trancher dans les prochaines semaines le sort du décret data centers approuvé le 20 novembre (seuil 10 MW, 80% de renouvelables additionnelles, délestage sans compensation), jusqu'ici suspendu à la formation du gouvernement.",
-      "source": "Euronews / Deseret News / SCMP",
-      "url": "https://fr.euronews.com/2026/11/29/lespagne-choisit-lalternance-le-pp-et-vox-en-passe-de-decrocher-la-majorite-absolue"
-    },
-    {
       "category": "power",
       "title": "États-Unis (Memphis, Tennessee) : le réseau TVA raccorde le data center Colossus 2 de xAI/SpaceX, ajoutant près de 1 GW à la centrale gaz déjà sur site",
       "region": "Amérique du Nord",
@@ -473,19 +476,6 @@
       "investors": "Blackstone Digital Infrastructure Trust (75,1%)"
     },
     {
-      "category": "power",
-      "title": "Allemagne : Polarise prévoit d'ajouter environ 150 MW de capacité IA d'ici fin 2028, principalement sur des bâtiments existants déjà raccordés",
-      "region": "Europe",
-      "date": "2026-11-12",
-      "summary": "Polarise (Paderborn, Allemagne), surveillé spécifiquement par Noémie comme acteur du foncier énergisé européen, a annoncé le 12 novembre un plan d'extension d'environ 150 MW de capacité IA en Allemagne d'ici fin 2028, en s'appuyant principalement sur des bâtiments existants pouvant être raccordés rapidement au réseau plutôt que sur l'artificialisation de nouveaux terrains ; l'entreprise a par ailleurs été distinguée « Hidden Champion » par l'association allemande de l'IA. Aucune actualité spécifique n'a en revanche été trouvée depuis sur Aurora Infra ou La Française de l'Énergie (FDE) en lien avec les data centers, malgré des recherches ciblées répétées incluant LinkedIn.",
-      "source": "TT (communiqué syndiqué) / German AI Association",
-      "url": "https://via.tt.se/pressmeddelande/4638331/polarise-plans-to-add-roughly-150-megawatts-of-new-ai-capacity-in-germany-by-the-end-of-2028-named-hidden-champion-by-the-german-ai-association?lang=en",
-      "mw": 150,
-      "poweredLand": true,
-      "owners": "Polarise",
-      "investors": "n.c."
-    },
-    {
       "category": "market",
       "title": "France (Île-de-France) : l'Institut Paris Région anticipe une puissance data centers multipliée par 6 à 8 d'ici 2040, l'énergie devient le critère clé d'implantation",
       "region": "France",
@@ -493,20 +483,6 @@
       "summary": "Une note rapide de l'Institut Paris Région publiée en novembre projette une hausse de la puissance installée des data centers franciliens d'environ 1 GW en 2025 à 6,5-8 GW en 2040, et une consommation passant de 1,7 TWh (2022) à environ 8,2 TWh en 2035 ; l'institut souligne que les data centers n'utilisent en moyenne que 20 à 40% de la puissance à laquelle ils sont raccordés et que la disponibilité du raccordement électrique devient le critère décisif d'implantation, RTE recensant fin 2025 environ 640 MW déjà raccordés sur 6 sites et près de 8 GW de raccordements en cours sur une cinquantaine de sites en Île-de-France.",
       "source": "Institut Paris Région / Banque des Territoires / Les Énergies Renouvelables",
       "url": "https://www.banquedesterritoires.fr/linstitut-paris-region-alerte-sur-lexplosion-des-besoins-electriques-des-datacenters-franciliens"
-    },
-    {
-      "category": "land",
-      "title": "France (Escaudain, Nord) : Data4 confirme son plus grand campus data centers (5 Md€, 700 MW) sur l'ancienne friche sidérurgique Usinor des Soufflantes",
-      "region": "France",
-      "date": "2026-Q2",
-      "summary": "Data4, désigné partenaire exclusif par l'agglomération de La Porte du Hainaut, a confirmé le 12 juin 2026 le lancement de son plus grand campus data centers en France (environ 5 Md€ d'investissement, 700 MW de puissance, quatre data centers, ~2 400 emplois permanents visés), sur l'ancienne friche industrielle sidérurgique Usinor du Parc des Soufflantes à Escaudain (33 à 38 hectares selon les sources, près de Valenciennes), raccordé au réseau RTE, mise en service visée à partir de 2030 — un cas emblématique de reconversion de foncier industriel déjà énergisé dans les Hauts-de-France, marché français jusqu'ici moins exposé que l'Île-de-France ou PACA.",
-      "source": "Data4 (communiqué) / Le Journal des Entreprises / La Gazette France",
-      "url": "https://www.data4group.com/en/?p=35873",
-      "mw": 700,
-      "inv": 5400,
-      "poweredLand": true,
-      "owners": "Data4",
-      "investors": "n.c."
     },
     {
       "category": "land",
@@ -563,6 +539,20 @@
       "inv": 54000,
       "owners": "MGX (70%) · Bpifrance (25%) · NVIDIA (4%) · Mistral AI (1%)",
       "investors": "MGX · Bpifrance · NVIDIA"
+    },
+    {
+      "category": "land",
+      "title": "France (Escaudain, Nord) : Data4 confirme son plus grand campus data centers (5 Md€, 700 MW) sur l'ancienne friche sidérurgique Usinor des Soufflantes",
+      "region": "France",
+      "date": "2026-Q2",
+      "summary": "Data4, désigné partenaire exclusif par l'agglomération de La Porte du Hainaut, a confirmé le 12 juin 2026 le lancement de son plus grand campus data centers en France (environ 5 Md€ d'investissement, 700 MW de puissance, quatre data centers, ~2 400 emplois permanents visés), sur l'ancienne friche industrielle sidérurgique Usinor du Parc des Soufflantes à Escaudain (33 à 38 hectares selon les sources, près de Valenciennes), raccordé au réseau RTE, mise en service visée à partir de 2030 — un cas emblématique de reconversion de foncier industriel déjà énergisé dans les Hauts-de-France, marché français jusqu'ici moins exposé que l'Île-de-France ou PACA.",
+      "source": "Data4 (communiqué) / Le Journal des Entreprises / La Gazette France",
+      "url": "https://www.data4group.com/en/?p=35873",
+      "mw": 700,
+      "inv": 5400,
+      "poweredLand": true,
+      "owners": "Data4",
+      "investors": "n.c."
     }
   ]
 }
