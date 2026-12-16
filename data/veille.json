@@ -1,13 +1,24 @@
 {
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-16",
   "keyTakeaways": [
-    "L'audit ERCOT déposé le 10 décembre (commandé par le gouverneur Abbott) chiffre à 177,4 GW la demande data centers revendiquée par 429 projets texans d'ici 2032 — près du double du pic historique du réseau — avec une part significative sans client final identifié et 18 dossiers déjà disqualifiés sur la file de raccordement (« Batch Zero ») ; la PUCT examine ces conclusions le 17 décembre, un rendez-vous clé pour distinguer foncier adossé à un client ancre et foncier spéculatif au Texas.",
-    "San José (Californie) choisit l'encadrement plutôt que le gel : son conseil municipal a voté le 8 décembre (10-1) des normes strictes (électricité neutre en carbone, limites sur les groupes électrogènes, clauses sociales) d'application immédiate à 12 projets en instruction, plutôt que le moratoire de 45 jours proposé — un contre-modèle à suivre face à la vague de pauses municipales (Denton, Bulloch, Jacksonville en préparation).",
-    "OpenAI ouvre un nouveau front foncier texan à Carbon (comté d'Eastland, « Cross Timber »/Project Primrose), au-delà d'Abilene, avec négociation d'exonération fiscale en cours (réunion du comté le 14 décembre) — à surveiller comme nouvel indicateur de la poursuite de l'appétit foncier malgré la saturation croissante du réseau texan.",
-    "Le dossier SpaceX « Colossus 3 » (Arizona, 6 GW, ~50 Md$) n'est pas définitivement acquis malgré le vote 7-2 du 9 décembre : la fenêtre d'appel devant le Board of Supervisors court jusqu'au 24 décembre, un point de vigilance avant de considérer ce foncier comme sécurisé.",
-    "Toujours aucune actualité nouvelle confirmée sur Polarise, Aurora Infra ou La Française de l'Énergie (FDE) en lien avec les data centers malgré des recherches répétées incluant LinkedIn ; l'item Polarise du 12 novembre est retiré du tableau (règle des ~30 jours) faute de nouveau développement."
+    "Risque politique structurel majeur pour tout foncier texan non sécurisé : la gouverneure élue Gina Hinojosa (victoire du 3 novembre, prise de fonction le 19 janvier 2027) a promis un moratoire sur les nouvelles autorisations de data centers tant que la Legislature texane (session 2027) n'aura pas légiféré, et veut abroger l'exonération fiscale de 2015 sur l'électricité consommée — un calendrier à intégrer dès maintenant dans toute due diligence sur du foncier texan non encore clos.",
+    "L'audit ERCOT « Batch Zero » déposé le 10 décembre est désormais précisé : 344 projets sur 362 validés pour 180 072 MW (dont 107,3 GW de charges déjà étudiées), 18 disqualifiés pour 11 237 MW ; ERCOT doit présenter à la PUCT le 17 décembre le calendrier complet de reprise de l'étude (visée janvier 2027) — rendez-vous désormais imminent et déterminant pour distinguer foncier texan solide et spéculatif.",
+    "Nouveau cas emblématique de « powered land » texan : Fermi America (Project Matador, Amarillo, foncier Texas Tech University System) a sécurisé le 12 novembre un engagement de 600 MW avec un hyperscaler non identifié (acompte de 200 M$) après avoir résilié son bail avec TensorWave — confirme la bascule du marché vers la monétisation de capacité engagée plutôt que de foncier spéculatif brut.",
+    "En Louisiane, la Public Service Commission vote ce 16 décembre l'approbation de 7 centrales gaz Entergy pour le data center Meta/Hyperion malgré un recours de propriétaires fonciers déposé le 2 décembre — un test clé de la résistance des contestations juridiques face aux grands montages de génération dédiée.",
+    "L'Asie confirme son rattrapage sur le modèle « powered land » : GS Group a lancé le 28 novembre la construction de son campus IA de 2,4 GW à Donghae (Corée du Sud), adossé à une centrale au charbon existante de 1,2 GW de sa filiale GS E&R — un signal à suivre pour diversifier le sourcing hors Amérique du Nord/Europe."
   ],
   "items": [
+    {
+      "category": "legislation",
+      "title": "États-Unis (Louisiane) : la Public Service Commission vote le 16 décembre l'approbation de 7 centrales gaz Entergy pour le data center Meta/Hyperion malgré un recours de propriétaires fonciers",
+      "region": "Amérique du Nord",
+      "date": "2026-12-16",
+      "summary": "La Louisiana Public Service Commission doit voter le 16 décembre l'approbation accélérée de 7 centrales gaz supplémentaires d'Entergy et d'environ 250 miles de nouvelles lignes à haute tension au service du campus data center Meta/Hyperion (Richland Parish) ; des propriétaires fonciers et associations avaient déposé le 2 décembre à Baton Rouge un recours demandant le blocage du vote et une injonction contestant la constitutionnalité de la « Lightning Directive », certains tracés menaçant d'exproprier leurs terres. L'issue du recours n'était pas connue au moment de la rédaction.",
+      "source": "WWNO / WAFB",
+      "url": "https://www.wwno.org/law/2026-12-02/groups-ask-judge-to-halt-louisiana-psc-vote-on-entergys-meta-gas-plants",
+      "owners": "n.c.",
+      "investors": "n.c. (Meta/Entergy)"
+    },
     {
       "category": "power",
       "title": "États-Unis (Texas) : l'audit ERCOT commandé par le gouverneur Abbott recense 177,4 GW de demande data centers revendiquée par 429 projets, dont seulement un tiers avec client final identifié",
@@ -79,6 +90,23 @@
       "poweredLand": true,
       "owners": "OpenAI",
       "investors": "n.c."
+    },
+    {
+      "category": "power",
+      "title": "États-Unis (Decatur, Illinois) : clôture financière de 2,9 Md$ pour la centrale gaz avec captage de carbone de 400 MW de Low Carbon Infrastructure (I Squared Capital), Google acheteur principal via PPA",
+      "region": "Amérique du Nord",
+      "date": "2026-12-09",
+      "summary": "Low Carbon Infrastructure (détenue par I Squared Capital) a annoncé le 9 décembre la clôture financière (2,9 Md$, arrangée par Mizuho et MUFG) et le démarrage de construction de sa centrale gaz avec captage de carbone de 400 MW à Decatur (Illinois) ; Google, qui avait signé un PPA en octobre 2025, est l'acheteur principal de l'électricité produite pour alimenter ses data centers via le réseau. Mise en service commerciale visée début 2030, construction menée par Kiewit sur environ 4 ans.",
+      "source": "EnergyConnects / ESG Today / Construction Review Online",
+      "url": "https://www.energyconnects.com/news/gas-lng/2026/december/i-squared-backed-firm-gets-29-billion-for-power-plant-serving-google-s-data-center-needs/",
+      "mw": 400,
+      "inv": 2900,
+      "coords": [
+        39.8403,
+        -88.9548
+      ],
+      "owners": "Low Carbon Infrastructure (I Squared Capital)",
+      "investors": "Mizuho · MUFG (financement) · Google (acheteur principal, PPA)"
     },
     {
       "category": "land",
@@ -289,17 +317,6 @@
       "investors": "Vistra (centrales) · Helix Digital Infrastructure (Nvidia · KKR · Kuwait Investment Authority)"
     },
     {
-      "category": "power",
-      "title": "États-Unis (Louisiane) : des propriétaires fonciers saisissent la justice pour bloquer le vote sur 7 centrales gaz Entergy destinées au data center Meta",
-      "region": "Amérique du Nord",
-      "date": "2026-12-02",
-      "summary": "Des propriétaires fonciers et associations ont déposé le 2 décembre un recours à Baton Rouge pour empêcher la Louisiana Public Service Commission de voter (désormais prévu le 16 décembre) l'approbation accélérée de 7 centrales gaz Entergy et environ 250 miles de nouvelles lignes à haute tension au service du campus data center Meta/Hyperion, certains tracés menaçant d'exproprier leurs terres ; la coalition de riverains demande en parallèle une injonction pour suspendre tout vote fondé sur la « Lightning Directive », qu'elle juge inconstitutionnelle. Le vote de la commission reste à ce stade fixé au 16 décembre.",
-      "source": "WAFB / WWNO",
-      "url": "https://www.wafb.com/2026/12/02/louisiana-landowners-sue-block-psc-vote-power-plants-meta-data-center/",
-      "owners": "n.c.",
-      "investors": "n.c. (Meta/Entergy)"
-    },
-    {
       "category": "legislation",
       "title": "États-Unis (Augusta, Géorgie) : les commissaires reportent au 5 janvier 2027 le vote sur le rezonage du « Nixon Technology Campus » (383 acres)",
       "region": "Amérique du Nord",
@@ -364,6 +381,24 @@
       "investors": "n.c."
     },
     {
+      "category": "construction",
+      "title": "Corée du Sud (Donghae, Gangwon) : GS Group lance la construction de son campus IA de 2,4 GW, synergie avec une centrale au charbon locale de 1,2 GW de sa filiale GS E&R",
+      "region": "Asie",
+      "date": "2026-11-28",
+      "summary": "GS Group a tenu le 28 novembre la cérémonie de lancement des travaux de son campus data center IA à Donghae (province de Gangwon), développé en deux phases de 1,2 GW chacune (total 2,4 GW), pour un coût de construction estimé à environ 30 000 Md₩ sur l'ensemble du projet (phase 1 ≈ 15 000 Md₩, ~11 Md$) ; GS mise sur une synergie avec une centrale au charbon de 1,2 GW déjà exploitée localement par sa filiale GS E&R. Mises en service visées à partir de 2028 (phase 1) et 2029 (pleine capacité) — un exemple de « powered land » adossé à une centrale existante, modèle proche du schéma nord-américain.",
+      "source": "Korea JoongAng Daily / Herald Corp / w.media / Baxtel",
+      "url": "https://www.koreajoongangdaily.com/business/gs-breaks-ground-on-30-trillion-won-ai-data-center-in-donghae/12995971",
+      "mw": 1200,
+      "inv": 11000,
+      "coords": [
+        37.507,
+        129.113
+      ],
+      "poweredLand": true,
+      "owners": "GS Group (GS E&R)",
+      "investors": "n.c."
+    },
+    {
       "category": "legislation",
       "title": "Royaume-Uni (Watford, Hertfordshire) : le conseil de Hertsmere rejette le campus data center de 200 MW (1,3 Md£) d'Ark Data Centres malgré l'avis favorable des services d'urbanisme",
       "region": "Europe",
@@ -404,18 +439,6 @@
       "investors": "n.c."
     },
     {
-      "category": "land",
-      "title": "États-Unis : l'Army lance un appel d'offres ouvrant 9 bases militaires à des baux de 25 ans pour des projets combinant génération électrique privée et data centers",
-      "region": "Amérique du Nord",
-      "date": "2026-11-20",
-      "summary": "L'Army a publié le 20 novembre un nouvel appel d'offres (Strategic Capital Initiatives) proposant des baux d'usage valorisé (« enhanced-use leases ») d'une durée initiale de 25 ans sur neuf installations (dont Fort Bragg, Fort Hood, Joint Base Lewis-McChord, Fort McCoy, Fort Rucker, Blue Grass Army Depot, Pine Bluff Arsenal, Sierra Army Depot et Tooele Army Depot selon les listes rapportées) pour des projets de génération électrique commerciale, avec un volet data center optionnel mais privilégié (les propositions de data center seul sont exclues) ; la puissance proposée doit pouvoir sécuriser l'alimentation de la base en moins d'une heure en cas de coupure et la maintenir au moins 14 jours. Réponses attendues au 18 janvier 2027, aucun bail n'a encore été attribué.",
-      "source": "Holland & Knight / InsideDefense / Lexology",
-      "url": "https://www.hklaw.com/en/insights/publications/2026/11/armys-new-sci-rfp-invites-power-data-center-lease-proposals",
-      "poweredLand": true,
-      "owners": "n.c. (US Army, 9 sites)",
-      "investors": "n.c."
-    },
-    {
       "category": "construction",
       "title": "France (Magny-les-Hameaux, Yvelines) : Cegedim met en service EB6, son 5e data center, sur l'emprise d'un ancien site météorologique",
       "region": "France",
@@ -443,46 +466,40 @@
     },
     {
       "category": "market",
-      "title": "États-Unis : Dominion Energy affiche 54,9 GW de demande data centers en Virginie en file de contractualisation, en hausse de 13% depuis décembre 2025",
-      "region": "Amérique du Nord",
-      "date": "2026-11-18",
-      "summary": "Dominion Energy a rapporté, lors de la publication de ses résultats du T3 2026, environ 54,9 GW de capacité data centers à divers stades de contractualisation sur son territoire (dont 12,2 GW sous accord de service électrique signé, 9,8 GW avec lettre d'autorisation de construction et 32,8 GW en ingénierie détaillée), soit une hausse de 6,3 GW (+13%) depuis fin 2025, portée principalement par la Virginie — un indicateur direct de la pression persistante sur le foncier énergisé/raccordable dans le premier marché mondial de data centers, alors que la fusion Dominion-NextEra (67 Md$) reste soumise à l'approbation de la Virginia State Corporation Commission (décision attendue avant le 11 janvier 2027).",
-      "source": "Baxtel / DataCenterDynamics",
-      "url": "https://baxtel.com/news/dominion-energy-reports-54-9gw-data-center-pipeline-up-13-since-december"
-    },
-    {
-      "category": "legislation",
-      "title": "États-Unis (Loudoun County, Virginie) : le Board of Supervisors approuve une pause sur les nouvelles demandes législatives de data centers (durée disputée selon les sources, 10 à 12 mois), le sort du « grandfathering » de 23 projets reste incertain",
-      "region": "Amérique du Nord",
-      "date": "2026-11-17",
-      "summary": "Le Board of Supervisors de Loudoun County, premier marché mondial de data centers, a approuvé le 17 novembre (vote 7-1-1 porté par la superviseure Briskman) une pause sur l'examen des nouvelles demandes législatives de data centers et de postes électriques ; les sources divergent sur sa durée (Loudoun Now évoque 12 mois, Fox5DC 10 mois). Le comté continuera d'accepter les demandes, qui s'accumuleront en attente, et son avocat a prévenu qu'un contentieux reste probable malgré la légalité du délai. Le sort de la proposition distincte visant à mettre fin au « grandfathering » accordé en 2025 à au moins 23 projets déjà engagés (plus de 11 millions de pieds carrés) n'est pas tranché dans les premiers comptes rendus — un dossier encore à clarifier pour la disponibilité du foncier déjà engagé en Virginie du Nord.",
-      "source": "Loudoun Now / Fox5DC / Loudoun County (communiqué)",
-      "url": "https://www.loudounnow.com/news/loudoun-supervisors-approve-12-month-data-center-pause/article_595ee60a-6c09-427e-ac37-af7bde569964.html",
-      "owners": "n.c.",
-      "investors": "n.c."
-    },
-    {
-      "category": "market",
-      "title": "États-Unis : Blackstone Digital Infrastructure Trust (BXDC) démarre avec le rachat de 75,1% de deux coentreprises AWS, 5 Md$ pour 647 MW de « powered shells » en Indiana et au Mississippi",
-      "region": "Amérique du Nord",
-      "date": "2026-11-17",
-      "summary": "Blackstone Digital Infrastructure Trust (BXDC), REIT de data centers récemment introduit, a annoncé le 17 novembre l'acquisition d'une participation de 75,1% dans deux coentreprises avec Amazon Web Services, pour environ 5 Md$ ; les actifs sont 13 bâtiments « powered shells » déjà raccordés sur des campus AWS du nord de l'Indiana (9 bâtiments) et du Mississippi (4 bâtiments), totalisant 647 MW, qu'AWS reloue en triple net sur une durée initiale de 12 ans (jusqu'à 32 ans avec extensions). Le financement combine environ 2,5 Md$ de nouvelles dettes hypothécaires non recours, 1,9 Md$ de produits de l'introduction en bourse de BXDC et 0,6 Md$ correspondant à la participation résiduelle d'Amazon (25%) ; clôture visée au T4 2026. Un signal de l'appétit croissant des capitaux institutionnels pour du foncier énergisé déjà stabilisé et loué, plutôt que pour du foncier brut.",
-      "source": "Reuters / Baxtel / Finimize / Citybiz",
-      "url": "https://baxtel.com/news/blackstone-digital-infrastructure-trust-buys-75-of-aws-joint-ventures-for-5b",
-      "mw": 647,
-      "inv": 5000,
-      "poweredLand": true,
-      "owners": "AWS (foncier/campus, 25% résiduel)",
-      "investors": "Blackstone Digital Infrastructure Trust (75,1%)"
-    },
-    {
-      "category": "market",
       "title": "France (Île-de-France) : l'Institut Paris Région anticipe une puissance data centers multipliée par 6 à 8 d'ici 2040, l'énergie devient le critère clé d'implantation",
       "region": "France",
       "date": "2026-11",
       "summary": "Une note rapide de l'Institut Paris Région publiée en novembre projette une hausse de la puissance installée des data centers franciliens d'environ 1 GW en 2025 à 6,5-8 GW en 2040, et une consommation passant de 1,7 TWh (2022) à environ 8,2 TWh en 2035 ; l'institut souligne que les data centers n'utilisent en moyenne que 20 à 40% de la puissance à laquelle ils sont raccordés et que la disponibilité du raccordement électrique devient le critère décisif d'implantation, RTE recensant fin 2025 environ 640 MW déjà raccordés sur 6 sites et près de 8 GW de raccordements en cours sur une cinquantaine de sites en Île-de-France.",
       "source": "Institut Paris Région / Banque des Territoires / Les Énergies Renouvelables",
       "url": "https://www.banquedesterritoires.fr/linstitut-paris-region-alerte-sur-lexplosion-des-besoins-electriques-des-datacenters-franciliens"
+    },
+    {
+      "category": "land",
+      "title": "États-Unis (Amarillo, Texas) : Fermi America sécurise un engagement de 600 MW de « powered land » avec un hyperscaler non identifié (acompte de 200 M$) sur le site Project Matador, résilie son bail avec TensorWave",
+      "region": "Amérique du Nord",
+      "date": "2026-11",
+      "summary": "Fermi America a annoncé le 12 novembre des accords avec un hyperscaler non identifié (noté investment-grade) pour avancer le développement d'un premier bloc de 600 MW sur son site Project Matador (foncier loué auprès du Texas Tech University System, près d'Amarillo, objectif de montée en puissance jusqu'à environ 17 GW), incluant un acompte de 200 M$ et un accord de construction anticipée de 15 M$ ; le bail signé en août avec TensorWave (222 MW) a été résilié en parallèle. Le développement du premier bloc de 600 MW doit démarrer en 2027 ; aucun bail définitif long terme n'est encore signé.",
+      "source": "DataCenterDynamics / Baxtel / BlackRidge Research",
+      "url": "https://baxtel.com/news/fermi-secures-600mw-hyperscaler-deal-terminates-tensorwave-lease",
+      "mw": 600,
+      "coords": [
+        35.199,
+        -101.845
+      ],
+      "poweredLand": true,
+      "owners": "Fermi America (bail foncier Texas Tech University System)",
+      "investors": "n.c. (hyperscaler investment-grade non identifié, acompte 200 M$)"
+    },
+    {
+      "category": "legislation",
+      "title": "États-Unis (Texas) : la gouverneure élue Gina Hinojosa (prise de fonction le 19 janvier 2027) promet un moratoire sur les nouvelles autorisations de data centers tant que la Legislature n'aura pas légiféré",
+      "region": "Amérique du Nord",
+      "date": "2026-11",
+      "summary": "Gina Hinojosa, victorieuse de l'élection du 3 novembre au poste de gouverneure du Texas (prise de fonction le 19 janvier 2027), a promis d'imposer un moratoire sur l'approbation de nouveaux data centers jusqu'à ce que la Legislature texane légifère lors de sa session 2027, qualifiant de « mascarade » la pause actuelle de Greg Abbott (liée à l'audit ERCOT) qu'elle estime susceptible d'être levée dès après l'élection ; elle vise également l'abrogation de la loi de 2015 exonérant les data centers de taxe sur l'électricité consommée et veut donner aux communautés locales un droit de vote sur les projets. Un risque politique structurel majeur à intégrer dans toute due diligence sur du foncier texan non encore sécurisé avant le 19 janvier.",
+      "source": "KSAT / Fox4 / Newsweek / DataCenterDynamics",
+      "url": "https://www.ksat.com/news/texas/2026/11/04/gina-hinojosa-won-the-governors-race-what-happens-to-texas-data-centers-now/",
+      "owners": "n.c.",
+      "investors": "n.c."
     },
     {
       "category": "land",
