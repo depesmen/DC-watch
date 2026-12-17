@@ -1,23 +1,25 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "keyTakeaways": [
-    "Risque politique structurel majeur pour tout foncier texan non sécurisé : la gouverneure élue Gina Hinojosa (victoire du 3 novembre, prise de fonction le 19 janvier 2027) a promis un moratoire sur les nouvelles autorisations de data centers tant que la Legislature texane (session 2027) n'aura pas légiféré, et veut abroger l'exonération fiscale de 2015 sur l'électricité consommée — un calendrier à intégrer dès maintenant dans toute due diligence sur du foncier texan non encore clos.",
-    "L'audit ERCOT « Batch Zero » déposé le 10 décembre est désormais précisé : 344 projets sur 362 validés pour 180 072 MW (dont 107,3 GW de charges déjà étudiées), 18 disqualifiés pour 11 237 MW ; ERCOT doit présenter à la PUCT le 17 décembre le calendrier complet de reprise de l'étude (visée janvier 2027) — rendez-vous désormais imminent et déterminant pour distinguer foncier texan solide et spéculatif.",
-    "Nouveau cas emblématique de « powered land » texan : Fermi America (Project Matador, Amarillo, foncier Texas Tech University System) a sécurisé le 12 novembre un engagement de 600 MW avec un hyperscaler non identifié (acompte de 200 M$) après avoir résilié son bail avec TensorWave — confirme la bascule du marché vers la monétisation de capacité engagée plutôt que de foncier spéculatif brut.",
-    "En Louisiane, la Public Service Commission vote ce 16 décembre l'approbation de 7 centrales gaz Entergy pour le data center Meta/Hyperion malgré un recours de propriétaires fonciers déposé le 2 décembre — un test clé de la résistance des contestations juridiques face aux grands montages de génération dédiée.",
-    "L'Asie confirme son rattrapage sur le modèle « powered land » : GS Group a lancé le 28 novembre la construction de son campus IA de 2,4 GW à Donghae (Corée du Sud), adossé à une centrale au charbon existante de 1,2 GW de sa filiale GS E&R — un signal à suivre pour diversifier le sourcing hors Amérique du Nord/Europe."
+    "Louisiane : la Public Service Commission a approuvé le 16 décembre (4 voix contre 1) les 7 centrales gaz Entergy supplémentaires pour Meta/Hyperion (5 278 MW, ~13 Md$), portant la capacité gaz approuvée du site à ~7,5 GW malgré le recours de propriétaires fonciers déposé le 2 décembre — confirme que les montages de génération dédiée co-localisée résistent aux contestations juridiques à ce stade.",
+    "L'Europe du Sud s'ouvre au foncier énergétique reconverti : DayOne signe 5 Md€ (440 MW) sur l'ancienne centrale à charbon de Pego (Portugal) le 7 décembre, pendant qu'en France le groupe Tellos dévoile « Allier IA » (1 200-1 600 MW, 6 Md€) sur des zones naturelles sensibles dans l'Allier — deux nouveaux fronts de sourcing hors des clusters habituels (FLAP-D, IDF/PACA), le second exposé à un risque contentieux environnemental dès l'amont.",
+    "Le Moyen-Orient confirme sa montée en gamme sur le « powered land » à très grande échelle : G42/Khazna a achevé le 8 décembre les 200 premiers MW de l'UAE-US AI Campus (5 GW à terme, ~30 Md$) à Abu Dhabi, qui entre en phase de mise en service — un repère de taille pour comparer les méga-campus foncier+puissance soutenus par un État.",
+    "Le financement par la dette s'accélère pour sécuriser la construction sur du foncier déjà engagé : Edged a levé 1,7 Md$ supplémentaires le 8 décembre (Iowa, Illinois, Géorgie), portant ses engagements 2026 à 3,6 Md$, signal à surveiller alors que Needham anticipe une vague de financements de projets data centers au premier semestre 2027.",
+    "Veille nominative : Polarise (Allemagne) annonce 150 MW d'extension IA d'ici 2028 mais son actionnariat avec SWI Group reste incertain (retrait rapporté en novembre, non confirmé) — à clarifier avant tout contact. Aucune actualité fiable trouvée ce cycle pour Aurora Infra ou La Française de l'Énergie sur un projet data center ; à re-vérifier lors des prochaines veilles plutôt que de supposer une inactivité définitive."
   ],
   "items": [
     {
       "category": "legislation",
-      "title": "États-Unis (Louisiane) : la Public Service Commission vote le 16 décembre l'approbation de 7 centrales gaz Entergy pour le data center Meta/Hyperion malgré un recours de propriétaires fonciers",
+      "title": "États-Unis (Louisiane) : la Public Service Commission approuve (4 voix contre 1) 7 nouvelles centrales gaz Entergy pour le data center Meta/Hyperion, portant la capacité approuvée du site à environ 7,5 GW",
       "region": "Amérique du Nord",
       "date": "2026-12-16",
-      "summary": "La Louisiana Public Service Commission doit voter le 16 décembre l'approbation accélérée de 7 centrales gaz supplémentaires d'Entergy et d'environ 250 miles de nouvelles lignes à haute tension au service du campus data center Meta/Hyperion (Richland Parish) ; des propriétaires fonciers et associations avaient déposé le 2 décembre à Baton Rouge un recours demandant le blocage du vote et une injonction contestant la constitutionnalité de la « Lightning Directive », certains tracés menaçant d'exproprier leurs terres. L'issue du recours n'était pas connue au moment de la rédaction.",
-      "source": "WWNO / WAFB",
-      "url": "https://www.wwno.org/law/2026-12-02/groups-ask-judge-to-halt-louisiana-psc-vote-on-entergys-meta-gas-plants",
-      "owners": "n.c.",
-      "investors": "n.c. (Meta/Entergy)"
+      "summary": "La Louisiana Public Service Commission a voté le 16 décembre (4 voix contre 1, le commissaire Davante Lewis votant contre) l'approbation de 7 centrales gaz supplémentaires d'Entergy (5 278 MW) destinées au data center Meta/Hyperion (Richland Parish), portant la capacité de génération gaz approuvée pour le site à environ 7,5 GW pour une charge attendue d'environ 4 500 MW ; le coût du plan est évalué à environ 13 Md$ selon le dossier d'Entergy, Meta s'engageant à financer plus de 331 M$ de construction et d'équipements dans le cadre d'un accord de service de 20 ans. Le Sierra Club a dénoncé une approbation « illégale » et réclamé une reprise de l'instruction sous la nouvelle loi fédérale sur l'accessibilité tarifaire ; le recours de propriétaires fonciers déposé le 2 décembre n'a pas empêché le vote.",
+      "source": "WWNO / CleanTechnica / FourWeekMBA",
+      "url": "https://www.wwno.org/economy/2026-12-16/louisiana-psc-approves-7-new-gas-plants-to-power-metas-hyperion-data-center-in-4-1-vote",
+      "owners": "Entergy Louisiana (centrales) · Meta (client ancre, financement partiel)",
+      "investors": "Meta (331 M$+, accord de service 20 ans)",
+      "mw": 5278,
+      "inv": 13000
     },
     {
       "category": "power",
@@ -137,6 +139,50 @@
       "investors": "n.c."
     },
     {
+      "category": "construction",
+      "title": "Émirats arabes unis (Abu Dhabi) : G42/Khazna achève la construction des 200 premiers MW de l'« UAE-US AI Campus » (5 GW à terme), début de la mise en service",
+      "region": "Moyen-Orient",
+      "date": "2026-12-08",
+      "summary": "G42, via sa filiale Khazna, a annoncé le 8 décembre l'achèvement de la construction des deux premiers bâtiments (200 MW) de l'UAE-US AI Campus à Abu Dhabi, projet d'infrastructure IA de 5 GW porté conjointement par les États-Unis et les Émirats arabes unis (environ 30 Md$ au total, sur une emprise d'environ 19,2 km²) ; le site entre en phase de mise en service (commissioning), sans date de mise à disposition aux clients ni locataire nommé à ce stade. Ce premier bloc correspond à la phase 1 du cluster Stargate UAE (1 GW visé).",
+      "source": "The National / Khaleej Times / WAM",
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/08/uaeus-ai-campus-completes-two-buildings-for-first-200-megawatts/",
+      "mw": 200,
+      "inv": 30000,
+      "poweredLand": true,
+      "owners": "G42 / Khazna",
+      "investors": "n.c. (partenaires hyperscalers américains non détaillés)"
+    },
+    {
+      "category": "market",
+      "title": "États-Unis : Edged lève 1,7 Md$ de dette supplémentaire pour ses campus data centers en Iowa, Illinois et Géorgie, portant ses financements 2026 à 3,6 Md$",
+      "region": "Amérique du Nord",
+      "date": "2026-12-08",
+      "summary": "Edged a annoncé le 8 décembre 1,7 Md$ de financements supplémentaires (extension de 395 M$ d'une ligne de crédit renouvelable, nouvelle lettre de crédit de 950 M$, extension de 330 M$ d'un financement de projet multi-actifs) pour accélérer la construction de ses campus data centers en Iowa, Illinois et Géorgie, portant le total de ses engagements de financement 2026 à 3,6 Md$ ; illustre la montée en puissance du financement par la dette pour sécuriser la construction sur du foncier déjà engagé.",
+      "source": "ConstructionReviewOnline / Dealroom",
+      "url": "https://constructionreviewonline.com/edged-us-secures-1-7b-as-data-center-construction-advances-in-iowa-illinois-and-georgia/",
+      "inv": 1700,
+      "owners": "Edged",
+      "investors": "n.c."
+    },
+    {
+      "category": "land",
+      "title": "Portugal (Abrantes, Pego) : DayOne signe un accord de 5 Md€ (5,4 Md$) pour un campus data center de 440 MW sur l'ancienne centrale à charbon de Pego",
+      "region": "Europe",
+      "date": "2026-12-07",
+      "summary": "Le développeur singapourien DayOne a signé le 7 décembre un accord avec la municipalité d'Abrantes pour un campus data center de 440 MW en trois phases (environ 5 Md€, soit 5,4 Md$) sur le site de l'ancienne centrale à charbon de Pego, au Portugal ; mise en service visée en 2029, environ 450 emplois directs annoncés, avec un volet de reconversion des salariés de l'ancienne centrale. Le site de Pego accueille déjà d'autres projets data centers annoncés (EDC One, Hyperion) — nouvel exemple de foncier énergétique reconverti en Europe du Sud.",
+      "source": "Baxtel / bebeez / Portugal Global",
+      "url": "https://baxtel.com/news/dayone-signs-5b-agreement-for-440mw-portugal-data-center-campus",
+      "mw": 440,
+      "inv": 5400,
+      "coords": [
+        39.468,
+        -8.109
+      ],
+      "poweredLand": true,
+      "owners": "DayOne",
+      "investors": "n.c."
+    },
+    {
       "category": "land",
       "title": "États-Unis (Rincon, Géorgie) : Google achète près de 800 acres pour un possible campus data center, à proximité du site « Project Camellia » d'OpenAI (20 Md$)",
       "region": "Amérique du Nord",
@@ -218,19 +264,6 @@
     },
     {
       "category": "land",
-      "title": "États-Unis (Piedmont, Oklahoma) : le conseil municipal approuve définitivement le rezonage de deux campus data centers sur plus de 1 270 acres",
-      "region": "Amérique du Nord",
-      "date": "2026-12-03",
-      "summary": "Le conseil municipal de Piedmont (Oklahoma) a donné son feu vert définitif le 3 décembre au rezonage de deux projets distincts portant sur plus de 1 270 acres combinés : le campus Cloverleaf « Project Open Sky » (environ 633 acres, jusqu'à 500 MW visés) et le campus de Beltline Energy (environ 640 acres, jusqu'à 19 bâtiments) ; des études et accords de développement complémentaires restent nécessaires avant toute construction, malgré l'opposition de riverains sur les besoins en eau et électricité.",
-      "source": "News9 / OKCFOX / BlackRidge Research",
-      "url": "https://www.blackridgeresearch.com/news-releases/piedmont-city-council-greenlights-rezoning-for-two-data-center-projects-in-the-us",
-      "mw": 500,
-      "poweredLand": true,
-      "owners": "Cloverleaf Infrastructure (Project Open Sky) · Beltline Energy",
-      "investors": "n.c."
-    },
-    {
-      "category": "land",
       "title": "États-Unis (Fairfax County, Virginie) : la commission d'urbanisme rejette à l'unanimité la sous-station électrique de 230 kV de Dominion destinée à un data center à Lincolnia",
       "region": "Amérique du Nord",
       "date": "2026-12-03",
@@ -272,16 +305,15 @@
     },
     {
       "category": "land",
-      "title": "États-Unis (Laramie County, Wyoming) : le State Board of Land Commissioners ajourne sans nouvelle date son vote sur la fermeture au public de 1 700 acres de terres domaniales destinées au micro-réseau gaz de 2 GW de Tallgrass et à une filiale de Google",
-      "region": "Amérique du Nord",
+      "title": "France (Allier, entre Bayet et Saint-Pourçain-sur-Sioule) : le groupe Tellos dévoile « Allier IA », projet de data center de 1 200 à 1 600 MW (6 Md€) sur des zones naturelles sensibles",
+      "region": "France",
       "date": "2026-12-03",
-      "summary": "Réuni le 3 décembre, le Wyoming State Board of Land Commissioners a ajourné, sans fixer de nouvelle date, sa décision sur deux baux spéciaux portant sur environ 1 700 acres de terres domaniales (trust land, auparavant louées pour le pâturage) au sud de Cheyenne : l'un pour Cheyenne Power Hub LLC (filiale de Tallgrass Energy, micro-réseau gaz d'environ 2 GW, projet « Cheyenne Power Hub II » évalué à ~7 Md$), l'autre pour Jupiter Star Holdings LLC, filiale de Google ; le gouverneur Mark Gordon et le secrétaire d'État Chuck Gray s'y sont à nouveau opposés publiquement, un élu de Cheyenne demandant de vérifier l'évaluation foncière de 27 000 $/acre retenue avant tout engagement. L'Office of State Lands and Investments avait pourtant recommandé l'approbation ; le dossier illustre la fragilité des transactions de foncier énergisé même à un stade avancé.",
-      "source": "Cowboy State Daily / WyoFile / States Newsroom",
-      "url": "https://cowboystatedaily.com/2026/12/03/gordon-gray-clash-again-as-board-delays-vote-on-public-land-data-center-lease/",
-      "mw": 2000,
-      "inv": 7000,
-      "poweredLand": true,
-      "owners": "Tallgrass Energy (Cheyenne Power Hub LLC) · Jupiter Star Holdings LLC (filiale de Google)",
+      "summary": "Mediapart a révélé le 3 décembre un projet de data center géant du groupe Tellos (infrastructures gaz/chaleur/froid, aménagement foncier) entre Bayet et Saint-Pourçain-sur-Sioule (Allier), que la préfecture pousserait auprès de l'État ; Mediapart l'évalue à 1 600 MW quand la communication de Tellos (« Allier IA ») annonce 1 200 MW en trois phases de 400 MW (mises en service 2030-2032) pour environ 6 Md€ d'investissement et jusqu'à 400 emplois à terme. Le site empièterait en partie sur des zones humides et naturelles sensibles, suscitant une opposition locale naissante — un cas à suivre pour le foncier français hors métropoles habituelles.",
+      "source": "Mediapart / La Montagne / Les Mots Ont Un Sens",
+      "url": "https://www.brefeco.com/actualite/logiciels-services-numeriques/allier-tellos-prevoit-dinvestir-6-milliards-deuros-dans-une",
+      "mw": 1200,
+      "inv": 6480,
+      "owners": "Tellos",
       "investors": "n.c."
     },
     {
@@ -315,39 +347,6 @@
       "poweredLand": true,
       "owners": "Diamondback Energy (foncier/gaz/eau, ranch de 30 000 acres)",
       "investors": "Vistra (centrales) · Helix Digital Infrastructure (Nvidia · KKR · Kuwait Investment Authority)"
-    },
-    {
-      "category": "legislation",
-      "title": "États-Unis (Augusta, Géorgie) : les commissaires reportent au 5 janvier 2027 le vote sur le rezonage du « Nixon Technology Campus » (383 acres)",
-      "region": "Amérique du Nord",
-      "date": "2026-12-02",
-      "summary": "Les commissaires d'Augusta-Richmond County ont voté le 2 décembre le report au 5 janvier 2027 de la décision sur la demande de rezonage de 3G Investments LLC (pour les Nixon Trusts) visant jusqu'à 7 bâtiments data centers sur environ 383 acres près de l'aéroport régional d'Augusta ; la commission d'urbanisme avait recommandé le rejet (6-4), les élus invoquant des questions non résolues sur les coûts d'infrastructure et les protections pour les riverains.",
-      "source": "WRDW",
-      "url": "https://www.wrdw.com/2026/12/02/questions-remain-about-costs-protections-augusta-data-center-after-delayed-vote/",
-      "owners": "3G Investments LLC (pour Nixon Trusts)",
-      "investors": "n.c."
-    },
-    {
-      "category": "legislation",
-      "title": "États-Unis (Denton, Texas) : le conseil municipal adopte un moratoire de 90 jours sur les nouveaux data centers, extensible à 180 jours",
-      "region": "Amérique du Nord",
-      "date": "2026-12-01",
-      "summary": "Le conseil municipal de Denton (Texas) a voté à l'unanimité (6-0) le 1er décembre un moratoire de 90 jours sur l'acceptation et l'instruction des nouvelles demandes de data centers (permis de construire, accords de service public), extensible une fois à 180 jours selon le droit texan ; les deux grands projets déjà approuvés sur du foncier municipal (Core Scientific et WAHA/Qumulus AI) restent exemptés. La loi texane interdit toute nouvelle pause pendant deux ans après l'expiration de celle-ci.",
-      "source": "Community Impact / Fox4 / GovTech",
-      "url": "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/",
-      "owners": "n.c.",
-      "investors": "n.c."
-    },
-    {
-      "category": "legislation",
-      "title": "États-Unis (Bulloch County, Géorgie) : les commissaires prolongent la pause sur les permis data centers jusqu'à mi-2027",
-      "region": "Amérique du Nord",
-      "date": "2026-12-01",
-      "summary": "Les commissaires de Bulloch County (Géorgie) ont voté le 1er décembre la prolongation de leur moratoire sur les nouveaux permis data centers, qui devait expirer le 31 décembre ; les sources divergent sur l'échéance exacte (fin juin 2027 selon WTOC, 1er juillet 2027 ou adoption d'une ordonnance dédiée selon BlackRidge Research). Le comté avait précédemment échoué en août à adopter un amendement définissant le cadre réglementaire applicable aux data centers.",
-      "source": "WTOC / BlackRidge Research / Statesboro Herald",
-      "url": "https://www.wtoc.com/2026/12/02/bulloch-county-extends-data-center-permit-pause-through-june-2027/",
-      "owners": "n.c.",
-      "investors": "n.c."
     },
     {
       "category": "market",
@@ -500,6 +499,19 @@
       "url": "https://www.ksat.com/news/texas/2026/11/04/gina-hinojosa-won-the-governors-race-what-happens-to-texas-data-centers-now/",
       "owners": "n.c.",
       "investors": "n.c."
+    },
+    {
+      "category": "competition",
+      "title": "Allemagne : Polarise annonce 150 MW de capacité IA supplémentaire d'ici 2028 (Bavière, Hesse, Rhénanie-du-Nord-Westphalie), son actionnariat (SWI Group) reste incertain",
+      "region": "Europe",
+      "date": "2026-11",
+      "summary": "Polarise, acteur allemand du « powered land » suivi de près par le marché (sites d'Amberg/Unterallgäu, Munich), a annoncé en novembre une extension de 150 MW de capacité IA d'ici 2028 répartie entre la Bavière, la Hesse et la Rhénanie-du-Nord-Westphalie, sur des sites existants et nouveaux ; son actionnariat reste flou, SWI Group ayant annoncé en février puis juin 2026 une prise de participation majoritaire avant qu'un article de novembre ne rapporte son retrait du deal, sans confirmation définitive à ce stade. Société à surveiller en continu pour le sourcing foncier+puissance allemand.",
+      "source": "DataCenterDynamics / bebeez / Techzine",
+      "url": "https://www.datacenterdynamics.com/en/news/polarise-plans-150mw-ai-expansion-in-germany-by-2028/",
+      "mw": 150,
+      "poweredLand": true,
+      "owners": "Polarise",
+      "investors": "SWI Group (participation annoncée, statut incertain)"
     },
     {
       "category": "land",
