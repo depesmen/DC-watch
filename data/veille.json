@@ -1,11 +1,11 @@
 {
   "lastUpdated": "2026-12-21",
   "keyTakeaways": [
-    "Belgique : Google essuie un second refus wallon en moins de deux semaines — après l'arrêt de chantier de Farciennes, la Wallonie a rejeté le 9 décembre le permis révisé du site de Feluy/Écaussinnes (demande passée de ~60 à ~160 MW) ; audience au Conseil d'État prévue le 7 janvier 2027. La sécurisation réglementaire du foncier déjà engagé reste le principal point de friction du powered land en Europe.",
-    "France : le préfet de l'Oise a signé le 14 décembre l'autorisation environnementale du data center de Rantigny (campus de 300 MW sur 33 ha dont 22 ha de terres agricoles, ~4 à 4,5 Md€), nouvel exemple de la densification du corridor Hauts-de-France/Oise aux côtés de SoftBank/Bouchain et Nebius/Béthune — l'exploitant final n'est pas encore nommé.",
-    "États-Unis : la Public Utility Commission of Texas a approuvé le 11 décembre l'accord AWS-Vistra permettant à Amazon de tirer jusqu'à 1,2 GW en direct (behind-the-meter) de la centrale nucléaire de Comanche Peak, un nouveau modèle de référence pour le powered land nucléaire co-localisé après le précédent Talen/Susquehanna d'AWS.",
-    "Émirats arabes unis : Khazna boucle autour de 1,33 Md$ (AED 4,9 Md) de financements à l'échelle de chaque site pour ses campus d'Ajman (100 MW) et d'Abu Dhabi (30-50 MW), signe que les prêteurs continuent de valoriser la capacité déjà engagée dans le Golfe malgré le contexte régional.",
-    "Veille nominative : toujours aucune actualité fiable sur un projet data center pour Aurora Infra (société non identifiée sous ce nom précis dans la presse spécialisée) ou La Française de l'Énergie ; Polarise (Allemagne) reste sans nouvelle depuis son annonce de 150 MW de novembre, actionnariat SWI Group toujours non clarifié."
+    "Amérique du Nord : Oracle livre en avance son premier campus « gigawatt » Stargate (832 MW, Abilene, Texas) pour OpenAI, financé par Crusoe/Blue Owl (~15 Md$) — mais deux de ses cinq sites Stargate (Wisconsin, Nouveau-Mexique) restent sans date, confirmant l'écart croissant entre annonces et exécution réelle sur le foncier déjà engagé.",
+    "Asie-Pacifique, deux signaux opposés sur le powered land : en Corée du Sud, l'extension de 125 MW de Microsoft à Busan échoue à l'évaluation d'impact réseau (transfert vers le Japon envisagé) ; en Australie, Anthropic sécurise à l'inverse un bail de 15 ans (~1,9 Md$) sur la totalité d'un bâtiment déjà construit de Macquarie Technology à Sydney, juste après la mise en pause de son projet-phare du Queensland (1,44 GW, reportée à 2027).",
+    "Inde : accélération confirmée avec Adani (10,75 Md$ sur 5 ans, 1,5 GW visés au Telangana) et l'extension foncière de Princeton Digital Group dans le parc industriel déjà aménagé Origins by Mahindra à Chennai (+41 acres) — deux signaux de montée en puissance du sourcing foncier indien à surveiller.",
+    "France/Europe : nouveau site autorisé à Rantigny (Oise, 300 MW, ~4-4,5 Md€) et audit PUCT validant le modèle de powered land nucléaire co-localisé aux États-Unis (AWS-Vistra, Comanche Peak, 1,2 GW) côtoient un nouveau revers réglementaire belge pour Google (Feluy/Écaussinnes, permis de 160 MW refusé, second refus wallon en deux semaines) — la sécurisation réglementaire du foncier reste le principal goulet d'étranglement européen.",
+    "Veille nominative : toujours aucune actualité fiable sur un projet data center pour Aurora Infra (société non identifiée sous ce nom précis dans la presse spécialisée) ou La Française de l'Énergie ; Polarise (Allemagne) reste sans nouvelle depuis son annonce de 150 MW de novembre, actionnariat SWI Group toujours non clarifié — à re-vérifier plutôt que de supposer une inactivité."
   ],
   "items": [
     {
@@ -34,6 +34,36 @@
       "investors": "Meta (331 M$+, accord de service 20 ans)",
       "mw": 5278,
       "inv": 13000
+    },
+    {
+      "category": "land",
+      "title": "Inde (Ponneri, près de Chennai) : Mahindra Lifespaces loue 41,32 acres supplémentaires à Princeton Digital Group dans le parc industriel Origins, portant son emprise totale à plus de 51 acres",
+      "region": "Asie",
+      "date": "2026-12-16",
+      "summary": "Mahindra Industrial Park Chennai Limited (coentreprise Mahindra Lifespaces) a annoncé le 16 décembre la location de 41,32 acres supplémentaires, dans le parc industriel existant Origins by Mahindra (corridor NH16, ~35 km de Chennai), au singapourien Princeton Digital Group (PDG) pour son campus data center CH1 (72 MW annoncés en 2024) ; cette extension porte l'emprise foncière de PDG sur le site de moins de 10 à plus de 51 acres. Montant du bail, durée et calendrier de mise en service non divulgués.",
+      "source": "Sahi.com / The Realty Today / Business News Today",
+      "url": "https://www.sahi.com/news/mahindra-lifespace-leases-41-32-acres-in-chennai-industrial-park-to-princeton-digital-group",
+      "poweredLand": true,
+      "owners": "Mahindra Industrial Park Chennai Limited (bailleur) · Princeton Digital Group (locataire)",
+      "investors": "n.c."
+    },
+    {
+      "category": "land",
+      "title": "Australie (Macquarie Park, Sydney) : Anthropic signe un bail de 15 ans sur l'intégralité du bâtiment IC3 SuperWest (55 MW) de Macquarie Technology, environ 1,9 Md$",
+      "region": "Océanie",
+      "date": "2026-12-15",
+      "summary": "Macquarie Technology a annoncé le 15 décembre qu'Anthropic devient locataire unique, pour 15 ans (avec options de renouvellement), de l'intégralité du bâtiment IC3 SuperWest (55 MW) de son campus de Macquarie Park à Sydney — contrat évalué à plus de 3 Md$AU (~1,9 Md$), gros œuvre et un premier lot de 7 MW déjà livrés ; le campus (3 data centers, 73 MW au total) devrait ajouter environ 230 M$AU/an à l'EBITDA de Macquarie une fois pleinement exploité. Second engagement australien d'Anthropic après son projet phare du Queensland (Zerra DC, 1,44 GW), actuellement mis en pause par l'État jusqu'en 2027.",
+      "source": "StockAnalysis / The Next Web / Macquarie Technology (communiqué)",
+      "url": "https://stockanalysis.com/news/macquarie-technology-anthropic-sydney-data-center-lease/",
+      "mw": 55,
+      "inv": 1900,
+      "coords": [
+        -33.7769,
+        151.1222
+      ],
+      "poweredLand": true,
+      "owners": "Macquarie Technology (campus, bailleur)",
+      "investors": "n.c. (Anthropic, locataire unique)"
     },
     {
       "category": "land",
@@ -106,6 +136,33 @@
       "investors": "n.c."
     },
     {
+      "category": "construction",
+      "title": "États-Unis (Abilene, Texas) : Oracle annonce l'achèvement anticipé du campus Stargate d'Abilene pour OpenAI (832 MW de charge IT livrée, 455 000 GPU Nvidia GB200)",
+      "region": "Amérique du Nord",
+      "date": "2026-12-14",
+      "summary": "Lors de son call de résultats du T2 FY2027 (14 décembre), le CEO d'Oracle Clay Magouyrk a annoncé l'achèvement, en avance, du campus Stargate d'Abilene pour OpenAI : 832 MW de charge IT livrée (455 000 GPU Nvidia GB200) sur une capacité totale conçue pour 1,2 GW (~4 millions de pieds carrés), développé et financé par Crusoe avec Blue Owl Capital et Primary Digital Infrastructure (~15 Md$). Les autres sites Stargate restent en retrait : Shackelford et Saline ne livreront qu'en 2027, tandis que le Wisconsin (repoussé à 2028) et le Nouveau-Mexique (bloqué sur des permis de gazoduc) n'ont toujours pas de date.",
+      "source": "eWeek / Baxtel / Construction Review Online / Financial Times (via AI Weekly)",
+      "url": "https://www.eweek.com/news/oracle-openai-abilene-stargate-campus/",
+      "mw": 832,
+      "inv": 15000,
+      "poweredLand": true,
+      "owners": "Crusoe (développeur/financement du site) · Oracle (exploitant cloud, client OpenAI)",
+      "investors": "Blue Owl Capital · Primary Digital Infrastructure"
+    },
+    {
+      "category": "power",
+      "title": "Corée du Sud (Busan) : l'extension de 125 MW du data center IA de Microsoft échoue à l'évaluation d'impact réseau, un transfert vers le Japon envisagé",
+      "region": "Asie",
+      "date": "2026-12-13",
+      "summary": "Selon Hankyung (13 décembre), le projet de troisième phase (125 MW) du campus Microsoft à Busan (Gangseo-gu) n'a pas passé l'évaluation d'impact sur le réseau électrique coréen (Power System Impact Assessment, entrée en vigueur en novembre, notation sur 100 points dont 55 liés aux conditions techniques réseau — 19 projets sur 27 évalués auraient échoué jusqu'en juin) ; Microsoft envisagerait un transfert vers le Japon, sans confirmation officielle au-delà d'un commentaire général sur une « croissance responsable ». Signal supplémentaire de la contrainte réseau comme facteur disqualifiant pour le foncier non encore sécurisé en Asie du Nord-Est.",
+      "source": "Hankyung (via Korea Herald / FourWeekMBA) / Baxtel",
+      "url": "https://fourweekmba.com/ai-microsoft-said-to-weigh-japan-as-125mw-busan-build-stalls/",
+      "mw": 125,
+      "poweredLand": true,
+      "owners": "Microsoft",
+      "investors": "n.c."
+    },
+    {
       "category": "power",
       "title": "États-Unis (Texas) : la PUCT approuve le 11 décembre l'accord AWS-Vistra permettant à Amazon de tirer jusqu'à 1,2 GW en direct de la centrale nucléaire de Comanche Peak",
       "region": "Amérique du Nord",
@@ -167,17 +224,6 @@
       ],
       "poweredLand": true,
       "owners": "Google (Crystal Computing)",
-      "investors": "n.c."
-    },
-    {
-      "category": "legislation",
-      "title": "États-Unis (Sénat fédéral) : le sénateur Josh Hawley dépose une proposition de loi de moratoire d'un an sur les data centers IA de 20 MW et plus",
-      "region": "Amérique du Nord",
-      "date": "2026-12-09",
-      "summary": "Le sénateur républicain Josh Hawley (Missouri) a déposé le 9 décembre le « Moratorium on AI Data Centers Act », visant à suspendre pour un an la construction et les mises à niveau de data centers IA de 20 MW et plus, sauf respect de conditions sur la protection tarifaire des consommateurs, la transparence et l'impact local ; le texte n'a recueilli aucun coparrainant à ce stade et se heurte à l'opposition de l'administration Trump, favorable à l'accélération des data centers — premier sénateur républicain à porter ce type de pause au niveau fédéral, distinct du texte Sanders/Ocasio-Cortez de mars resté sans suite.",
-      "source": "Bloomberg Law / The AI Insider / FourWeekMBA",
-      "url": "https://theaiinsider.tech/2026/12/11/senator-josh-hawley-proposes-one-year-moratorium-on-ai-data-centers/",
-      "owners": "n.c.",
       "investors": "n.c."
     },
     {
@@ -263,18 +309,6 @@
       "investors": "n.c. (partenaires hyperscalers américains non détaillés)"
     },
     {
-      "category": "market",
-      "title": "États-Unis : Edged lève 1,7 Md$ de dette supplémentaire pour ses campus data centers en Iowa, Illinois et Géorgie, portant ses financements 2026 à 3,6 Md$",
-      "region": "Amérique du Nord",
-      "date": "2026-12-08",
-      "summary": "Edged a annoncé le 8 décembre 1,7 Md$ de financements supplémentaires (extension de 395 M$ d'une ligne de crédit renouvelable, nouvelle lettre de crédit de 950 M$, extension de 330 M$ d'un financement de projet multi-actifs) pour accélérer la construction de ses campus data centers en Iowa, Illinois et Géorgie, portant le total de ses engagements de financement 2026 à 3,6 Md$ ; illustre la montée en puissance du financement par la dette pour sécuriser la construction sur du foncier déjà engagé.",
-      "source": "ConstructionReviewOnline / Dealroom",
-      "url": "https://constructionreviewonline.com/edged-us-secures-1-7b-as-data-center-construction-advances-in-iowa-illinois-and-georgia/",
-      "inv": 1700,
-      "owners": "Edged",
-      "investors": "n.c."
-    },
-    {
       "category": "land",
       "title": "Australie (Moorabool, près de Geelong, Victoria) : CDC Data Centres (Infratil) rachète à HyperDC le projet de campus data center de 480 MW (~3,9 Md$) sur des terres agricoles",
       "region": "Océanie",
@@ -304,6 +338,19 @@
       ],
       "poweredLand": true,
       "owners": "DayOne",
+      "investors": "n.c."
+    },
+    {
+      "category": "market",
+      "title": "Inde (Telangana) : Adani Group annonce un investissement de 10,75 Md$ sur 5 ans dans les data centers IA, objectif 1,5 GW de capacité",
+      "region": "Asie",
+      "date": "2026-12-07",
+      "summary": "Jeet Adani a annoncé le 7 décembre, lors du sommet Invest Telangana, un investissement de Rs 1 lakh crore (~10,75 Md$) sur cinq ans dans l'activité data centers du groupe Adani au Telangana, avec un objectif de 1,5 GW de capacité installée adossée en priorité à des énergies renouvelables ; les implantations précises, contrats de construction et calendrier annuel ne sont pas détaillés, et il n'est pas précisé si ce montant inclut l'investissement antérieur de 100 MW à Chandanvelly (2024) ou les 48 MW annoncés en décembre 2025.",
+      "source": "Khaleej Times (AFP) / Construction Review Online / FourWeekMBA",
+      "url": "https://www.khaleejtimes.com/india-adani-invest-108-billion-5-years-telangana-ai-data-centres",
+      "mw": 1500,
+      "inv": 10750,
+      "owners": "Adani Group",
       "investors": "n.c."
     },
     {
@@ -470,17 +517,6 @@
       "investors": "n.c."
     },
     {
-      "category": "legislation",
-      "title": "États-Unis (Ohio) : la Legislature envoie au gouverneur DeWine un projet de loi (HB 646) plafonnant à 50% l'exonération de taxe sur les équipements data centers et créant une redevance de 50 000$/MW",
-      "region": "Amérique du Nord",
-      "date": "2026-12",
-      "summary": "Les deux chambres de la Legislature de l'Ohio ont adopté mi-décembre le House Bill 646, qui réduirait de moitié (au lieu de la supprimer) l'exonération de taxe sur les ventes applicable aux équipements et matériaux de construction des data centers, la rendant obligatoire à 50% plutôt que discrétionnaire, instaurerait une redevance de 50 000$ par MW de puissance de pointe et confierait à la Public Utilities Commission of Ohio la création d'une classe tarifaire dédiée aux data centers ; les recettes fiscales dégagées seraient fléchées vers de nouveaux programmes d'allègement de la taxe foncière. L'exonération actuelle (jusqu'à 100%) avait coûté environ 1,57 Md$ à l'État en 2025 ; le texte ne revient pas sur les exonérations déjà accordées à Amazon, Meta et Google. La signature du gouverneur Mike DeWine (qui avait opposé son veto à une suppression totale lors du précédent budget) n'est pas confirmée à ce jour.",
-      "source": "News5 Cleveland / ABC6 / Route Fifty",
-      "url": "https://www.news5cleveland.com/news/politics/ohio-politics/ohio-lawmakers-finally-put-some-regulations-on-data-centers",
-      "owners": "n.c.",
-      "investors": "n.c."
-    },
-    {
       "category": "power",
       "title": "États-Unis (Memphis, Tennessee) : le réseau TVA raccorde le data center Colossus 2 de xAI/SpaceX, ajoutant près de 1 GW à la centrale gaz déjà sur site",
       "region": "Amérique du Nord",
@@ -524,6 +560,17 @@
       "source": "Politico / The Next Web / DataCenterDynamics / Baxtel",
       "url": "https://www.datacenterdynamics.com/en/news/construction-paused-at-google-data-center-in-farciennes-belgium",
       "owners": "Google",
+      "investors": "n.c."
+    },
+    {
+      "category": "legislation",
+      "title": "États-Unis (Ohio) : la Legislature envoie au gouverneur DeWine un projet de loi (HB 646) plafonnant à 50% l'exonération de taxe sur les équipements data centers et créant une redevance de 50 000$/MW",
+      "region": "Amérique du Nord",
+      "date": "2026-12",
+      "summary": "Les deux chambres de la Legislature de l'Ohio ont adopté mi-décembre le House Bill 646, qui réduirait de moitié (au lieu de la supprimer) l'exonération de taxe sur les ventes applicable aux équipements et matériaux de construction des data centers, la rendant obligatoire à 50% plutôt que discrétionnaire, instaurerait une redevance de 50 000$ par MW de puissance de pointe et confierait à la Public Utilities Commission of Ohio la création d'une classe tarifaire dédiée aux data centers ; les recettes fiscales dégagées seraient fléchées vers de nouveaux programmes d'allègement de la taxe foncière. L'exonération actuelle (jusqu'à 100%) avait coûté environ 1,57 Md$ à l'État en 2025 ; le texte ne revient pas sur les exonérations déjà accordées à Amazon, Meta et Google. La signature du gouverneur Mike DeWine (qui avait opposé son veto à une suppression totale lors du précédent budget) n'est pas confirmée à ce jour.",
+      "source": "News5 Cleveland / ABC6 / Route Fifty",
+      "url": "https://www.news5cleveland.com/news/politics/ohio-politics/ohio-lawmakers-finally-put-some-regulations-on-data-centers",
+      "owners": "n.c.",
       "investors": "n.c."
     },
     {
