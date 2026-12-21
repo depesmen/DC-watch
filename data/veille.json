@@ -1,13 +1,27 @@
 {
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-21",
   "keyTakeaways": [
-    "Europe sous pression réglementaire : la Commission européenne a clôturé le 14 décembre sa consultation sur des normes minimales de performance (MPS) pour les data centers (proposition législative visée T2 2027), tandis qu'en France deux recours contentieux ont été déposés le même jour devant la cour administrative d'appel de Nancy contre le data center Microsoft de Petit-Landau (2 Md€, 36 ha + 10 ha d'installations électriques) — le foncier déjà autorisé reste exposé à un risque juridique prolongé jusqu'en appel.",
-    "L'Allemagne confirme son statut de marché prioritaire pour le foncier énergisé (23,5 Md€ investis en 2026, +57%) mais Bitkom alerte sur un délai moyen de 56 mois pour mettre en service un site, renforçant la valeur du foncier déjà raccordé (friches industrielles, ex-centrales) face au foncier brut en attente de permis.",
-    "Le marché du financement de capacité déjà énergisée s'institutionnalise : APG Asset Management engage 600 M$ dans la nouvelle plateforme de capital privé perpétuel de Digital Realty adossée à 10 data centers nord-américains loués (~350 MW), signe que les investisseurs long terme valorisent désormais le foncier+puissance opérationnel plutôt que spéculatif.",
-    "L'Asie-Pacifique structure son pipeline de foncier énergisable à l'échelle étatique : le Japon vise plus de 10 GW de « zones prioritaires » IA d'ici 2031 (20 GW de plus d'ici 2035), pendant que l'Australie voit CDC Data Centres (Infratil) reprendre à HyperDC un projet de 480 MW sur terres agricoles près de Geelong (~3,9 Md$) — deux signaux de consolidation du foncier sur fond de pénurie de capacité réseau.",
-    "Veille nominative : toujours aucune actualité fiable sur un projet data center pour Aurora Infra ou La Française de l'Énergie (à re-vérifier plutôt que supposer une inactivité) ; Polarise (Allemagne) reste sans nouvelle depuis son annonce de 150 MW du 12 novembre, actionnariat SWI Group toujours non clarifié."
+    "Belgique : Google essuie un second refus wallon en moins de deux semaines — après l'arrêt de chantier de Farciennes, la Wallonie a rejeté le 9 décembre le permis révisé du site de Feluy/Écaussinnes (demande passée de ~60 à ~160 MW) ; audience au Conseil d'État prévue le 7 janvier 2027. La sécurisation réglementaire du foncier déjà engagé reste le principal point de friction du powered land en Europe.",
+    "France : le préfet de l'Oise a signé le 14 décembre l'autorisation environnementale du data center de Rantigny (campus de 300 MW sur 33 ha dont 22 ha de terres agricoles, ~4 à 4,5 Md€), nouvel exemple de la densification du corridor Hauts-de-France/Oise aux côtés de SoftBank/Bouchain et Nebius/Béthune — l'exploitant final n'est pas encore nommé.",
+    "États-Unis : la Public Utility Commission of Texas a approuvé le 11 décembre l'accord AWS-Vistra permettant à Amazon de tirer jusqu'à 1,2 GW en direct (behind-the-meter) de la centrale nucléaire de Comanche Peak, un nouveau modèle de référence pour le powered land nucléaire co-localisé après le précédent Talen/Susquehanna d'AWS.",
+    "Émirats arabes unis : Khazna boucle autour de 1,33 Md$ (AED 4,9 Md) de financements à l'échelle de chaque site pour ses campus d'Ajman (100 MW) et d'Abu Dhabi (30-50 MW), signe que les prêteurs continuent de valoriser la capacité déjà engagée dans le Golfe malgré le contexte régional.",
+    "Veille nominative : toujours aucune actualité fiable sur un projet data center pour Aurora Infra (société non identifiée sous ce nom précis dans la presse spécialisée) ou La Française de l'Énergie ; Polarise (Allemagne) reste sans nouvelle depuis son annonce de 150 MW de novembre, actionnariat SWI Group toujours non clarifié."
   ],
   "items": [
+    {
+      "category": "market",
+      "title": "Émirats arabes unis (Ajman, Abu Dhabi) : Khazna boucle environ 1,33 Md$ (AED 4,9 Md) de financements à l'échelle de chaque site pour ses deux campus, après avoir achevé le gros œuvre d'Ajman",
+      "region": "Moyen-Orient",
+      "date": "2026-12-18",
+      "summary": "Khazna Data Centers (G42) a annoncé le 17-18 décembre avoir bouclé jusqu'à AED 4,9 Md (~1,33 Md$) de facilités de financement structurées site par site : environ AED 4,25 Md (~1,15-1,16 Md$) pour son campus optimisé IA de 100 MW à Ajman (gros œuvre achevé début décembre, livraison client dans les prochains mois) et environ AED 650 M (~177 M$) pour un site à Abu Dhabi démarrant à 30 MW et pouvant atteindre 50 MW ; les prêteurs ne sont pas nommés. Khazna avait obtenu une facilité multi-sites de 2,62 Md$ en septembre 2025 ; elle détiendrait environ 73% du marché des data centers aux Émirats.",
+      "source": "The National / MEED / Zawya / Data Center Dynamics",
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/17/khazna-secures-133bn-funding-for-ajman-and-abu-dhabi-data-centres-in-ai-push/",
+      "mw": 100,
+      "inv": 1330,
+      "poweredLand": true,
+      "owners": "Khazna Data Centers (G42)",
+      "investors": "n.c. (prêteurs non nommés)"
+    },
     {
       "category": "legislation",
       "title": "États-Unis (Louisiane) : la Public Service Commission approuve (4 voix contre 1) 7 nouvelles centrales gaz Entergy pour le data center Meta/Hyperion, portant la capacité approuvée du site à environ 7,5 GW",
@@ -20,6 +34,24 @@
       "investors": "Meta (331 M$+, accord de service 20 ans)",
       "mw": 5278,
       "inv": 13000
+    },
+    {
+      "category": "land",
+      "title": "France (Rantigny, Oise) : le préfet signe le 14 décembre l'autorisation environnementale d'un campus data center de 300 MW sur 33 hectares (dont 22 ha de terres agricoles), ~4 à 4,5 Md€",
+      "region": "France",
+      "date": "2026-12-14",
+      "summary": "Le préfet de l'Oise a signé le lundi 14 décembre 2026 l'autorisation environnementale du projet de « campus numérique » à Rantigny, porté par la société Rantigny Data Center (ex-SCI Alyssa), sur un terrain d'environ 33 hectares dont 22 hectares de terres agricoles, raccordé à 300 MW ; le commissaire enquêteur avait rendu un avis favorable assorti de 8 réserves, malgré des manifestations d'habitants et d'élus locaux. L'investissement total est évalué entre 4 et 4,5 Md€ selon les sources (La Gazette / info.fr), la première phase opérationnelle étant visée autour de 2028 ; le permis de construire reste à déposer et le nom de l'exploitant final (locataire) n'a pas encore été communiqué.",
+      "source": "Clubic / La Gazette France / info.fr",
+      "url": "https://www.clubic.com/actualite-644818-prefet-oise-autorise-data-center-rantigny-300-mw.html",
+      "mw": 300,
+      "inv": 4320,
+      "coords": [
+        49.407,
+        2.36
+      ],
+      "poweredLand": true,
+      "owners": "Rantigny Data Center (ex-SCI Alyssa)",
+      "investors": "n.c."
     },
     {
       "category": "market",
@@ -75,6 +107,24 @@
     },
     {
       "category": "power",
+      "title": "États-Unis (Texas) : la PUCT approuve le 11 décembre l'accord AWS-Vistra permettant à Amazon de tirer jusqu'à 1,2 GW en direct de la centrale nucléaire de Comanche Peak",
+      "region": "Amérique du Nord",
+      "date": "2026-12-11",
+      "summary": "La Public Utility Commission of Texas a approuvé à l'unanimité le 11 décembre (Docket n°59399, veille de la date limite statutaire du 12 décembre) l'accord liant Comanche Peak (Vistra) et Amazon Web Services pour alimenter en direct, derrière le compteur, un campus data center adjacent à la centrale nucléaire de Glen Rose : jusqu'à 1,2 GW pourront être prélevés sur les 2,4 GW de la centrale, le surplus étant réinjecté sur le réseau ERCOT via Oncor. AWS détient un PPA de 20 ans (accord initial conclu en septembre 2025), la montée en charge devant passer d'environ 100 MW à 1,2 GW sur quatre ans à partir du T4 2027 sur un site d'environ 435 acres (18 bâtiments) ; ERCOT a imposé six conditions de fiabilité réseau. Un coût de projet d'environ 5 Md$ est avancé par une source secondaire, à confirmer. C'est le deuxième PPA nucléaire traditionnel d'AWS après celui de 1,92 GW avec Talen Energy (Susquehanna, Pennsylvanie) — nouvelle référence de powered land nucléaire co-localisé.",
+      "source": "American Nuclear Society / Baxtel / Construction Review Online",
+      "url": "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/",
+      "mw": 1200,
+      "inv": 5000,
+      "coords": [
+        32.298,
+        -97.785
+      ],
+      "poweredLand": true,
+      "owners": "Vistra (centrale Comanche Peak) · Amazon Web Services (campus, PPA 20 ans)",
+      "investors": "n.c."
+    },
+    {
+      "category": "power",
       "title": "États-Unis (Texas) : l'audit ERCOT commandé par le gouverneur Abbott recense 177,4 GW de demande data centers revendiquée par 429 projets, dont seulement un tiers avec client final identifié",
       "region": "Amérique du Nord",
       "date": "2026-12-10",
@@ -104,6 +154,23 @@
     },
     {
       "category": "legislation",
+      "title": "Belgique (Écaussinnes/Feluy, Hainaut) : la Wallonie refuse le permis révisé du data center Google, la puissance demandée étant passée d'environ 60 à 160 MW — second revers en moins de deux semaines",
+      "region": "Europe",
+      "date": "2026-12-09",
+      "summary": "Les autorités wallonnes ont refusé, lors d'une décision prise le 8 décembre et annoncée le 9, le permis révisé déposé en septembre par Google (Crystal Computing) pour son site de la zone industrielle de Feluy/Écaussinnes : le permis initial de 2024 portait sur trois bâtiments totalisant environ 60 MW, alors que la nouvelle demande prévoyait une installation unique d'environ 160 MW (certaines sources évoquent 162 MW) avec une emprise au sol jugée excessive et un projet de refroidissement par eau de la Sambre contesté localement. Il s'agit du second revers wallon pour Google en moins de deux semaines après l'arrêt de chantier ordonné fin novembre sur son site de Farciennes/Aiseau-Presles (recours au Conseil d'État, audience sur la suspension prévue le 7 janvier 2027) ; Google dispose de 20 jours pour faire appel de la décision d'Écaussinnes. En parallèle, Google négocierait toujours l'achat de 50 ha supplémentaires auprès de l'intercommunale Idea sur l'ancien site pétrochimique BASF de Feluy (accord d'exclusivité signé en mai 2025, échéance au 18 décembre 2026, ~1,2 M€ de réservation, projet total annoncé à 2,4 Md€ sur trois data centers) — issue de cette négociation non confirmée à ce jour.",
+      "source": "Euronews FR / Brussels Times / Blackridge Research",
+      "url": "https://fr.euronews.com/2026/12/09/la-belgique-refuse-un-deuxieme-centre-de-donnees-google-en-moins-de-deux-semaines",
+      "mw": 160,
+      "coords": [
+        50.555,
+        4.165
+      ],
+      "poweredLand": true,
+      "owners": "Google (Crystal Computing)",
+      "investors": "n.c."
+    },
+    {
+      "category": "legislation",
       "title": "États-Unis (Sénat fédéral) : le sénateur Josh Hawley dépose une proposition de loi de moratoire d'un an sur les data centers IA de 20 MW et plus",
       "region": "Amérique du Nord",
       "date": "2026-12-09",
@@ -115,19 +182,37 @@
     },
     {
       "category": "land",
-      "title": "États-Unis (Carbon, comté d'Eastland, Texas) : OpenAI propose deux nouveaux sites data centers (« Cross Timber » / Project Primrose), le comté négocie une exonération fiscale",
+      "title": "États-Unis (Carbon, comté d'Eastland, Texas) : OpenAI chiffre à au moins 8 Md$ (deux phases) son « Project Primrose » sur le ranch Wilks (3 500 acres), accord non encore signé",
       "region": "Amérique du Nord",
       "date": "2026-12-09",
-      "summary": "OpenAI a annoncé début décembre un projet de deux data centers sur des terrains adjacents à la petite ville de Carbon, dans le comté d'Eastland (Texas), présenté comme un nouveau front au-delà de son site pionnier d'Abilene ; la société a tenu une réunion publique à Eastland pour répondre aux riverains, et prend en charge intégralement le coût de la nouvelle infrastructure électrique nécessaire selon sa page officielle « Project Primrose ». Le juge du comté, David Hullum, a averti qu'un afflux de plusieurs milliers d'ouvriers pourrait saturer les services locaux ; les commissaires du comté devaient se réunir le 14 décembre pour examiner un accord d'exonération fiscale et de zone de réinvestissement, sans puissance ni investissement officiellement chiffrés à ce stade.",
-      "source": "Blackridge Research / OpenAI",
+      "summary": "OpenAI a précisé début décembre son « Project Primrose » : au moins deux data centers sur un site d'environ 3 500 acres loué à la famille Wilks (fracking) dans le comté d'Eastland, près de Carbon, pour un investissement minimal de 8 Md$ (au moins 4 Md$ par phase sur deux phases) selon le projet d'accord d'exonération fiscale publié par le comté — ce chiffre est un seuil plancher contractuel et non un engagement de dépense ferme, OpenAI précisant qu'aucun accord définitif n'est signé. Une réunion publique (« open house ») s'est tenue le 8 décembre à Eastland ; OpenAI promet un refroidissement en circuit fermé mais n'a pas communiqué sur la source d'alimentation électrique. Ce serait le quatrième grand campus texan d'OpenAI ; la gouverneure élue Gina Hinojosa a promis un moratoire sur les nouvelles autorisations de data centers dès son entrée en fonction le 19 janvier 2027.",
+      "source": "Newsweek / Construction Review Online / Blackridge Research",
       "url": "https://www.blackridgeresearch.com/news-releases/openai-proposes-two-new-data-centers-near-carbon-sparking-mixed-reactions-in-eastland-county-us",
+      "inv": 8000,
       "coords": [
         32.2459,
         -98.8364
       ],
       "poweredLand": true,
-      "owners": "OpenAI",
+      "owners": "OpenAI (bail foncier auprès de la famille Wilks)",
       "investors": "n.c."
+    },
+    {
+      "category": "power",
+      "title": "Nouvelle-Zélande (Makarewa, Southland) : Datagrid signe un accord de raccordement avec Transpower pour une sous-station dédiée à son campus de 300 MW, décision finale d'investissement toujours en attente",
+      "region": "Océanie",
+      "date": "2026-12-09",
+      "summary": "Datagrid a signé le 9 décembre un accord de développement avec le gestionnaire de réseau Transpower pour une nouvelle sous-station dédiée à son campus prévu de 300 MW à Makarewa (région de Southland), avec une capacité de raccordement de conception de 360 MVA en conditions N-1 ; le début des travaux sur site est visé début 2027, la mise en service du premier transformateur fin 2027 et de la sous-station complète en 2028. Le projet dispose déjà d'un permis d'aménagement (resource consent, confirmé le 26 novembre par Meridian Energy) mais reste subordonné à une décision finale d'investissement de Datagrid, non encore prise.",
+      "source": "W.Media / Baxtel / Unite.ai",
+      "url": "https://w.media/datagrid-signs-transpower-agreement-for-360mva-grid-connection/",
+      "mw": 300,
+      "coords": [
+        -46.317,
+        168.277
+      ],
+      "poweredLand": true,
+      "owners": "Datagrid",
+      "investors": "n.c. (Transpower : sous-station réseau)"
     },
     {
       "category": "power",
@@ -145,19 +230,6 @@
       ],
       "owners": "Low Carbon Infrastructure (I Squared Capital)",
       "investors": "Mizuho · MUFG (financement) · Google (acheteur principal, PPA)"
-    },
-    {
-      "category": "construction",
-      "title": "Émirats arabes unis (Ajman) : Khazna (G42) achève le gros œuvre de son data center IA de 100 MW, livraison client prévue dans les prochains mois",
-      "region": "Moyen-Orient",
-      "date": "2026-12-09",
-      "summary": "Khazna Data Centers, filiale de G42, a achevé début décembre les travaux de construction primaire de son data center optimisé pour l'IA de 100 MW à Ajman (environ 100 000 m², 20 salles de 5 MW chacune), distinct du campus UAE-US AI Campus d'Abu Dhabi ; la livraison aux clients est attendue dans les prochains mois, sans client ni investissement chiffré communiqués.",
-      "source": "MEED / TBreak",
-      "url": "https://guest.meed.com/khazna-completes-works-on-300mw-uae-ai-data-centres/",
-      "mw": 100,
-      "poweredLand": true,
-      "owners": "Khazna Data Centers (G42)",
-      "investors": "n.c."
     },
     {
       "category": "land",
@@ -301,20 +373,6 @@
       "investors": "n.c."
     },
     {
-      "category": "construction",
-      "title": "Japon : AirTrunk (Macquarie/Blackstone) annonce environ 20 Md$ d'investissements additionnels pour plus de 900 MW de nouveaux campus data centers",
-      "region": "Asie",
-      "date": "2026-12-04",
-      "summary": "AirTrunk a annoncé le 4 décembre un plan d'investissement supplémentaire d'environ 20 Md$ (3 000 Md¥) au Japon pour développer plus de 900 MW de nouvelle capacité hyperscale, dont un nouveau cluster régional avec un partenaire local dans l'une des « GX Strategic Regions » désignées par le gouvernement japonais pour aligner investissements énergétiques décarbonés, industriels et numériques ; les premières capacités sont visées à partir de 2029, portant l'investissement cumulé d'AirTrunk au Japon à environ 9 Md$ sur ses campus de Tokyo (TOK1/TOK2) et d'Osaka (OSK1/OSK2). Un signal de la montée en puissance de l'Asie-Pacifique comme relais de croissance face à la saturation du foncier énergisé nord-américain et européen.",
-      "source": "TelecomTV / DataCenterDynamics",
-      "url": "https://www.telecomtv.com/content/digital-platforms-services/airtrunk-plans-circa-20bn-for-new-developments-in-japan-under-its-30bn-roadmap-56809/",
-      "mw": 900,
-      "inv": 20000,
-      "poweredLand": true,
-      "owners": "AirTrunk (Macquarie Asset Management · Blackstone)",
-      "investors": "n.c."
-    },
-    {
       "category": "land",
       "title": "États-Unis (Fairfax County, Virginie) : la commission d'urbanisme rejette à l'unanimité la sous-station électrique de 230 kV de Dominion destinée à un data center à Lincolnia",
       "region": "Amérique du Nord",
@@ -369,17 +427,6 @@
       "investors": "n.c."
     },
     {
-      "category": "legislation",
-      "title": "États-Unis : au moins six États ont désormais des moratoires actifs sur le permitting ou les incitations fiscales data centers (New York, Oregon, Ohio, Arizona, Massachusetts, Illinois)",
-      "region": "Amérique du Nord",
-      "date": "2026-12-03",
-      "summary": "Une analyse Ballotpedia du 3 décembre recense au moins sept États ayant adopté des moratoires partiels sur les data centers en 2026, dont six encore actifs début décembre : pauses sur les incitations fiscales en Ohio, Arizona (jusqu'au 30 juin 2029), Massachusetts et Illinois, et pauses de permitting à New York (seuil 50 MW) et en Oregon ; le Texas, qui avait suspendu le permitting en septembre, y a mis fin en novembre — un paysage réglementaire américain de plus en plus fragmenté à intégrer dans le choix des États pour tout foncier énergisé.",
-      "source": "Ballotpedia / NCSL / S&P Global",
-      "url": "https://news.ballotpedia.org/2026/12/03/five-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
-      "owners": "n.c.",
-      "investors": "n.c."
-    },
-    {
       "category": "construction",
       "title": "États-Unis (Columbia County, Géorgie) : Google confirme un investissement de 17 Md$ sur son campus data center déjà engagé, 1,9 GW approuvés par Georgia Power",
       "region": "Amérique du Nord",
@@ -423,6 +470,17 @@
       "investors": "n.c."
     },
     {
+      "category": "legislation",
+      "title": "États-Unis (Ohio) : la Legislature envoie au gouverneur DeWine un projet de loi (HB 646) plafonnant à 50% l'exonération de taxe sur les équipements data centers et créant une redevance de 50 000$/MW",
+      "region": "Amérique du Nord",
+      "date": "2026-12",
+      "summary": "Les deux chambres de la Legislature de l'Ohio ont adopté mi-décembre le House Bill 646, qui réduirait de moitié (au lieu de la supprimer) l'exonération de taxe sur les ventes applicable aux équipements et matériaux de construction des data centers, la rendant obligatoire à 50% plutôt que discrétionnaire, instaurerait une redevance de 50 000$ par MW de puissance de pointe et confierait à la Public Utilities Commission of Ohio la création d'une classe tarifaire dédiée aux data centers ; les recettes fiscales dégagées seraient fléchées vers de nouveaux programmes d'allègement de la taxe foncière. L'exonération actuelle (jusqu'à 100%) avait coûté environ 1,57 Md$ à l'État en 2025 ; le texte ne revient pas sur les exonérations déjà accordées à Amazon, Meta et Google. La signature du gouverneur Mike DeWine (qui avait opposé son veto à une suppression totale lors du précédent budget) n'est pas confirmée à ce jour.",
+      "source": "News5 Cleveland / ABC6 / Route Fifty",
+      "url": "https://www.news5cleveland.com/news/politics/ohio-politics/ohio-lawmakers-finally-put-some-regulations-on-data-centers",
+      "owners": "n.c.",
+      "investors": "n.c."
+    },
+    {
       "category": "power",
       "title": "États-Unis (Memphis, Tennessee) : le réseau TVA raccorde le data center Colossus 2 de xAI/SpaceX, ajoutant près de 1 GW à la centrale gaz déjà sur site",
       "region": "Amérique du Nord",
@@ -462,24 +520,10 @@
       "title": "Belgique (Farciennes, Wallonie) : la Région wallonne ordonne l'arrêt du chantier du data center de Google après la révocation partielle de son permis",
       "region": "Europe",
       "date": "2026-11-26",
-      "summary": "Les services d'inspection wallons ont ordonné le 26 novembre l'arrêt des travaux (environ 300 ouvriers sur site) sur le data center de Google à Farciennes, un bâtiment d'environ 3 hectares ayant continué d'être construit après la révocation en août du permis modifié qui devait faire passer le site d'un refroidissement à air à un refroidissement par eau prélevée dans la Sambre ; Google affirme que son permis initial (trois data centers refroidis à l'air) reste valide et dit avoir suspendu les travaux en attendant des clarifications, tandis que Greenpeace Belgique réclame un moratoire plus large — un nouveau cas de foncier déjà engagé mais désormais bloqué par un désaccord réglementaire en Europe.",
+      "summary": "Les services d'inspection wallons ont ordonné le 26 novembre l'arrêt des travaux (environ 300 ouvriers sur site) sur le data center de Google à Farciennes, un bâtiment d'environ 3 hectares ayant continué d'être construit après la révocation en août du permis modifié qui devait faire passer le site d'un refroidissement à air à un refroidissement par eau prélevée dans la Sambre ; Google affirme que son permis initial (trois data centers refroidis à l'air) reste valide et dit avoir suspendu les travaux en attendant des clarifications, tandis que Greenpeace Belgique réclame un moratoire plus large. Un recours au Conseil d'État a été introduit par Google, avec une audience sur la demande de suspension désormais fixée au 7 janvier 2027 — un nouveau cas de foncier déjà engagé mais désormais bloqué par un désaccord réglementaire en Europe.",
       "source": "Politico / The Next Web / DataCenterDynamics / Baxtel",
       "url": "https://www.datacenterdynamics.com/en/news/construction-paused-at-google-data-center-in-farciennes-belgium",
       "owners": "Google",
-      "investors": "n.c."
-    },
-    {
-      "category": "power",
-      "title": "États-Unis (Shackelford County, Texas) : le TCEQ autorise la centrale gaz de 2 582 MW de VoltaGrid alimentant le campus Frontier de Vantage (25 Md$), exploitation hors réseau",
-      "region": "Amérique du Nord",
-      "date": "2026-11-19",
-      "summary": "La Texas Commission on Environmental Quality a délivré le 19 novembre à VoltaGrid un permis de construction air pour une centrale gaz modulaire de 2 582 MW (jusqu'à 620 moteurs) destinée à alimenter intégralement, hors réseau, le campus Frontier de Vantage Data Centers près d'Abilene (Shackelford County) : un développement de 1,4 GW de charge IT (10 bâtiments) évalué à environ 25 Md$, VoltaGrid possédant et exploitant la centrale tandis que Vantage possède et exploite le campus — premier bâtiment visé au second semestre 2026.",
-      "source": "Construction Review Online / Baxtel / Power Magazine",
-      "url": "https://constructionreviewonline.com/texas-permits-voltagrids-2-58-gw-gas-plant-to-power-vantages-25b-ai-campus/",
-      "mw": 2582,
-      "inv": 25000,
-      "poweredLand": true,
-      "owners": "Vantage Data Centers (campus) · VoltaGrid (centrale, propriétaire/exploitant)",
       "investors": "n.c."
     },
     {
@@ -496,7 +540,7 @@
       "title": "États-Unis (Amarillo, Texas) : Fermi America sécurise un engagement de 600 MW de « powered land » avec un hyperscaler non identifié (acompte de 200 M$) sur le site Project Matador, résilie son bail avec TensorWave",
       "region": "Amérique du Nord",
       "date": "2026-11",
-      "summary": "Fermi America a annoncé le 12 novembre des accords avec un hyperscaler non identifié (noté investment-grade) pour avancer le développement d'un premier bloc de 600 MW sur son site Project Matador (foncier loué auprès du Texas Tech University System, près d'Amarillo, objectif de montée en puissance jusqu'à environ 17 GW), incluant un acompte de 200 M$ et un accord de construction anticipée de 15 M$ ; le bail signé en août avec TensorWave (222 MW) a été résilié en parallèle. Le développement du premier bloc de 600 MW doit démarrer en 2027 ; aucun bail définitif long terme n'est encore signé.",
+      "summary": "Fermi America a annoncé le 12 novembre des accords avec un hyperscaler non identifié (noté investment-grade) pour avancer le développement d'un premier bloc de 600 MW sur son site Project Matador (foncier loué auprès du Texas Tech University System, près d'Amarillo, objectif de montée en puissance jusqu'à environ 17 GW), incluant un acompte de 200 M$ et un accord de construction anticipée de 15 M$ ; le bail signé en août avec TensorWave (222 MW) a été résilié en parallèle. Le développement du premier bloc de 600 MW doit démarrer en 2027 ; aucun bail définitif long terme n'est encore signé. Le bail foncier impose par ailleurs à Fermi America un avis de démarrage (« notice to proceed ») avant le 31 décembre 2026 pour pouvoir engager la construction verticale.",
       "source": "DataCenterDynamics / Baxtel / BlackRidge Research",
       "url": "https://baxtel.com/news/fermi-secures-600mw-hyperscaler-deal-terminates-tensorwave-lease",
       "mw": 600,
