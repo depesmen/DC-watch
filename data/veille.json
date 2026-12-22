@@ -1,13 +1,31 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "keyTakeaways": [
-    "Amérique du Nord : Oracle livre en avance son premier campus « gigawatt » Stargate (832 MW, Abilene, Texas) pour OpenAI, financé par Crusoe/Blue Owl (~15 Md$) — mais deux de ses cinq sites Stargate (Wisconsin, Nouveau-Mexique) restent sans date, confirmant l'écart croissant entre annonces et exécution réelle sur le foncier déjà engagé.",
-    "Asie-Pacifique, deux signaux opposés sur le powered land : en Corée du Sud, l'extension de 125 MW de Microsoft à Busan échoue à l'évaluation d'impact réseau (transfert vers le Japon envisagé) ; en Australie, Anthropic sécurise à l'inverse un bail de 15 ans (~1,9 Md$) sur la totalité d'un bâtiment déjà construit de Macquarie Technology à Sydney, juste après la mise en pause de son projet-phare du Queensland (1,44 GW, reportée à 2027).",
-    "Inde : accélération confirmée avec Adani (10,75 Md$ sur 5 ans, 1,5 GW visés au Telangana) et l'extension foncière de Princeton Digital Group dans le parc industriel déjà aménagé Origins by Mahindra à Chennai (+41 acres) — deux signaux de montée en puissance du sourcing foncier indien à surveiller.",
-    "France/Europe : nouveau site autorisé à Rantigny (Oise, 300 MW, ~4-4,5 Md€) et audit PUCT validant le modèle de powered land nucléaire co-localisé aux États-Unis (AWS-Vistra, Comanche Peak, 1,2 GW) côtoient un nouveau revers réglementaire belge pour Google (Feluy/Écaussinnes, permis de 160 MW refusé, second refus wallon en deux semaines) — la sécurisation réglementaire du foncier reste le principal goulet d'étranglement européen.",
-    "Veille nominative : toujours aucune actualité fiable sur un projet data center pour Aurora Infra (société non identifiée sous ce nom précis dans la presse spécialisée) ou La Française de l'Énergie ; Polarise (Allemagne) reste sans nouvelle depuis son annonce de 150 MW de novembre, actionnariat SWI Group toujours non clarifié — à re-vérifier plutôt que de supposer une inactivité."
+    "États-Unis : le BAAJA signé le 3 décembre (obligation pour les data centers de payer le coût intégral de leur raccordement réseau dès l'entrée en vigueur) et le House Bill 176 de l'Ohio (ex-HB 646, sur le bureau du gouverneur DeWine, abattements plafonnés à 50% sauf génération captive ou friche/site minier) confirment un mouvement réglementaire de fond qui favorise structurellement le foncier déjà énergisé ou auto-alimenté face au raccordement réseau subventionné.",
+    "Le pipeline nucléaire/SMR dédié aux data centers s'élargit avec l'accord préliminaire X-energy/Tract (jusqu'à 1,92 GW de SMR Xe-100 pour des campus non localisés dans l'Ouest américain), en complément des précédents AWS-Vistra (Comanche Peak) et TVA-xAI (Memphis) : la sécurisation de la puissance devient un critère de différenciation du foncier à part entière, au même titre que le bail ou le permis.",
+    "Le Mississippi s'affirme comme nouvelle frontière du foncier data center américain avec l'annonce CoreWeave de 6,1 Md$ / 140 MW sur le site industriel I-59 South à Ellisville — mode d'alimentation électrique non précisé à ce stade — qui vient s'ajouter aux engagements d'Amazon dans l'État, aux côtés de la Géorgie et du Texas.",
+    "France : la première fourchette chiffrée par RTE pour 2035 (15 à 40 TWh/an, hypothèses de concrétisation prudentes) donne un cadre de référence nettement inférieur aux scénarios hauts de Data for Good (124 TWh/an) ou du Shift Project — un repère utile pour calibrer les réservations foncières face à la capacité réseau réaliste.",
+    "Veille nominative : aucune actualité fraîche sur Aurora Infra, toujours non identifiée comme acteur data center précis (à distinguer d'Aurora Infrastructure, opérateur finlandais de réseaux électriques privés, sans lien confirmé avec un projet data center) ; La Française de l'Énergie confirme un recentrage stratégique sur le gaz de mine, le gaz renouvelable et l'hydrogène naturel, sans aucun projet data center identifié (pertes de couverture de 3,8 M€, chiffre d'affaires en repli) ; Polarise reste sans actualité nouvelle au-delà de son annonce de 150 MW de novembre, actionnariat SWI Group toujours non confirmé."
   ],
   "items": [
+    {
+      "category": "construction",
+      "title": "États-Unis (Ellisville, Mississippi) : CoreWeave annonce un investissement pluriannuel de plus de 6,1 Md$ pour un data center IA de 140 MW sur le site industriel I-59 South",
+      "region": "Amérique du Nord",
+      "date": "2026-12-21",
+      "summary": "CoreWeave a annoncé le 21 décembre un investissement pluriannuel de plus de 6,1 Md$ (versé par phases selon l'atteinte de jalons) pour un data center IA de 140 MW sur le site industriel I-59 South à Ellisville (comté de Jones, Mississippi), avec 40 emplois directs visés et jusqu'à 1 100 emplois de construction au pic ; l'État accorde une exonération de taxe sur les ventes pour les équipements informatiques, et CoreWeave verse 20 M$ sur 10 ans au titre d'un accord d'avantages communautaires. Le directeur des opérations Sachin Jain indique que CoreWeave financera elle-même l'infrastructure électrique nécessaire et utilisera un refroidissement en circuit fermé, mais ni la source d'alimentation des 140 MW ni le calendrier de mise sous tension n'ont été précisés.",
+      "source": "Construction Review Online / DeSoto County News / Tippah News",
+      "url": "https://constructionreviewonline.com/coreweave-to-build-140mw-6-1-billion-ai-data-center-in-ellisville-mississippi/",
+      "mw": 140,
+      "inv": 6100,
+      "coords": [
+        31.6013,
+        -89.2095
+      ],
+      "poweredLand": true,
+      "owners": "CoreWeave",
+      "investors": "n.c."
+    },
     {
       "category": "market",
       "title": "Émirats arabes unis (Ajman, Abu Dhabi) : Khazna boucle environ 1,33 Md$ (AED 4,9 Md) de financements à l'échelle de chaque site pour ses deux campus, après avoir achevé le gros œuvre d'Ajman",
@@ -21,6 +39,17 @@
       "poweredLand": true,
       "owners": "Khazna Data Centers (G42)",
       "investors": "n.c. (prêteurs non nommés)"
+    },
+    {
+      "category": "legislation",
+      "title": "États-Unis (Ohio) : la Legislature adopte le House Bill 176 (qui intègre le HB 646) plafonnant à 50% les abattements de taxe foncière locale des data centers ; le texte est sur le bureau du gouverneur DeWine",
+      "region": "Amérique du Nord",
+      "date": "2026-12-17",
+      "summary": "La Chambre de l'Ohio a adopté le 17 décembre à 3h47 du matin, par 53 voix contre 40, le House Bill 176 (qui a absorbé le HB 646), après un vote du Sénat à 22 voix contre 10 ; le texte plafonne à 50% les abattements de taxe foncière locale accordés aux data centers et rend automatique une exonération de 50% de la taxe sur les ventes pour les équipements, sous condition de compensation de la consommation électrique ou d'implantation sur friche, ancien site minier ou bâtiment vacant ; les recettes dégagées financeraient un crédit d'impôt foncier annuel de 150$ pour les propriétaires dès 2028. Le texte est désormais sur le bureau du gouverneur Mike DeWine, qui dispose de 10 jours pour le signer ou y opposer son veto ; sa décision n'est pas encore connue à ce jour.",
+      "source": "Toledo Blade / WOSU / Signal Cincinnati",
+      "url": "https://www.wosu.org/2026-12-17/ohio-bill-that-regulates-data-centers-locks-in-tax-breaks-off-to-dewine",
+      "owners": "n.c.",
+      "investors": "n.c."
     },
     {
       "category": "legislation",
@@ -46,6 +75,18 @@
       "poweredLand": true,
       "owners": "Mahindra Industrial Park Chennai Limited (bailleur) · Princeton Digital Group (locataire)",
       "investors": "n.c."
+    },
+    {
+      "category": "power",
+      "title": "États-Unis : X-energy et Tract signent des accords préliminaires pour explorer jusqu'à deux centrales SMR Xe-100 (1,92 GW) dédiées aux campus data centers de Tract dans l'Ouest américain",
+      "region": "Amérique du Nord",
+      "date": "2026-12-16",
+      "summary": "X-energy et le développeur de campus data centers Tract ont annoncé le 16 décembre des accords de développement préliminaires pour étudier la construction de jusqu'à deux centrales à petits réacteurs modulaires Xe-100 (12 modules d'environ 80 MW chacun, soit jusqu'à 960 MW par centrale, 1,92 GW au total), envisagées en co-implantation directe sur les campus data centers de Tract dans l'Ouest des États-Unis. Aucun site précis, calendrier, coût ni client final n'a été communiqué à ce stade ; l'accord reste exploratoire, sans foncier identifié.",
+      "source": "Interesting Engineering / Mugglehead / Construction Review Online",
+      "url": "https://constructionreviewonline.com/x-energy-and-tract-explore-two-960-mw-nuclear-plants-for-western-u-s-data-center-campuses/",
+      "mw": 1920,
+      "owners": "Tract",
+      "investors": "n.c. (X-energy, fournisseur de réacteurs)"
     },
     {
       "category": "land",
@@ -98,17 +139,6 @@
     },
     {
       "category": "legislation",
-      "title": "Union européenne : clôture le 14 décembre de la consultation sur des normes minimales de performance (MPS) pour les data centers, proposition législative attendue au T2 2027",
-      "region": "Europe",
-      "date": "2026-12-14",
-      "summary": "La consultation de la Commission européenne sur des normes minimales de performance (efficacité énergétique, usage de l'eau, réutilisation de la chaleur fatale) pour les data centers s'est clôturée le 14 décembre 2026, menée en parallèle du schéma de notation de durabilité adopté le 21 septembre (seuil 500 kW, en examen par le Parlement et le Conseil) ; les réponses alimenteront une proposition législative visée au deuxième trimestre 2027, qui pourrait rendre ces normes contraignantes et non plus seulement déclaratives.",
-      "source": "White & Case / Latham & Watkins / Digital Policy Alert",
-      "url": "https://digitalpolicyalert.org/event/43831-european-commission-closes-consultation-on-regulation-on-minimum-performance-standards-for-data-centres-in-european-union",
-      "owners": "n.c.",
-      "investors": "n.c."
-    },
-    {
-      "category": "legislation",
       "title": "France (Petit-Landau, Haut-Rhin) : Alsace Nature et la Confédération paysanne déposent deux recours devant la cour administrative d'appel de Nancy contre le data center Microsoft (2 Md€)",
       "region": "France",
       "date": "2026-12-14",
@@ -122,17 +152,6 @@
       ],
       "poweredLand": true,
       "owners": "Microsoft",
-      "investors": "n.c."
-    },
-    {
-      "category": "market",
-      "title": "Allemagne : Bitkom alerte sur un délai moyen de 56 mois pour construire un data center, malgré des investissements record de 23,5 Md€ en 2026 (+57%)",
-      "region": "Europe",
-      "date": "2026-12-14",
-      "summary": "Dans un communiqué du 14 décembre basé sur une étude Bitkom/Borderstep, la fédération allemande du numérique indique qu'il faut en moyenne près de cinq ans (56 mois) entre la définition du besoin et la mise en service d'un data center en Allemagne, les autorités de permis devant encore se familiariser avec les exigences techniques du secteur ; l'Allemagne a néanmoins attiré 23,5 Md€ d'investissements dans ses data centers en 2026 (+57% vs 15 Md€ en 2025), pour une puissance IT raccordée d'environ 3 300 MW.",
-      "source": "Bitkom (communiqué) / Produktion.de",
-      "url": "https://www.bitkom.org/Presse/Presseinformation/KI-Boom-treibt-Rechenzentren-in-Deutschland",
-      "owners": "n.c.",
       "investors": "n.c."
     },
     {
@@ -474,6 +493,17 @@
       "investors": "n.c."
     },
     {
+      "category": "legislation",
+      "title": "États-Unis : le président Trump signe le Bipartisan American Affordability and Jobs Act (BAAJA), qui oblige les data centers à payer le coût intégral de leur raccordement réseau",
+      "region": "Amérique du Nord",
+      "date": "2026-12-03",
+      "summary": "Le président Trump a signé le 3 décembre le Bipartisan American Affordability and Jobs Act (BAAJA, H.R. 2347 — Sénat 62-33 le 19 novembre, Chambre 249-176 le 1er décembre), une loi de réforme des autorisations environnementales (NEPA, Clean Water Act, Endangered Species Act) qui ajoute un article 229 au Federal Power Act obligeant les grands sites de calcul (data centers et mineurs de cryptomonnaies) se raccordant au réseau à compter de son entrée en vigueur à payer l'intégralité du coût incrémental de leur raccordement, sans le faire porter sur les autres consommateurs ; la FERC dispose de 90 jours pour proposer les règles d'application. Un changement structurel majeur pour l'économie du foncier énergisé aux États-Unis, qui renforce l'intérêt relatif des solutions de génération captive sur site face au raccordement réseau subventionné.",
+      "source": "Data Center Knowledge / Cointelegraph / Digital Policy Alert",
+      "url": "https://www.datacenterknowledge.com/regulations/trump-signs-baaja-putting-new-power-costs-on-data-centers",
+      "owners": "n.c.",
+      "investors": "n.c."
+    },
+    {
       "category": "construction",
       "title": "États-Unis (Columbia County, Géorgie) : Google confirme un investissement de 17 Md$ sur son campus data center déjà engagé, 1,9 GW approuvés par Georgia Power",
       "region": "Amérique du Nord",
@@ -506,13 +536,13 @@
       "investors": "Vistra (centrales) · Helix Digital Infrastructure (Nvidia · KKR · Kuwait Investment Authority)"
     },
     {
-      "category": "legislation",
-      "title": "Japon : le conseil GX approuve des « zones prioritaires » visant plus de 10 GW de capacité data centers IA d'ici 2031 (20 GW supplémentaires visés d'ici 2035)",
-      "region": "Asie",
+      "category": "market",
+      "title": "France : RTE chiffre entre 15 et 40 TWh/an la consommation électrique des data centers en 2035 dans son actualisation des « Futurs énergétiques »",
+      "region": "France",
       "date": "2026-12-02",
-      "summary": "Le conseil GX (transition verte) du gouvernement japonais a approuvé le 2 décembre la désignation de « zones prioritaires » destinées à orienter l'implantation des data centers IA vers des zones à capacité réseau disponible (proximité de centrales), avec un objectif de plus de 10 GW de capacité d'ici l'exercice 2031 (contre 3-4 GW actuellement) et jusqu'à 20 GW supplémentaires d'ici 2035 ; l'opérateur de réseau OCCTO prévoit cependant une demande data centers de seulement 6,61 GW d'ici 2035, bien en-deçà de l'objectif gouvernemental.",
-      "source": "METI / Reuters (via FourWeekMBA) / book.st-hakky.com",
-      "url": "https://book.st-hakky.com/en/news/japan-aims-20gw-ai-data-centers-by-2035",
+      "summary": "RTE a publié début décembre une actualisation de ses « Futurs énergétiques » chiffrant la consommation électrique des data centers français entre 15 et 40 TWh par an en 2035, en retenant des hypothèses prudentes de concrétisation des projets annoncés (30 à 60% pour les data centers, contre 75-80% tous projets de raccordement confondus) ; RTE souligne qu'une puissance de raccordement réservée ne préjuge pas de la consommation réelle du site. Ces chiffres restent très inférieurs aux projections plus hautes de Data for Good (jusqu'à 124 TWh/an si tous les projets recensés étaient construits) et du Shift Project (115-120 TWh/an à l'horizon 2050 en scénario de forte croissance).",
+      "source": "Économie Matin / Banque des Territoires / Médiaterranée",
+      "url": "https://www.economiematin.fr/centres-donnees-electricite-france-rte-2035",
       "owners": "n.c.",
       "investors": "n.c."
     },
@@ -563,17 +593,6 @@
       "investors": "n.c."
     },
     {
-      "category": "legislation",
-      "title": "États-Unis (Ohio) : la Legislature envoie au gouverneur DeWine un projet de loi (HB 646) plafonnant à 50% l'exonération de taxe sur les équipements data centers et créant une redevance de 50 000$/MW",
-      "region": "Amérique du Nord",
-      "date": "2026-12",
-      "summary": "Les deux chambres de la Legislature de l'Ohio ont adopté mi-décembre le House Bill 646, qui réduirait de moitié (au lieu de la supprimer) l'exonération de taxe sur les ventes applicable aux équipements et matériaux de construction des data centers, la rendant obligatoire à 50% plutôt que discrétionnaire, instaurerait une redevance de 50 000$ par MW de puissance de pointe et confierait à la Public Utilities Commission of Ohio la création d'une classe tarifaire dédiée aux data centers ; les recettes fiscales dégagées seraient fléchées vers de nouveaux programmes d'allègement de la taxe foncière. L'exonération actuelle (jusqu'à 100%) avait coûté environ 1,57 Md$ à l'État en 2025 ; le texte ne revient pas sur les exonérations déjà accordées à Amazon, Meta et Google. La signature du gouverneur Mike DeWine (qui avait opposé son veto à une suppression totale lors du précédent budget) n'est pas confirmée à ce jour.",
-      "source": "News5 Cleveland / ABC6 / Route Fifty",
-      "url": "https://www.news5cleveland.com/news/politics/ohio-politics/ohio-lawmakers-finally-put-some-regulations-on-data-centers",
-      "owners": "n.c.",
-      "investors": "n.c."
-    },
-    {
       "category": "market",
       "title": "France (Île-de-France) : l'Institut Paris Région anticipe une puissance data centers multipliée par 6 à 8 d'ici 2040, l'énergie devient le critère clé d'implantation",
       "region": "France",
@@ -581,47 +600,6 @@
       "summary": "Une note rapide de l'Institut Paris Région publiée en novembre projette une hausse de la puissance installée des data centers franciliens d'environ 1 GW en 2025 à 6,5-8 GW en 2040, et une consommation passant de 1,7 TWh (2022) à environ 8,2 TWh en 2035 ; l'institut souligne que les data centers n'utilisent en moyenne que 20 à 40% de la puissance à laquelle ils sont raccordés et que la disponibilité du raccordement électrique devient le critère décisif d'implantation, RTE recensant fin 2025 environ 640 MW déjà raccordés sur 6 sites et près de 8 GW de raccordements en cours sur une cinquantaine de sites en Île-de-France.",
       "source": "Institut Paris Région / Banque des Territoires / Les Énergies Renouvelables",
       "url": "https://www.banquedesterritoires.fr/linstitut-paris-region-alerte-sur-lexplosion-des-besoins-electriques-des-datacenters-franciliens"
-    },
-    {
-      "category": "land",
-      "title": "États-Unis (Amarillo, Texas) : Fermi America sécurise un engagement de 600 MW de « powered land » avec un hyperscaler non identifié (acompte de 200 M$) sur le site Project Matador, résilie son bail avec TensorWave",
-      "region": "Amérique du Nord",
-      "date": "2026-11",
-      "summary": "Fermi America a annoncé le 12 novembre des accords avec un hyperscaler non identifié (noté investment-grade) pour avancer le développement d'un premier bloc de 600 MW sur son site Project Matador (foncier loué auprès du Texas Tech University System, près d'Amarillo, objectif de montée en puissance jusqu'à environ 17 GW), incluant un acompte de 200 M$ et un accord de construction anticipée de 15 M$ ; le bail signé en août avec TensorWave (222 MW) a été résilié en parallèle. Le développement du premier bloc de 600 MW doit démarrer en 2027 ; aucun bail définitif long terme n'est encore signé. Le bail foncier impose par ailleurs à Fermi America un avis de démarrage (« notice to proceed ») avant le 31 décembre 2026 pour pouvoir engager la construction verticale.",
-      "source": "DataCenterDynamics / Baxtel / BlackRidge Research",
-      "url": "https://baxtel.com/news/fermi-secures-600mw-hyperscaler-deal-terminates-tensorwave-lease",
-      "mw": 600,
-      "coords": [
-        35.199,
-        -101.845
-      ],
-      "poweredLand": true,
-      "owners": "Fermi America (bail foncier Texas Tech University System)",
-      "investors": "n.c. (hyperscaler investment-grade non identifié, acompte 200 M$)"
-    },
-    {
-      "category": "legislation",
-      "title": "États-Unis (Texas) : la gouverneure élue Gina Hinojosa (prise de fonction le 19 janvier 2027) promet un moratoire sur les nouvelles autorisations de data centers tant que la Legislature n'aura pas légiféré",
-      "region": "Amérique du Nord",
-      "date": "2026-11",
-      "summary": "Gina Hinojosa, victorieuse de l'élection du 3 novembre au poste de gouverneure du Texas (prise de fonction le 19 janvier 2027), a promis d'imposer un moratoire sur l'approbation de nouveaux data centers jusqu'à ce que la Legislature texane légifère lors de sa session 2027, qualifiant de « mascarade » la pause actuelle de Greg Abbott (liée à l'audit ERCOT) qu'elle estime susceptible d'être levée dès après l'élection ; elle vise également l'abrogation de la loi de 2015 exonérant les data centers de taxe sur l'électricité consommée et veut donner aux communautés locales un droit de vote sur les projets. Un risque politique structurel majeur à intégrer dans toute due diligence sur du foncier texan non encore sécurisé avant le 19 janvier.",
-      "source": "KSAT / Fox4 / Newsweek / DataCenterDynamics",
-      "url": "https://www.ksat.com/news/texas/2026/11/04/gina-hinojosa-won-the-governors-race-what-happens-to-texas-data-centers-now/",
-      "owners": "n.c.",
-      "investors": "n.c."
-    },
-    {
-      "category": "competition",
-      "title": "Allemagne : Polarise annonce 150 MW de capacité IA supplémentaire d'ici 2028 (Bavière, Hesse, Rhénanie-du-Nord-Westphalie), son actionnariat (SWI Group) reste incertain",
-      "region": "Europe",
-      "date": "2026-11",
-      "summary": "Polarise, acteur allemand du « powered land » suivi de près par le marché (sites d'Amberg/Unterallgäu, Munich), a annoncé en novembre une extension de 150 MW de capacité IA d'ici 2028 répartie entre la Bavière, la Hesse et la Rhénanie-du-Nord-Westphalie, sur des sites existants et nouveaux ; son actionnariat reste flou, SWI Group ayant annoncé en février puis juin 2026 une prise de participation majoritaire avant qu'un article de novembre ne rapporte son retrait du deal, sans confirmation définitive à ce stade. Société à surveiller en continu pour le sourcing foncier+puissance allemand.",
-      "source": "DataCenterDynamics / bebeez / Techzine",
-      "url": "https://www.datacenterdynamics.com/en/news/polarise-plans-150mw-ai-expansion-in-germany-by-2028/",
-      "mw": 150,
-      "poweredLand": true,
-      "owners": "Polarise",
-      "investors": "SWI Group (participation annoncée, statut incertain)"
     },
     {
       "category": "land",
