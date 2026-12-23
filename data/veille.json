@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "keyTakeaways": [
-    "États-Unis : le BAAJA signé le 3 décembre (obligation pour les data centers de payer le coût intégral de leur raccordement réseau dès l'entrée en vigueur) et le House Bill 176 de l'Ohio (ex-HB 646, sur le bureau du gouverneur DeWine, abattements plafonnés à 50% sauf génération captive ou friche/site minier) confirment un mouvement réglementaire de fond qui favorise structurellement le foncier déjà énergisé ou auto-alimenté face au raccordement réseau subventionné.",
-    "Le pipeline nucléaire/SMR dédié aux data centers s'élargit avec l'accord préliminaire X-energy/Tract (jusqu'à 1,92 GW de SMR Xe-100 pour des campus non localisés dans l'Ouest américain), en complément des précédents AWS-Vistra (Comanche Peak) et TVA-xAI (Memphis) : la sécurisation de la puissance devient un critère de différenciation du foncier à part entière, au même titre que le bail ou le permis.",
-    "Le Mississippi s'affirme comme nouvelle frontière du foncier data center américain avec l'annonce CoreWeave de 6,1 Md$ / 140 MW sur le site industriel I-59 South à Ellisville — mode d'alimentation électrique non précisé à ce stade — qui vient s'ajouter aux engagements d'Amazon dans l'État, aux côtés de la Géorgie et du Texas.",
-    "France : la première fourchette chiffrée par RTE pour 2035 (15 à 40 TWh/an, hypothèses de concrétisation prudentes) donne un cadre de référence nettement inférieur aux scénarios hauts de Data for Good (124 TWh/an) ou du Shift Project — un repère utile pour calibrer les réservations foncières face à la capacité réseau réaliste.",
-    "Veille nominative : aucune actualité fraîche sur Aurora Infra, toujours non identifiée comme acteur data center précis (à distinguer d'Aurora Infrastructure, opérateur finlandais de réseaux électriques privés, sans lien confirmé avec un projet data center) ; La Française de l'Énergie confirme un recentrage stratégique sur le gaz de mine, le gaz renouvelable et l'hydrogène naturel, sans aucun projet data center identifié (pertes de couverture de 3,8 M€, chiffre d'affaires en repli) ; Polarise reste sans actualité nouvelle au-delà de son annonce de 150 MW de novembre, actionnariat SWI Group toujours non confirmé."
+    "Le financement de capacité électrique dédiée aux data centers accélère sur plusieurs vecteurs non conventionnels en une semaine : SMR nucléaire co-localisé (Amazon/Vistra, Beaver Valley, jusqu'à 960 MW), géothermie nouvelle génération soutenue par un prêt fédéral de 4,3 à 4,8 Md$ (Fervo/Google, Cape Station, ~1 GW) et génération gaz derrière le compteur à l'échelle de 2,5 GW (Williams Project Argo, Texas, ~7,4 Md$) — confirmation que la sécurisation de puissance dédiée devient le principal levier de différenciation du foncier américain, dans la continuité du BAAJA.",
+    "Le foncier déjà sécurisé ne garantit pas la puissance : l'approbation fédérale du gazoduc Green Chile pour le campus Oracle/OpenAI « Project Jupiter » (jusqu'à 165 Md$, Nouveau-Mexique) lève un obstacle réglementaire majeur mais laisse en suspens le permis qualité de l'air (instruction jusqu'en 2027), rappelant que chaque maillon de la chaîne foncier-gaz-permis-raccordement doit être sécurisé séparément.",
+    "Europe/France : aucune confirmation sur le dénouement de la négociation Google/Idea pour 50 ha supplémentaires à Feluy (échéance du 18 décembre dépassée sans communication) ni sur la décision du gouverneur DeWine concernant le HB176 de l'Ohio (délai de signature expirant vers le 27 décembre) — deux dossiers à surveiller en tout début janvier.",
+    "Veille nominative : toujours aucune actualité fraîche identifiée pour Polarise (dernière annonce significative : l'investissement SWI Group de février), Aurora Infra (acteur toujours non identifié dans le secteur data center, à ne pas confondre avec Aurora Infrastructure, opérateur finlandais de réseaux électriques) et La Française de l'Énergie (dernier communiqué connu : fin août 2026, mise en service de deux unités à Rouvignies, sans aucun projet data center).",
+    "Mise en service du data center Google de 850 M$ à Canelones (Uruguay), deuxième site du groupe en Amérique latine : rappel que le marché du powered land ne se limite pas à l'Amérique du Nord, l'Europe et l'Asie — l'Amérique latine reste un terrain d'opportunité à surveiller pour le sourcing."
   ],
   "items": [
     {
@@ -27,6 +27,22 @@
       "investors": "n.c."
     },
     {
+      "category": "construction",
+      "title": "Uruguay (Canelones) : Google met en service son data center « Los Teros » de 850 M$, deuxième site du groupe en Amérique latine",
+      "region": "Amérique du Sud",
+      "date": "2026-12-19",
+      "summary": "Google a annoncé le 19 décembre la mise en service de son data center « Los Teros » au Parque de las Ciencias de Canelones (Uruguay), pour un investissement supérieur à 850 M$ incluant foncier, construction, énergie et installations associées ; c'est le deuxième site du groupe en Amérique latine. Le projet, dont la construction avait démarré en 2024, avait été retardé par les inquiétudes du ministère de l'Environnement uruguayen sur l'usage de l'eau potable pour le refroidissement (jusqu'à 7,6 millions de litres/jour) ; Google indique une alimentation électrique à plus de 90% renouvelable mais n'a communiqué ni puissance installée ni PUE.",
+      "source": "Google (blog officiel) / Data Center Dynamics / Mobile World Live",
+      "url": "https://datacenterdynamics.com/en/news/google-launches-850m-data-center-in-uruguay",
+      "inv": 850,
+      "coords": [
+        -34.77,
+        -56.02
+      ],
+      "owners": "Google",
+      "investors": "n.c."
+    },
+    {
       "category": "market",
       "title": "Émirats arabes unis (Ajman, Abu Dhabi) : Khazna boucle environ 1,33 Md$ (AED 4,9 Md) de financements à l'échelle de chaque site pour ses deux campus, après avoir achevé le gros œuvre d'Ajman",
       "region": "Moyen-Orient",
@@ -41,6 +57,23 @@
       "investors": "n.c. (prêteurs non nommés)"
     },
     {
+      "category": "power",
+      "title": "États-Unis (Shippingport, Pennsylvanie) : Amazon envisagerait de soutenir jusqu'à 12 SMR X-energy Xe-100 (960 MW) sur le site nucléaire de Beaver Valley (Vistra), aux côtés d'un PPA de 20 ans sur la centrale existante",
+      "region": "Amérique du Nord",
+      "date": "2026-12-18",
+      "summary": "Selon des informations Bloomberg reprises à partir du 18 décembre, Amazon étudierait le déploiement de jusqu'à douze petits réacteurs modulaires X-energy Xe-100 (80 MW chacun, soit jusqu'à 960 MW) sur le site de la centrale nucléaire de Beaver Valley (Vistra, Shippingport, Pennsylvanie), en complément d'un contrat d'achat d'électricité de 20 ans portant sur la centrale existante (environ 1,8 GW) ; aucun accord signé n'a été rendu public à ce stade, et le projet nécessiterait son propre permis NRC. Ce serait le troisième partenariat Amazon/X-energy après l'Indiana (AEP) et Cascade (Washington), confirmant la montée en puissance du nucléaire co-localisé comme vecteur de sécurisation de puissance pour le foncier data center américain.",
+      "source": "Bloomberg (via Power Magazine / FourWeekMBA / Energy Connects)",
+      "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
+      "mw": 960,
+      "coords": [
+        40.622,
+        -80.434
+      ],
+      "poweredLand": true,
+      "owners": "Vistra (centrale Beaver Valley)",
+      "investors": "n.c. (Amazon, PPA et financement SMR envisagés, non signés)"
+    },
+    {
       "category": "legislation",
       "title": "États-Unis (Ohio) : la Legislature adopte le House Bill 176 (qui intègre le HB 646) plafonnant à 50% les abattements de taxe foncière locale des data centers ; le texte est sur le bureau du gouverneur DeWine",
       "region": "Amérique du Nord",
@@ -50,6 +83,19 @@
       "url": "https://www.wosu.org/2026-12-17/ohio-bill-that-regulates-data-centers-locks-in-tax-breaks-off-to-dewine",
       "owners": "n.c.",
       "investors": "n.c."
+    },
+    {
+      "category": "power",
+      "title": "États-Unis (Santa Teresa, comté de Doña Ana, Nouveau-Mexique) : la FERC approuve à l'unanimité le gazoduc Green Chile Pipeline d'Energy Transfer destiné au campus Oracle/OpenAI « Project Jupiter » (jusqu'à 165 Md$)",
+      "region": "Amérique du Nord",
+      "date": "2026-12-17",
+      "summary": "La Federal Energy Regulatory Commission a approuvé à l'unanimité (5-0) le 17 décembre le gazoduc Green Chile Pipeline d'Energy Transfer (environ 17,8 miles, jusqu'à 400 000 dekatherms/jour) destiné à alimenter en gaz le campus data center « Project Jupiter » qu'Oracle développe pour OpenAI près du poste-frontière de Santa Teresa (comté de Doña Ana, plus de 1 200 acres, jusqu'à 165 Md$ annoncés) ; la présidente de la FERC Laura Swett a rejeté la demande du procureur général du Nouveau-Mexique d'examiner les émissions du site, au motif que gazoduc et centre de données sont des projets distincts. Le permis fédéral ne lève pas tous les obstacles : le permis qualité de l'air pour les piles à combustible reste à l'instruction par l'État jusqu'en 2027, et l'État avait déjà rejeté deux fois le passage du gazoduc sur des terres publiques.",
+      "source": "Bloomberg Government / Albuquerque Journal / The Next Web / Construction Review Online",
+      "url": "https://news.bgov.com/environment-and-energy/gas-pipe-approved-for-oracle-openai-new-mexico-data-center-1",
+      "inv": 165000,
+      "poweredLand": true,
+      "owners": "BorderPlex Digital Assets / Stack Infrastructure (site) · Oracle (exploitant, locataire OpenAI)",
+      "investors": "Energy Transfer (gazoduc Green Chile)"
     },
     {
       "category": "legislation",
@@ -89,6 +135,24 @@
       "investors": "n.c. (X-energy, fournisseur de réacteurs)"
     },
     {
+      "category": "power",
+      "title": "États-Unis (comté de Beaver, Utah) : le DOE accorde à Fervo Energy un engagement de prêt conditionnel de 4,3 à 4,8 Md$ pour porter sa centrale géothermique Cape Station à environ 1 GW, Google comme client ancre",
+      "region": "Amérique du Nord",
+      "date": "2026-12-16",
+      "summary": "Le Department of Energy (Office of Energy Dominance Financing) a annoncé le 16 décembre un engagement de prêt conditionnel pouvant atteindre 4,3 Md$ (4,8 Md$ intérêts de construction inclus) en faveur de Fervo Energy, pour financer la phase en cours de 400 MW de sa centrale géothermique de nouvelle génération Cape Station (comté de Beaver, Utah) ainsi qu'une extension prévue de 600 MW portant le site à environ 1 GW ; Fervo doit lever l'option sur la tranche de 600 MW avant le 30 septembre 2027 et sécuriser un PPA validé par le DOE. Google reste le client ancre (PPA ferme de 396 MW signé en 2026, option d'extension d'environ 600 MW jusqu'en juin 2030, programme-cadre non engageant de 3 GW sur l'ensemble du pipeline Fervo), mais n'a pas encore confirmé où sera implanté le data center alimenté par ce site, ni levé son option d'extension.",
+      "source": "TechCrunch / Canary Media / ESG Today / ThinkGeoEnergy",
+      "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+      "mw": 1000,
+      "inv": 4800,
+      "coords": [
+        38.57,
+        -112.63
+      ],
+      "poweredLand": true,
+      "owners": "Fervo Energy",
+      "investors": "US Department of Energy (prêt conditionnel) · Google (PPA ancre, option d'extension)"
+    },
+    {
       "category": "land",
       "title": "Australie (Macquarie Park, Sydney) : Anthropic signe un bail de 15 ans sur l'intégralité du bâtiment IC3 SuperWest (55 MW) de Macquarie Technology, environ 1,9 Md$",
       "region": "Océanie",
@@ -123,19 +187,6 @@
       "poweredLand": true,
       "owners": "Rantigny Data Center (ex-SCI Alyssa)",
       "investors": "n.c."
-    },
-    {
-      "category": "market",
-      "title": "États-Unis : APG Asset Management s'engage à hauteur de 600 M$ dans la nouvelle stratégie de capital privé perpétuel de Digital Realty pour data centers hyperscale stabilisés",
-      "region": "Amérique du Nord",
-      "date": "2026-12-14",
-      "summary": "Le fonds de pension néerlandais APG Asset Management a annoncé le 14 décembre un engagement de 600 M$ en capital d'ancrage dans la nouvelle stratégie de capital privé perpétuel de Digital Realty dédiée aux data centers hyperscale stabilisés, qui porte sur un portefeuille de départ de 10 data centers nord-américains (environ 350 MW) en Virginie du Nord, Silicon Valley, Chicago, Portland et Toronto, déjà loués sous contrats long terme ; le programme avait levé 1,4 Md$ de capital d'ancrage fin octobre.",
-      "source": "Bebeez / Broadband Breakfast / IPE Real Assets",
-      "url": "https://bebeez.eu/2026/12/15/digital-realty-closes-out-1-4bn-for-north-america-strategy-with-600m-apg-investment/",
-      "mw": 350,
-      "inv": 600,
-      "owners": "Digital Realty",
-      "investors": "APG Asset Management"
     },
     {
       "category": "legislation",
@@ -200,17 +251,6 @@
       "investors": "n.c."
     },
     {
-      "category": "power",
-      "title": "États-Unis (Texas) : l'audit ERCOT commandé par le gouverneur Abbott recense 177,4 GW de demande data centers revendiquée par 429 projets, dont seulement un tiers avec client final identifié",
-      "region": "Amérique du Nord",
-      "date": "2026-12-10",
-      "summary": "ERCOT a déposé le 10 décembre auprès de la Public Utility Commission of Texas son audit des grandes charges électriques commandé par le gouverneur Greg Abbott : 429 data centers et sites de minage recensés en octobre revendiquent au total 177,4 GW de puissance d'ici 2032 (soit près du double du pic de consommation historique du Texas, 91,1 GW), dont environ 74% visant une mise en service d'ici fin 2028 ; une part significative de ces projets n'aurait toujours pas de client final identifié. Un audit distinct « Batch Zero » portant sur 252 grands projets (75 MW et plus) a disqualifié 18 dossiers pour la file d'attente de raccordement tout en validant les autres ; ERCOT doit présenter ces conclusions à la PUCT lors de sa réunion publique du 17 décembre. Un signal clé pour distinguer, dans le pipeline texan, le foncier réellement adossé à un client ancre du foncier spéculatif.",
-      "source": "ERCOT / GovTech / Houston Public Media / Data Center Dynamics",
-      "url": "https://www.govtech.com/policy/texas-data-center-boom-could-triple-power-grid-demand",
-      "owners": "n.c.",
-      "investors": "n.c."
-    },
-    {
       "category": "land",
       "title": "États-Unis (Cochise County, Arizona) : la commission de planification approuve (7-2) le permis d'usage du campus SpaceX « Colossus 3 » de 6 GW (50 Md$), le dossier passe au Board of Supervisors",
       "region": "Amérique du Nord",
@@ -233,8 +273,8 @@
       "title": "Belgique (Écaussinnes/Feluy, Hainaut) : la Wallonie refuse le permis révisé du data center Google, la puissance demandée étant passée d'environ 60 à 160 MW — second revers en moins de deux semaines",
       "region": "Europe",
       "date": "2026-12-09",
-      "summary": "Les autorités wallonnes ont refusé, lors d'une décision prise le 8 décembre et annoncée le 9, le permis révisé déposé en septembre par Google (Crystal Computing) pour son site de la zone industrielle de Feluy/Écaussinnes : le permis initial de 2024 portait sur trois bâtiments totalisant environ 60 MW, alors que la nouvelle demande prévoyait une installation unique d'environ 160 MW (certaines sources évoquent 162 MW) avec une emprise au sol jugée excessive et un projet de refroidissement par eau de la Sambre contesté localement. Il s'agit du second revers wallon pour Google en moins de deux semaines après l'arrêt de chantier ordonné fin novembre sur son site de Farciennes/Aiseau-Presles (recours au Conseil d'État, audience sur la suspension prévue le 7 janvier 2027) ; Google dispose de 20 jours pour faire appel de la décision d'Écaussinnes. En parallèle, Google négocierait toujours l'achat de 50 ha supplémentaires auprès de l'intercommunale Idea sur l'ancien site pétrochimique BASF de Feluy (accord d'exclusivité signé en mai 2025, échéance au 18 décembre 2026, ~1,2 M€ de réservation, projet total annoncé à 2,4 Md€ sur trois data centers) — issue de cette négociation non confirmée à ce jour.",
-      "source": "Euronews FR / Brussels Times / Blackridge Research",
+      "summary": "Les autorités wallonnes ont refusé, lors d'une décision prise le 8 décembre et annoncée le 9, le permis révisé déposé en septembre par Google (Crystal Computing) pour son site de la zone industrielle de Feluy/Écaussinnes : le permis initial de 2024 portait sur trois bâtiments totalisant environ 60 MW, alors que la nouvelle demande prévoyait une installation unique d'environ 160 MW (certaines sources évoquent 162 MW) avec une emprise au sol jugée excessive et un projet de refroidissement par eau de la Sambre contesté localement. Il s'agit du second revers wallon pour Google en moins de deux semaines après l'arrêt de chantier ordonné fin novembre sur son site de Farciennes/Aiseau-Presles (recours au Conseil d'État, audience sur la suspension prévue le 7 janvier 2027) ; Google dispose de 20 jours pour faire appel de la décision d'Écaussinnes. En parallèle, Google négociait l'achat de 50 ha supplémentaires auprès de l'intercommunale Idea sur l'ancien site pétrochimique BASF de Feluy (accord d'exclusivité signé en mai 2025, échéance au 18 décembre 2026, ~1,2 M€ de réservation, projet total annoncé à 2,4 Md€ sur trois data centers) ; cette échéance est désormais dépassée et aucune communication sur l'issue (achat, prolongation ou abandon) n'a été identifiée à ce jour.",
+      "source": "Euronews FR / Brussels Times / Blackridge Research / DH Les Sports+ (Belga)",
       "url": "https://fr.euronews.com/2026/12/09/la-belgique-refuse-un-deuxieme-centre-de-donnees-google-en-moins-de-deux-semaines",
       "mw": 160,
       "coords": [
@@ -280,23 +320,6 @@
       "investors": "n.c. (Transpower : sous-station réseau)"
     },
     {
-      "category": "power",
-      "title": "États-Unis (Decatur, Illinois) : clôture financière de 2,9 Md$ pour la centrale gaz avec captage de carbone de 400 MW de Low Carbon Infrastructure (I Squared Capital), Google acheteur principal via PPA",
-      "region": "Amérique du Nord",
-      "date": "2026-12-09",
-      "summary": "Low Carbon Infrastructure (détenue par I Squared Capital) a annoncé le 9 décembre la clôture financière (2,9 Md$, arrangée par Mizuho et MUFG) et le démarrage de construction de sa centrale gaz avec captage de carbone de 400 MW à Decatur (Illinois) ; Google, qui avait signé un PPA en octobre 2025, est l'acheteur principal de l'électricité produite pour alimenter ses data centers via le réseau. Mise en service commerciale visée début 2030, construction menée par Kiewit sur environ 4 ans.",
-      "source": "EnergyConnects / ESG Today / Construction Review Online",
-      "url": "https://www.energyconnects.com/news/gas-lng/2026/december/i-squared-backed-firm-gets-29-billion-for-power-plant-serving-google-s-data-center-needs/",
-      "mw": 400,
-      "inv": 2900,
-      "coords": [
-        39.8403,
-        -88.9548
-      ],
-      "owners": "Low Carbon Infrastructure (I Squared Capital)",
-      "investors": "Mizuho · MUFG (financement) · Google (acheteur principal, PPA)"
-    },
-    {
       "category": "land",
       "title": "Allemagne (Neuss, Rhénanie) : Digital Realty acquiert 65 acres sur le site aluminium de Speira pour un campus pouvant atteindre 264 MW",
       "region": "Europe",
@@ -312,20 +335,6 @@
       "poweredLand": true,
       "owners": "Speira (foncier, cédant) · Digital Realty (acquéreur)",
       "investors": "n.c."
-    },
-    {
-      "category": "construction",
-      "title": "Émirats arabes unis (Abu Dhabi) : G42/Khazna achève la construction des 200 premiers MW de l'« UAE-US AI Campus » (5 GW à terme), début de la mise en service",
-      "region": "Moyen-Orient",
-      "date": "2026-12-08",
-      "summary": "G42, via sa filiale Khazna, a annoncé le 8 décembre l'achèvement de la construction des deux premiers bâtiments (200 MW) de l'UAE-US AI Campus à Abu Dhabi, projet d'infrastructure IA de 5 GW porté conjointement par les États-Unis et les Émirats arabes unis (environ 30 Md$ au total, sur une emprise d'environ 19,2 km²) ; le site entre en phase de mise en service (commissioning), sans date de mise à disposition aux clients ni locataire nommé à ce stade. Ce premier bloc correspond à la phase 1 du cluster Stargate UAE (1 GW visé).",
-      "source": "The National / Khaleej Times / WAM",
-      "url": "https://www.thenationalnews.com/future/technology/2026/12/08/uaeus-ai-campus-completes-two-buildings-for-first-200-megawatts/",
-      "mw": 200,
-      "inv": 30000,
-      "poweredLand": true,
-      "owners": "G42 / Khazna",
-      "investors": "n.c. (partenaires hyperscalers américains non détaillés)"
     },
     {
       "category": "land",
@@ -360,19 +369,6 @@
       "investors": "n.c."
     },
     {
-      "category": "market",
-      "title": "Inde (Telangana) : Adani Group annonce un investissement de 10,75 Md$ sur 5 ans dans les data centers IA, objectif 1,5 GW de capacité",
-      "region": "Asie",
-      "date": "2026-12-07",
-      "summary": "Jeet Adani a annoncé le 7 décembre, lors du sommet Invest Telangana, un investissement de Rs 1 lakh crore (~10,75 Md$) sur cinq ans dans l'activité data centers du groupe Adani au Telangana, avec un objectif de 1,5 GW de capacité installée adossée en priorité à des énergies renouvelables ; les implantations précises, contrats de construction et calendrier annuel ne sont pas détaillés, et il n'est pas précisé si ce montant inclut l'investissement antérieur de 100 MW à Chandanvelly (2024) ou les 48 MW annoncés en décembre 2025.",
-      "source": "Khaleej Times (AFP) / Construction Review Online / FourWeekMBA",
-      "url": "https://www.khaleejtimes.com/india-adani-invest-108-billion-5-years-telangana-ai-data-centres",
-      "mw": 1500,
-      "inv": 10750,
-      "owners": "Adani Group",
-      "investors": "n.c."
-    },
-    {
       "category": "land",
       "title": "États-Unis (Rincon, Géorgie) : Google achète près de 800 acres pour un possible campus data center, à proximité du site « Project Camellia » d'OpenAI (20 Md$)",
       "region": "Amérique du Nord",
@@ -403,24 +399,6 @@
       "poweredLand": true,
       "owners": "Aligned Data Centers",
       "investors": "n.c. (ComEd : sous-station dédiée)"
-    },
-    {
-      "category": "construction",
-      "title": "États-Unis (Cameron County, Texas) : Fluidstack dépose les permis pour deux bâtiments de 490 000 pieds carrés (1,8 Md$ chacun) sur son campus de 1 100 acres à Harlingen",
-      "region": "Amérique du Nord",
-      "date": "2026-12-05",
-      "summary": "Fluidstack (via Confluence Compute LLC) a déposé début décembre les permis de construction pour deux premiers bâtiments (HRL 101/102, environ 490 000 pieds carrés chacun, ~1,8 Md$ chacun) de son campus de 1 100 acres à Harlingen (Cameron County, Texas), première phase évaluée à 4 Md$ et jusqu'à 1,5 GW, alimentée via une sous-station dédiée raccordée à AEP Texas, sans aide fiscale demandée ; mise en service de la première phase visée mi-2028.",
-      "source": "DataCenterDynamics / Baxtel / KRGV",
-      "url": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/",
-      "mw": 1500,
-      "inv": 4000,
-      "coords": [
-        26.1906,
-        -97.6961
-      ],
-      "poweredLand": true,
-      "owners": "Fluidstack (Confluence Compute LLC)",
-      "investors": "n.c."
     },
     {
       "category": "land",
@@ -504,24 +482,6 @@
       "investors": "n.c."
     },
     {
-      "category": "construction",
-      "title": "États-Unis (Columbia County, Géorgie) : Google confirme un investissement de 17 Md$ sur son campus data center déjà engagé, 1,9 GW approuvés par Georgia Power",
-      "region": "Amérique du Nord",
-      "date": "2026-12-02",
-      "summary": "Google a précisé le 2 décembre que son campus data center en construction à Columbia County (Géorgie, près d'Augusta), déjà engagé via un accord approuvé en août par l'autorité de développement économique locale, représente un investissement d'au moins 17 Md$ ; Georgia Power a approuvé une demande de puissance de 1,9 GW pour le site. Google accompagne l'annonce de 1 M$ versés à chaque centre d'apprentissage IBEW/NECA de Géorgie (objectif 2 700 nouveaux électriciens formés d'ici 2030) et porte son fonds d'aide à la facture énergétique locale à 15 M$ ; aucun calendrier de mise en service ni accord tarifaire avec Georgia Power n'a été communiqué.",
-      "source": "WRDW / American Bazaar / ConstructConnect",
-      "url": "https://www.wrdw.com/2026/12/02/google-announces-new-investments-columbia-county-tied-17b-data-center/",
-      "inv": 17000,
-      "mw": 1900,
-      "coords": [
-        33.5,
-        -82.15
-      ],
-      "poweredLand": true,
-      "owners": "Google (Alphabet)",
-      "investors": "n.c."
-    },
-    {
       "category": "power",
       "title": "États-Unis (Bryant Ranch, près de Midland, Texas) : Vistra, Diamondback Energy et Helix Digital Infrastructure lancent une coentreprise de 2,3 Md$ pour un « pont vers le réseau » de 486 MW sur un campus data center IA",
       "region": "Amérique du Nord",
@@ -534,6 +494,20 @@
       "poweredLand": true,
       "owners": "Diamondback Energy (foncier/gaz/eau, ranch de 30 000 acres)",
       "investors": "Vistra (centrales) · Helix Digital Infrastructure (Nvidia · KKR · Kuwait Investment Authority)"
+    },
+    {
+      "category": "power",
+      "title": "États-Unis (Texas) : Williams annonce « Project Argo », une centrale gaz derrière le compteur de 2,5 GW (environ 7,4 Md$) pour un hyperscaler non identifié, livraison à partir de 2028",
+      "region": "Amérique du Nord",
+      "date": "2026-12-02",
+      "summary": "Williams Companies a annoncé le 2 décembre la signature d'accords définitifs avec un hyperscaler non identifié (noté investment-grade) pour développer « Project Argo », un projet de génération gaz derrière le compteur (behind-the-meter) de 2,5 GW au Texas incluant la construction d'infrastructures de gazoduc dédiées gérées par sa filiale Sequent Energy Management ; premier approvisionnement visé au T4 2028, montée en puissance par phases jusqu'en 2030 dans le cadre d'un contrat de 20 ans. Le coût autonome du projet est estimé à environ 7,4 Md$ par la presse spécialisée (non confirmé par Williams), qui investit au total environ 17 Md$ sur plus de 5 GW de projets de production dédiés aux data centers ; la localisation précise du site et l'identité du client restent non divulguées.",
+      "source": "Oil & Gas Journal / Power Technology / FourWeekMBA / Morningstar",
+      "url": "https://www.ogj.com/general-interest/companies/news/55423214/williams-adds-to-gas-to-power-strategy-with-25-gw-texas-project",
+      "mw": 2500,
+      "inv": 7400,
+      "poweredLand": true,
+      "owners": "n.c. (hyperscaler non identifié, site non localisé)",
+      "investors": "Williams Companies (génération et gazoduc dédiés)"
     },
     {
       "category": "market",
@@ -603,23 +577,6 @@
     },
     {
       "category": "land",
-      "title": "France (région de Strasbourg) : le consortium ÆTHER (2CRSi, SiPearl, Axelera AI, OUTSCALE...) en négociations avancées pour deux sites industriels dédiés à une « AI Gigafactory » (400+ MW)",
-      "region": "France",
-      "date": "2026-Q3",
-      "summary": "Candidat à l'appel à projets européen « AI Gigafactories », le consortium ÆTHER (2CRSi, SiPearl, Axelera AI, Viridien, ÉS, Socomec, Haffner Energy, Equans, Demathieu Bard, Nhood, Projex Ingénierie, OUTSCALE) est en négociations avancées pour l'acquisition de deux sites industriels près de Strasbourg (FR-SXB1, FR-SXB2) : clôture visée fin octobre 2026 pour FR-SXB1 (mise en service 2027, 42 MW en première phase) et fin décembre 2026 pour FR-SXB2, avec une ambition de long terme dépassant 400 MW selon les propositions de raccordement de RTE — un nouveau pipeline de foncier industriel à suivre en Alsace, hors des zones habituelles (Hauts-de-France, IDF, PACA).",
-      "source": "HPCwire / DataCenterDynamics / 2CRSi",
-      "url": "https://www.bebeez.eu/2026/07/09/europes-aether-consortium-targets-two-ai-gigafactories-in-strasbourg-france/",
-      "mw": 400,
-      "coords": [
-        48.573,
-        7.752
-      ],
-      "poweredLand": true,
-      "owners": "n.c. (sites en négociation)",
-      "investors": "2CRSi · SiPearl · consortium ÆTHER"
-    },
-    {
-      "category": "land",
       "title": "France : le programme foncier « powered land » d'EDF sur friches énergétiques s'étoffe (Montereau, Bouchain, Loire-sur-Rhône, Creys-Mépieu)",
       "region": "France",
       "date": "2026-Q3",
@@ -629,20 +586,6 @@
       "poweredLand": true,
       "owners": "EDF (foncier) · OpCore / SoftBank / Eclairion (opérateurs sélectionnés selon site)",
       "investors": "n.c."
-    },
-    {
-      "category": "land",
-      "title": "France : Orange et le fonds Morrison signent un accord d'exclusivité pour une coentreprise de data centers (3 Md€, 400 MW), signature définitive attendue fin 2026",
-      "region": "France",
-      "date": "2026-Q3",
-      "summary": "Orange et l'investisseur en infrastructures Morrison ont annoncé le 27 juillet un accord d'exclusivité pour créer une coentreprise à parité, adossée à cinq data centers déjà exploités par Orange sur quatre campus (Chevilly-Larue, Aubervilliers, Chartres, Val-de-Reuil) ; la plateforme vise 3 Md€ d'investissement et 400 MW de capacité totale, avec signature définitive attendue d'ici fin 2026 — un exemple de valorisation de foncier et de puissance déjà en exploitation plutôt qu'une acquisition nouvelle.",
-      "source": "Acteurs Publics / Solutions Numériques",
-      "url": "https://acteurspublics.fr/articles/orange-et-morrison-projettent-une-plateforme-francaise-de-data-centers-souverains/",
-      "mw": 400,
-      "inv": 3240,
-      "poweredLand": true,
-      "owners": "Orange",
-      "investors": "Morrison (fonds d'infrastructure)"
     },
     {
       "category": "land",
@@ -656,20 +599,6 @@
       "inv": 54000,
       "owners": "MGX (70%) · Bpifrance (25%) · NVIDIA (4%) · Mistral AI (1%)",
       "investors": "MGX · Bpifrance · NVIDIA"
-    },
-    {
-      "category": "land",
-      "title": "France (Escaudain, Nord) : Data4 confirme son plus grand campus data centers (5 Md€, 700 MW) sur l'ancienne friche sidérurgique Usinor des Soufflantes",
-      "region": "France",
-      "date": "2026-Q2",
-      "summary": "Data4, désigné partenaire exclusif par l'agglomération de La Porte du Hainaut, a confirmé le 12 juin 2026 le lancement de son plus grand campus data centers en France (environ 5 Md€ d'investissement, 700 MW de puissance, quatre data centers, ~2 400 emplois permanents visés), sur l'ancienne friche industrielle sidérurgique Usinor du Parc des Soufflantes à Escaudain (33 à 38 hectares selon les sources, près de Valenciennes), raccordé au réseau RTE, mise en service visée à partir de 2030 — un cas emblématique de reconversion de foncier industriel déjà énergisé dans les Hauts-de-France, marché français jusqu'ici moins exposé que l'Île-de-France ou PACA.",
-      "source": "Data4 (communiqué) / Le Journal des Entreprises / La Gazette France",
-      "url": "https://www.data4group.com/en/?p=35873",
-      "mw": 700,
-      "inv": 5400,
-      "poweredLand": true,
-      "owners": "Data4",
-      "investors": "n.c."
     }
   ]
 }
