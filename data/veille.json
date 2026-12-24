@@ -1,13 +1,24 @@
 {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "keyTakeaways": [
-    "Le financement de capacité électrique dédiée aux data centers accélère sur plusieurs vecteurs non conventionnels en une semaine : SMR nucléaire co-localisé (Amazon/Vistra, Beaver Valley, jusqu'à 960 MW), géothermie nouvelle génération soutenue par un prêt fédéral de 4,3 à 4,8 Md$ (Fervo/Google, Cape Station, ~1 GW) et génération gaz derrière le compteur à l'échelle de 2,5 GW (Williams Project Argo, Texas, ~7,4 Md$) — confirmation que la sécurisation de puissance dédiée devient le principal levier de différenciation du foncier américain, dans la continuité du BAAJA.",
-    "Le foncier déjà sécurisé ne garantit pas la puissance : l'approbation fédérale du gazoduc Green Chile pour le campus Oracle/OpenAI « Project Jupiter » (jusqu'à 165 Md$, Nouveau-Mexique) lève un obstacle réglementaire majeur mais laisse en suspens le permis qualité de l'air (instruction jusqu'en 2027), rappelant que chaque maillon de la chaîne foncier-gaz-permis-raccordement doit être sécurisé séparément.",
-    "Europe/France : aucune confirmation sur le dénouement de la négociation Google/Idea pour 50 ha supplémentaires à Feluy (échéance du 18 décembre dépassée sans communication) ni sur la décision du gouverneur DeWine concernant le HB176 de l'Ohio (délai de signature expirant vers le 27 décembre) — deux dossiers à surveiller en tout début janvier.",
-    "Veille nominative : toujours aucune actualité fraîche identifiée pour Polarise (dernière annonce significative : l'investissement SWI Group de février), Aurora Infra (acteur toujours non identifié dans le secteur data center, à ne pas confondre avec Aurora Infrastructure, opérateur finlandais de réseaux électriques) et La Française de l'Énergie (dernier communiqué connu : fin août 2026, mise en service de deux unités à Rouvignies, sans aucun projet data center).",
-    "Mise en service du data center Google de 850 M$ à Canelones (Uruguay), deuxième site du groupe en Amérique latine : rappel que le marché du powered land ne se limite pas à l'Amérique du Nord, l'Europe et l'Asie — l'Amérique latine reste un terrain d'opportunité à surveiller pour le sourcing."
+    "Amazon confirme et signe un contrat de 20 ans portant sur l'intégralité des 1 872 MW de la centrale nucléaire Beaver Valley (Vistra), effectif dès janvier 2027 : le nucléaire co-localisé passe du stade exploratoire au stade contractuel pour les hyperscalers américains, tandis que l'extension SMR (960 MW, X-energy) reste une simple étude de faisabilité cofinancée, non engagée.",
+    "La Virginie du Nord confirme, pour la deuxième fois en trois semaines (après Fairfax/Lincolnia le 3 décembre), que le foncier data center approuvé ne garantit pas la puissance : le Board of Supervisors de Loudoun a maintenu le 15 décembre le refus de la sous-station 230 kV du campus Stack à Brambleton, désormais en contentieux devant la Circuit Court.",
+    "L'Europe du Nord illustre le paradoxe actuel du foncier énergisé : l'Allemagne (Orrön Energy, ~4 GW d'offres de raccordement) et la Norvège (Nscale, 360 MW au North Sea Energy Park) élargissent le pipeline de sites pré-zonés, pendant que la Norvège invalide le zonage du campus Tonstad de GreenScale (300 MW, ~2,4 Md€) et que le Royaume-Uni (Ofgem) propose une caution de 237 500 à 712 500 £/MW pour écarter les 75,8 GW de demandes de raccordement jugées largement spéculatives.",
+    "Deux échéances clés passent sans confirmation publique à ce jour : le délai d'exclusivité Google/Idea pour 50 ha supplémentaires à Feluy (expiré le 18 décembre) et la décision du gouverneur DeWine sur le HB176 de l'Ohio (à rendre avant le 28 décembre) — toujours les deux dossiers à surveiller en tout début janvier.",
+    "Veille nominative : toujours aucune actualité fraîche pour Polarise, Aurora Infra ou La Française de l'Énergie ; en parallèle, le placement obligataire de 5,25 Md$ de TeraWulf (clôture visée le 28 décembre) pour financer son campus de 401 MW loué à Anthropic à Hawesville (Kentucky) illustre la montée en puissance du financement obligataire dédié au foncier déjà énergisé et loué."
   ],
   "items": [
+    {
+      "category": "power",
+      "title": "États-Unis : PJM avertit qu'il pourrait devoir délester des data centers dès l'été 2027 pour éviter des coupures tournantes sur 13 États et Washington D.C.",
+      "region": "Amérique du Nord",
+      "date": "2026-12-23",
+      "summary": "PJM Interconnection, le plus grand gestionnaire de réseau américain (13 États dont la Virginie, le Maryland et Washington D.C.), a averti le 23 décembre qu'il pourrait devoir couper l'alimentation des data centers dès l'été 2027 pour éviter des coupures tournantes chez les particuliers, en dernier recours après la recherche de capacités supplémentaires, la suspension de certains transferts et des réductions volontaires des gros consommateurs ; PJM souhaiterait obtenir l'autorité de basculer les nouveaux data centers sur alimentation de secours avant les ménages. Signal fort que la contrainte réseau, déjà matérialisée par les refus de sous-stations (Fairfax, Loudoun), devient un risque systémique pour le foncier data center déjà raccordé dans le corridor PJM.",
+      "source": "Washington Times / Newsweek / WJLA / TechRadar",
+      "url": "https://www.newsweek.com/power-grid-outage-blackout-data-centers-ai-pjm-12837681",
+      "owners": "n.c.",
+      "investors": "n.c."
+    },
     {
       "category": "construction",
       "title": "États-Unis (Ellisville, Mississippi) : CoreWeave annonce un investissement pluriannuel de plus de 6,1 Md$ pour un data center IA de 140 MW sur le site industriel I-59 South",
@@ -25,6 +36,41 @@
       "poweredLand": true,
       "owners": "CoreWeave",
       "investors": "n.c."
+    },
+    {
+      "category": "power",
+      "title": "États-Unis (Shippingport, Pennsylvanie) : Amazon signe un contrat de 20 ans portant sur l'intégralité des 1 872 MW de la centrale nucléaire Beaver Valley (Vistra) et finance l'étude d'une centrale SMR X-energy de 960 MW sur le même site",
+      "region": "Amérique du Nord",
+      "date": "2026-12-21",
+      "summary": "Vistra a annoncé le 21 décembre la signature d'un contrat d'achat d'électricité de 20 ans avec Amazon portant sur l'intégralité de la production de sa centrale nucléaire Beaver Valley (1 872 MW), effectif au 1er janvier 2027 et monté en puissance jusqu'au 1er janvier 2029 ; en parallèle, Vistra et X-energy ont signé un accord de développement conjoint pour une centrale SMR Xe-100 d'environ 960 MW (12 modules) sur le même site, qu'Amazon cofinance au stade de l'étude de faisabilité uniquement, sans PPA signé sur cette tranche nucléaire nouvelle. Aucune condition tarifaire n'a été communiquée.",
+      "source": "Vistra (8-K SEC) / Power Magazine / StockAnalysis / FourWeekMBA",
+      "url": "https://stockanalysis.com/news/amazon-vistra-beaver-valley-nuclear-x-energy/",
+      "mw": 1872,
+      "coords": [
+        40.622,
+        -80.434
+      ],
+      "poweredLand": true,
+      "owners": "Vistra (centrale Beaver Valley)",
+      "investors": "n.c. (Amazon, PPA 20 ans signé sur la production existante ; étude SMR cofinancée, non engagée)"
+    },
+    {
+      "category": "market",
+      "title": "États-Unis (Hawesville, Kentucky) : la filiale Raylan Finance de TeraWulf place pour 5,25 Md$ d'obligations à 10,25% pour financer le campus « Justified Data Campus » (401 MW) loué 20 ans à Anthropic",
+      "region": "Amérique du Nord",
+      "date": "2026-12-21",
+      "summary": "Raylan Finance, filiale de TeraWulf, a annoncé le placement de 5,25 Md$ d'obligations senior sécurisées à 10,25% échéance 2031 (émises à 97,5% du nominal, ~5,12 Md$ de produit brut), destinées à financer un budget de construction d'environ 4,765 Md$ pour le campus « Justified Data Campus » à Hawesville (Kentucky), loué pour 20 ans à Anthropic (bail d'environ 401 MW de charge IT critique, revenus contractuels estimés à 19 Md$) ; Anthropic prend à sa charge 1,69 point de coupon au-delà de 8,5625%, et Google garantit le bail mais pas les obligations. Clôture de l'opération visée le 28 décembre, sous conditions de marché.",
+      "source": "Baxtel / Blockspace Media / Cryptobriefing / StockAnalysis",
+      "url": "https://baxtel.com/news/anthropic-to-cover-interest-above-8-6-on-terawulf-s-5-25b-notes",
+      "mw": 401,
+      "inv": 4765,
+      "coords": [
+        37.897,
+        -86.75
+      ],
+      "poweredLand": true,
+      "owners": "TeraWulf (Raylan Data / Justified DataPower) · Anthropic (locataire 20 ans)",
+      "investors": "Google (garant du bail, non des obligations) · porteurs des obligations Raylan Finance (non nommés)"
     },
     {
       "category": "construction",
@@ -57,21 +103,17 @@
       "investors": "n.c. (prêteurs non nommés)"
     },
     {
-      "category": "power",
-      "title": "États-Unis (Shippingport, Pennsylvanie) : Amazon envisagerait de soutenir jusqu'à 12 SMR X-energy Xe-100 (960 MW) sur le site nucléaire de Beaver Valley (Vistra), aux côtés d'un PPA de 20 ans sur la centrale existante",
+      "category": "land",
+      "title": "États-Unis (comté d'Andrews, Texas) : Power Upp Holdings boucle sans dette l'acquisition de 320 acres (« site Bravo ») pour un campus IA alimenté en îlot jusqu'à 200 MW",
       "region": "Amérique du Nord",
       "date": "2026-12-18",
-      "summary": "Selon des informations Bloomberg reprises à partir du 18 décembre, Amazon étudierait le déploiement de jusqu'à douze petits réacteurs modulaires X-energy Xe-100 (80 MW chacun, soit jusqu'à 960 MW) sur le site de la centrale nucléaire de Beaver Valley (Vistra, Shippingport, Pennsylvanie), en complément d'un contrat d'achat d'électricité de 20 ans portant sur la centrale existante (environ 1,8 GW) ; aucun accord signé n'a été rendu public à ce stade, et le projet nécessiterait son propre permis NRC. Ce serait le troisième partenariat Amazon/X-energy après l'Indiana (AEP) et Cascade (Washington), confirmant la montée en puissance du nucléaire co-localisé comme vecteur de sécurisation de puissance pour le foncier data center américain.",
-      "source": "Bloomberg (via Power Magazine / FourWeekMBA / Energy Connects)",
-      "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
-      "mw": 960,
-      "coords": [
-        40.622,
-        -80.434
-      ],
+      "summary": "Power Upp Holdings a annoncé le 18 décembre, via sa filiale Power Upp Bravo LLC, le closing intégralement en cash (sans dette) de l'acquisition d'un site de 320 acres dans le comté d'Andrews (Texas) pour y développer un campus IA alimenté en îlot (« islanded », hors réseau) pouvant atteindre 200 MW, dont environ 150 MW visés dès 2028 ; aucun client n'est signé à ce stade et la demande de permis air auprès de la Texas Commission on Environmental Quality n'a pas encore été déposée. L'opération s'inscrit dans un projet de fusion avec le SPAC Burtech Acquisition Corp II valorisant Power Upp/Lia Invest à environ 1,56 Md$ ; la société prévoit jusqu'à 500 MW de puissance derrière le compteur sur trois sites dans l'Ouest du Texas d'ici deux ans.",
+      "source": "Baxtel / Grafa / Law360",
+      "url": "https://baxtel.com/news/power-upp-acquires-320-acre-andrews-county-site-for-200mw-ai-campus",
+      "mw": 200,
       "poweredLand": true,
-      "owners": "Vistra (centrale Beaver Valley)",
-      "investors": "n.c. (Amazon, PPA et financement SMR envisagés, non signés)"
+      "owners": "Power Upp Holdings (via Power Upp Bravo LLC)",
+      "investors": "n.c."
     },
     {
       "category": "legislation",
@@ -111,30 +153,6 @@
       "inv": 13000
     },
     {
-      "category": "land",
-      "title": "Inde (Ponneri, près de Chennai) : Mahindra Lifespaces loue 41,32 acres supplémentaires à Princeton Digital Group dans le parc industriel Origins, portant son emprise totale à plus de 51 acres",
-      "region": "Asie",
-      "date": "2026-12-16",
-      "summary": "Mahindra Industrial Park Chennai Limited (coentreprise Mahindra Lifespaces) a annoncé le 16 décembre la location de 41,32 acres supplémentaires, dans le parc industriel existant Origins by Mahindra (corridor NH16, ~35 km de Chennai), au singapourien Princeton Digital Group (PDG) pour son campus data center CH1 (72 MW annoncés en 2024) ; cette extension porte l'emprise foncière de PDG sur le site de moins de 10 à plus de 51 acres. Montant du bail, durée et calendrier de mise en service non divulgués.",
-      "source": "Sahi.com / The Realty Today / Business News Today",
-      "url": "https://www.sahi.com/news/mahindra-lifespace-leases-41-32-acres-in-chennai-industrial-park-to-princeton-digital-group",
-      "poweredLand": true,
-      "owners": "Mahindra Industrial Park Chennai Limited (bailleur) · Princeton Digital Group (locataire)",
-      "investors": "n.c."
-    },
-    {
-      "category": "power",
-      "title": "États-Unis : X-energy et Tract signent des accords préliminaires pour explorer jusqu'à deux centrales SMR Xe-100 (1,92 GW) dédiées aux campus data centers de Tract dans l'Ouest américain",
-      "region": "Amérique du Nord",
-      "date": "2026-12-16",
-      "summary": "X-energy et le développeur de campus data centers Tract ont annoncé le 16 décembre des accords de développement préliminaires pour étudier la construction de jusqu'à deux centrales à petits réacteurs modulaires Xe-100 (12 modules d'environ 80 MW chacun, soit jusqu'à 960 MW par centrale, 1,92 GW au total), envisagées en co-implantation directe sur les campus data centers de Tract dans l'Ouest des États-Unis. Aucun site précis, calendrier, coût ni client final n'a été communiqué à ce stade ; l'accord reste exploratoire, sans foncier identifié.",
-      "source": "Interesting Engineering / Mugglehead / Construction Review Online",
-      "url": "https://constructionreviewonline.com/x-energy-and-tract-explore-two-960-mw-nuclear-plants-for-western-u-s-data-center-campuses/",
-      "mw": 1920,
-      "owners": "Tract",
-      "investors": "n.c. (X-energy, fournisseur de réacteurs)"
-    },
-    {
       "category": "power",
       "title": "États-Unis (comté de Beaver, Utah) : le DOE accorde à Fervo Energy un engagement de prêt conditionnel de 4,3 à 4,8 Md$ pour porter sa centrale géothermique Cape Station à environ 1 GW, Google comme client ancre",
       "region": "Amérique du Nord",
@@ -169,6 +187,22 @@
       "poweredLand": true,
       "owners": "Macquarie Technology (campus, bailleur)",
       "investors": "n.c. (Anthropic, locataire unique)"
+    },
+    {
+      "category": "power",
+      "title": "États-Unis (Brambleton, comté de Loudoun, Virginie) : le Board of Supervisors confirme (7 voix contre 1) le refus de la sous-station 230 kV destinée au campus data center de Stack, malgré un foncier déjà approuvé",
+      "region": "Amérique du Nord",
+      "date": "2026-12-15",
+      "summary": "Le Board of Supervisors du comté de Loudoun a voté 7 voix contre 1 (une abstention) le 15 décembre pour confirmer le refus de la sous-station électrique 230 kV « Deimos » nécessaire au campus data center de Stack Infrastructure à Brambleton, alors que le data center lui-même dispose d'un droit de construire sans vote du Board ; le statut dérogatoire (grandfathering) du plan de sous-station a expiré le 14 décembre sans décision favorable. Stack a saisi la Circuit Court du comté le 11 décembre pour contraindre l'approbation, arguant que le permis de la commission d'urbanisme était devenu définitif de plein droit ; le comté a par ailleurs suspendu pour 12 mois (maximum légal en Virginie) toute nouvelle décision législative sur les data centers et sous-stations depuis le 17 novembre. Nouveau cas, après Fairfax/Lincolnia (3 décembre), de foncier data center approuvé mais puissance bloquée en Virginie du Nord.",
+      "source": "Baxtel / CRE Daily / Loudoun County (News Flash)",
+      "url": "https://baxtel.com/news/loudoun-county-rejects-substation-for-stack-s-144mw-data-center-campus",
+      "coords": [
+        39.0,
+        -77.49
+      ],
+      "poweredLand": true,
+      "owners": "Stack Infrastructure",
+      "investors": "n.c."
     },
     {
       "category": "land",
@@ -248,6 +282,23 @@
       ],
       "poweredLand": true,
       "owners": "Vistra (centrale Comanche Peak) · Amazon Web Services (campus, PPA 20 ans)",
+      "investors": "n.c."
+    },
+    {
+      "category": "land",
+      "title": "Norvège (Hetlandsskogen, Rogaland) : Nscale obtient le droit d'acquérir un projet de campus data center de 360 MW au North Sea Energy Park, déjà zoné et en tête de file d'attente réseau Statnett",
+      "region": "Europe",
+      "date": "2026-12-10",
+      "summary": "Nscale a annoncé le 10 décembre avoir sécurisé le droit d'acquérir un projet de campus data center pouvant atteindre 360 MW sur le parc industriel North Sea Energy Park (264 hectares à Hetlandsskogen, à la frontière des communes de Bjerkreim et Eigersund), zoné pour l'industrie à forte intensité énergétique depuis 2021 et disposant de 360 MW en tête de file d'attente régionale Statnett ; le parc est détenu par Hetlandsskogen AS (majoritaire), Dalane Energi (17%) et la commune de Bjerkreim (17%). Ni le calendrier d'exercice de l'option ni les conditions financières n'ont été communiqués ; une liste locale (Bjerkreim Bygdeliste) conteste l'usage de la puissance et l'ampleur des travaux fonciers prévus.",
+      "source": "DataCenterDynamics / Baxtel / Bebeez / CryptoBriefing",
+      "url": "https://www.datacenterdynamics.com/en/news/nscale-to-develop-data-center-project-at-north-sea-energy-park-in-norway",
+      "mw": 360,
+      "coords": [
+        58.49,
+        6.0
+      ],
+      "poweredLand": true,
+      "owners": "Hetlandsskogen AS · Dalane Energi · commune de Bjerkreim (foncier) ; Nscale (droit d'acquisition)",
       "investors": "n.c."
     },
     {
@@ -510,61 +561,46 @@
       "investors": "Williams Companies (génération et gazoduc dédiés)"
     },
     {
-      "category": "market",
-      "title": "France : RTE chiffre entre 15 et 40 TWh/an la consommation électrique des data centers en 2035 dans son actualisation des « Futurs énergétiques »",
-      "region": "France",
-      "date": "2026-12-02",
-      "summary": "RTE a publié début décembre une actualisation de ses « Futurs énergétiques » chiffrant la consommation électrique des data centers français entre 15 et 40 TWh par an en 2035, en retenant des hypothèses prudentes de concrétisation des projets annoncés (30 à 60% pour les data centers, contre 75-80% tous projets de raccordement confondus) ; RTE souligne qu'une puissance de raccordement réservée ne préjuge pas de la consommation réelle du site. Ces chiffres restent très inférieurs aux projections plus hautes de Data for Good (jusqu'à 124 TWh/an si tous les projets recensés étaient construits) et du Shift Project (115-120 TWh/an à l'horizon 2050 en scénario de forte croissance).",
-      "source": "Économie Matin / Banque des Territoires / Médiaterranée",
-      "url": "https://www.economiematin.fr/centres-donnees-electricite-france-rte-2035",
-      "owners": "n.c.",
-      "investors": "n.c."
-    },
-    {
       "category": "power",
-      "title": "États-Unis (Memphis, Tennessee) : le réseau TVA raccorde le data center Colossus 2 de xAI/SpaceX, ajoutant près de 1 GW à la centrale gaz déjà sur site",
-      "region": "Amérique du Nord",
-      "date": "2026-11-29",
-      "summary": "La Tennessee Valley Authority a confirmé le 29 novembre le raccordement de son réseau de transport 500 kV au campus Colossus 2 de xAI à Memphis, ajoutant selon Elon Musk près d'1 GW de puissance supplémentaire à la centrale gaz on-site déjà en exploitation (environ 1,2 GW permis en mars 2026), aux côtés d'un important système de batteries installé par Tesla ; TVA a confirmé le raccordement et le stockage mais pas le chiffre de puissance avancé par Musk. Un exemple de sécurisation hybride de puissance (génération captive + raccordement réseau) sur un site déjà engagé.",
-      "source": "WSMV / Baxtel / Canary Media",
-      "url": "https://baxtel.com/news/tva-connects-spacex-s-colossus-2-campus-to-grid-adding-nearly-1-gw",
-      "mw": 1000,
-      "coords": [
-        35.017,
-        -90.09
-      ],
+      "title": "Allemagne : Orrön Energy obtient environ 4 GW d'offres de raccordement réseau (2,1 GW pour des data centers, 1,8 GW pour du stockage batterie) sur dix sites",
+      "region": "Europe",
+      "date": "2026-12-01",
+      "summary": "Orrön Energy a annoncé le 1er décembre avoir reçu des offres de raccordement réseau en Allemagne portant sur environ 4 GW au total (2,1 GW pour des projets data centers, 1,8 GW pour du stockage par batteries), réparties sur dix sites de 250 à 780 MW chacun, pour des mises en service à partir de 2030 ; les sites et localisations précises n'ont pas été communiqués. Il s'agit d'offres de raccordement et non de capacité construite, issues d'un premier cycle d'allocation des gestionnaires de réseau de transport allemands (Orrön y représente environ 38% des 5,6 GW de demandes data centers allouées) ; la société prépare en parallèle la cession de trois hubs énergétiques intégrés allemands totalisant 3,25 GW.",
+      "source": "ESS News / BlackRidge Research / Bebeez / EnergyNews.pro",
+      "url": "https://www.ess-news.com/2026/12/02/orron-energy-awarded-german-grid-connections-for-4-gw-of-battery-energy-storage-data-centers/",
+      "mw": 2100,
       "poweredLand": true,
-      "owners": "xAI / SpaceX (campus Colossus 2)",
-      "investors": "n.c."
-    },
-    {
-      "category": "construction",
-      "title": "Corée du Sud (Donghae, Gangwon) : GS Group lance la construction de son campus IA de 2,4 GW, synergie avec une centrale au charbon locale de 1,2 GW de sa filiale GS E&R",
-      "region": "Asie",
-      "date": "2026-11-28",
-      "summary": "GS Group a tenu le 28 novembre la cérémonie de lancement des travaux de son campus data center IA à Donghae (province de Gangwon), développé en deux phases de 1,2 GW chacune (total 2,4 GW), pour un coût de construction estimé à environ 30 000 Md₩ sur l'ensemble du projet (phase 1 ≈ 15 000 Md₩, ~11 Md$) ; GS mise sur une synergie avec une centrale au charbon de 1,2 GW déjà exploitée localement par sa filiale GS E&R. Mises en service visées à partir de 2028 (phase 1) et 2029 (pleine capacité) — un exemple de « powered land » adossé à une centrale existante, modèle proche du schéma nord-américain.",
-      "source": "Korea JoongAng Daily / Herald Corp / w.media / Baxtel",
-      "url": "https://www.koreajoongangdaily.com/business/gs-breaks-ground-on-30-trillion-won-ai-data-center-in-donghae/12995971",
-      "mw": 1200,
-      "inv": 11000,
-      "coords": [
-        37.507,
-        129.113
-      ],
-      "poweredLand": true,
-      "owners": "GS Group (GS E&R)",
+      "owners": "Orrön Energy",
       "investors": "n.c."
     },
     {
       "category": "legislation",
-      "title": "Belgique (Farciennes, Wallonie) : la Région wallonne ordonne l'arrêt du chantier du data center de Google après la révocation partielle de son permis",
+      "title": "Royaume-Uni : Ofgem chiffre à 75,8 GW la file d'attente de raccordement réseau des data centers (373 projets) et propose une caution de 237 500 à 712 500 £/MW pour écarter les projets spéculatifs",
       "region": "Europe",
-      "date": "2026-11-26",
-      "summary": "Les services d'inspection wallons ont ordonné le 26 novembre l'arrêt des travaux (environ 300 ouvriers sur site) sur le data center de Google à Farciennes, un bâtiment d'environ 3 hectares ayant continué d'être construit après la révocation en août du permis modifié qui devait faire passer le site d'un refroidissement à air à un refroidissement par eau prélevée dans la Sambre ; Google affirme que son permis initial (trois data centers refroidis à l'air) reste valide et dit avoir suspendu les travaux en attendant des clarifications, tandis que Greenpeace Belgique réclame un moratoire plus large. Un recours au Conseil d'État a été introduit par Google, avec une audience sur la demande de suspension désormais fixée au 7 janvier 2027 — un nouveau cas de foncier déjà engagé mais désormais bloqué par un désaccord réglementaire en Europe.",
-      "source": "Politico / The Next Web / DataCenterDynamics / Baxtel",
-      "url": "https://www.datacenterdynamics.com/en/news/construction-paused-at-google-data-center-in-farciennes-belgium",
-      "owners": "Google",
+      "date": "2026-12",
+      "summary": "Le régulateur britannique de l'énergie Ofgem a publié en décembre une analyse chiffrant à 75,8 GW la file d'attente de demandes de raccordement réseau des data centers au Royaume-Uni (373 projets, dont 58,3 GW en file de transport et 17,5 GW en file de distribution), dont seulement 1,7 GW (8 projets) en construction effective et 8,2 GW visant une mise en service avant 2030 ; 38 projets de 500 MW ou plus (environ 29 GW) concentrent la moitié de la demande de transport. Ofgem met en consultation une « Data Centre Commitment Fee » de 237 500 à 712 500 £/MW, remboursée à la mise sous tension et perdue en cas d'abandon anticipé, pour filtrer les projets spéculatifs et libérer de la capacité réseau pour le foncier réellement engagé.",
+      "source": "Ofgem (Queue analysis) / DataCenterDynamics / Baxtel / CryptoBriefing",
+      "url": "https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/",
+      "owners": "n.c.",
       "investors": "n.c."
+    },
+    {
+      "category": "legislation",
+      "title": "Norvège (Sirdal, Agder) : l'administrateur d'État invalide l'autorisation municipale du campus data center Tonstad de GreenScale (300 MW, ~2,4 Md€)",
+      "region": "Europe",
+      "date": "2026-11-10",
+      "summary": "L'administrateur d'État (Statsforvalteren) d'Agder a jugé invalide, le 10 novembre (révélé début décembre), l'autorisation de zonage délivrée par la municipalité de Sirdal pour le campus « Tonstad DataPark » de GreenScale (quatre bâtiments sur 42 hectares à Ertsmyra, environ 300 MW, ~2,4 Md€ soutenus notamment par l'allemand DTCP), au motif que le projet aurait dû suivre une procédure ordinaire avec étude d'impact environnemental ; selon DCD, la polémique médiatique autour d'un couple de hiboux grands-ducs n'est pas la cause du blocage. GreenScale dit rester engagée sur le projet et étudier la suite à donner. Nouveau revers réglementaire scandinave après les pauses de raccordement au Danemark, en Norvège (Statnett) et en Suède.",
+      "source": "Baxtel / DataCenterDynamics / Euronews",
+      "url": "https://baxtel.com/news/norway-state-administrator-voids-zoning-for-greenscale-s-300mw-tonstad-campus",
+      "mw": 300,
+      "inv": 2600,
+      "coords": [
+        58.67,
+        6.73
+      ],
+      "poweredLand": true,
+      "owners": "GreenScale",
+      "investors": "DTCP (Allemagne)"
     },
     {
       "category": "market",
