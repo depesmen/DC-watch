@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-25",
   "keyTakeaways": [
-    "Amazon confirme et signe un contrat de 20 ans portant sur l'intégralité des 1 872 MW de la centrale nucléaire Beaver Valley (Vistra), effectif dès janvier 2027 : le nucléaire co-localisé passe du stade exploratoire au stade contractuel pour les hyperscalers américains, tandis que l'extension SMR (960 MW, X-energy) reste une simple étude de faisabilité cofinancée, non engagée.",
-    "La Virginie du Nord confirme, pour la deuxième fois en trois semaines (après Fairfax/Lincolnia le 3 décembre), que le foncier data center approuvé ne garantit pas la puissance : le Board of Supervisors de Loudoun a maintenu le 15 décembre le refus de la sous-station 230 kV du campus Stack à Brambleton, désormais en contentieux devant la Circuit Court.",
-    "L'Europe du Nord illustre le paradoxe actuel du foncier énergisé : l'Allemagne (Orrön Energy, ~4 GW d'offres de raccordement) et la Norvège (Nscale, 360 MW au North Sea Energy Park) élargissent le pipeline de sites pré-zonés, pendant que la Norvège invalide le zonage du campus Tonstad de GreenScale (300 MW, ~2,4 Md€) et que le Royaume-Uni (Ofgem) propose une caution de 237 500 à 712 500 £/MW pour écarter les 75,8 GW de demandes de raccordement jugées largement spéculatives.",
-    "Deux échéances clés passent sans confirmation publique à ce jour : le délai d'exclusivité Google/Idea pour 50 ha supplémentaires à Feluy (expiré le 18 décembre) et la décision du gouverneur DeWine sur le HB176 de l'Ohio (à rendre avant le 28 décembre) — toujours les deux dossiers à surveiller en tout début janvier.",
-    "Veille nominative : toujours aucune actualité fraîche pour Polarise, Aurora Infra ou La Française de l'Énergie ; en parallèle, le placement obligataire de 5,25 Md$ de TeraWulf (clôture visée le 28 décembre) pour financer son campus de 401 MW loué à Anthropic à Hawesville (Kentucky) illustre la montée en puissance du financement obligataire dédié au foncier déjà énergisé et loué."
+    "La contrainte réseau américaine franchit un nouveau palier : après l'avertissement de PJM lui-même le 23 décembre sur un risque de délestage dès l'été 2027, c'est désormais son propre régulateur de marché indépendant (Monitoring Analytics) qui a demandé le 22 décembre l'arrêt pur et simple des nouveaux raccordements de data centers faute de capacité suffisante — un signal qui renforce encore la prime de valeur du foncier déjà énergisé (nucléaire, gaz captif, génération co-localisée) face au raccordement réseau classique dans le corridor PJM.",
+    "La vitesse de mise sous tension devient un argument commercial explicite et différenciant : TeraWulf livre commercialement son bâtiment CB-4 (168 MW, campus Lake Mariner) en moins de 12 mois et débloque 1,2 Md$ de soutien de crédit Google, tandis qu'AWS revendique un délai bail-à-exploitation ramené à 12 mois (contre 30 historiquement) grâce à la construction modulaire — deux signaux convergents sur l'avantage du foncier pré-industrialisé et pré-raccordé.",
+    "Plusieurs échéances clés de foncier+puissance restent en suspens à l'approche de 2027 : le délai d'appel du permis SpaceX Colossus 3 en Arizona (expiré le 24 décembre, issue non confirmée à ce jour), la décision du gouverneur DeWine sur le HB176 de l'Ohio (attendue avant le 28 décembre) et l'exclusivité foncière Google/Idea à Feluy (expirée le 18 décembre, sans communication) — trois dossiers à rouvrir en tout début janvier.",
+    "Veille nominative : toujours aucune actualité fraîche identifiable pour Polarise, Aurora Infra ou La Française de l'Énergie, y compris sur des requêtes LinkedIn ciblées ; en parallèle, le marché mondial de la colocation progresse de 18% au T3 2026 (20,3 Md$, clients hyperscale à ~42%), confirmant la pression structurelle de la demande sur le foncier déjà énergisé.",
+    "Diversification géographique confirmée en fin d'année avec l'inauguration par Otech (Omantel) de son premier data center indépendant à Nizwa (Oman), intégrant dès la conception une infrastructure solaire — nouvel exemple de marché émergent misant sur la génération captive pour sécuriser sa puissance."
   ],
   "items": [
     {
@@ -17,6 +17,28 @@
       "source": "Washington Times / Newsweek / WJLA / TechRadar",
       "url": "https://www.newsweek.com/power-grid-outage-blackout-data-centers-ai-pjm-12837681",
       "owners": "n.c.",
+      "investors": "n.c."
+    },
+    {
+      "category": "power",
+      "title": "États-Unis (réseau PJM) : le régulateur de marché indépendant Monitoring Analytics demande l'arrêt des nouveaux raccordements de data centers, faute de capacité de production suffisante",
+      "region": "Amérique du Nord",
+      "date": "2026-12-22",
+      "summary": "Monitoring Analytics, le « market monitor » indépendant du gestionnaire de réseau PJM (13 États et Washington D.C.), a demandé le 22 décembre l'arrêt des nouveaux raccordements de data centers faute de capacité de production suffisante après les dernières enchères de capacité, son président Joseph Bowring qualifiant le déficit de « blessure auto-infligée prévisible » ; les sources divergent sur l'ampleur exacte du déficit évoqué (de 6 831 MW à 16 313 MW selon les enchères citées). PJM n'a pas formellement répondu à cet appel à l'arrêt complet, son PDG David Mills rappelant que toute nouvelle demande « doit s'accompagner de nouvelle offre électrique » ; un mécanisme de file d'attente priorisant les projets apportant leur propre production serait à l'étude plutôt qu'une interdiction pure et simple. Ce signal, une semaine après l'avertissement de PJM lui-même sur un risque de délestage dès 2027, confirme l'escalade de la contrainte réseau pour tout foncier data center non déjà sécurisé en puissance dans le corridor PJM.",
+      "source": "Bloomberg Law / Oilprice / TheNextWeb / FourWeekMBA",
+      "url": "https://news.bloomberglaw.com/esg/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
+      "owners": "n.c.",
+      "investors": "n.c."
+    },
+    {
+      "category": "construction",
+      "title": "Oman (Firq, Nizwa) : Otech (Omantel) inaugure son premier data center indépendant, avec infrastructure solaire intégrée et plateforme de cloud souverain Nebula 2.0",
+      "region": "Moyen-Orient",
+      "date": "2026-12-22",
+      "summary": "Otech, filiale technologique d'Omantel, a inauguré le centre de données de Firq dans la wilaya de Nizwa (gouvernorat d'Al Dakhiliyah), présenté comme son premier data center indépendant, en présence d'un responsable de l'Oman Investment Authority ; le site intègre une infrastructure solaire dès la conception et doit héberger la plateforme de cloud souverain Nebula 2.0, destinée à permettre aux administrations et entreprises omanaises de conserver leurs données dans le pays. Ni la puissance ni le coût du site n'ont été communiqués ; ce lancement intervient en parallèle du projet de data center IA de 150 MW d'Omantel à Salalah, mené avec un consortium incluant Radiant.",
+      "source": "Oman Observer / Zawya / Otech",
+      "url": "https://www.omanobserver.om/article/1201545/oman/otech-launches-farq-data-centre-in-nizwa",
+      "owners": "Otech (Omantel)",
       "investors": "n.c."
     },
     {
@@ -169,6 +191,23 @@
       "poweredLand": true,
       "owners": "Fervo Energy",
       "investors": "US Department of Energy (prêt conditionnel) · Google (PPA ancre, option d'extension)"
+    },
+    {
+      "category": "construction",
+      "title": "États-Unis (Barker, New York) : TeraWulf livre commercialement CB-4, un bâtiment IA de 168 MW au campus Lake Mariner, loué à Fluidstack pour des charges Anthropic",
+      "region": "Amérique du Nord",
+      "date": "2026-12-16",
+      "summary": "TeraWulf a annoncé le 16 décembre la livraison commerciale complète de CB-4, un bâtiment de data center IA de 168 MW (quatre salles de 42 MW, environ 330 000 pieds carrés, refroidissement liquide) sur son campus Lake Mariner à Barker (New York), loué à Fluidstack pour héberger des charges de calcul d'Anthropic ; construit en moins de 12 mois depuis le début du gros œuvre, le bâtiment devrait générer en moyenne environ 320 M$/an de loyers sur un bail initial de 10 ans. L'achèvement des quatre salles déclenche le déblocage d'un soutien de crédit additionnel de 1,2 Md$ de Google et porte la capacité disponible du campus Lake Mariner à 270-438 MW selon les sources (écart non résolu dans la presse) ; le même design de référence doit être repris pour CB-5 sur le même site et pour le campus Justified Data Campus à Hawesville (Kentucky).",
+      "source": "DataCenterDynamics / Baxtel / Futurum Group / Financial Content",
+      "url": "https://datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus",
+      "mw": 168,
+      "coords": [
+        43.33,
+        -78.55
+      ],
+      "poweredLand": true,
+      "owners": "TeraWulf (campus Lake Mariner)",
+      "investors": "Google (soutien de crédit) · Fluidstack (locataire) · Anthropic (client final)"
     },
     {
       "category": "land",
@@ -402,6 +441,15 @@
       "investors": "Infratil"
     },
     {
+      "category": "market",
+      "title": "Marché mondial : le chiffre d'affaires de la colocation atteint 20,3 Md$ au T3 2026 (+18% sur un an), les clients hyperscale représentant environ 42% du marché",
+      "region": "Monde",
+      "date": "2026-12-08",
+      "summary": "Selon Synergy Research Group (publication du 8 décembre), le chiffre d'affaires mondial de la colocation data center a atteint 20,3 Md$ au troisième trimestre 2026, en hausse de 18% sur un an, les clients hyperscale représentant désormais environ 42% de ce marché ; JLL anticipe pour 2026 un recentrage du dealmaking vers les recapitalisations, cessions de participations partielles et coentreprises après une vague de M&A de plateformes représentant environ 300 Md$ de capitaux déployés depuis le début de l'année.",
+      "source": "Synergy Research Group / DataCenterDynamics / JLL",
+      "url": "https://datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026"
+    },
+    {
       "category": "land",
       "title": "Portugal (Abrantes, Pego) : DayOne signe un accord de 5 Md€ (5,4 Md$) pour un campus data center de 440 MW sur l'ancienne centrale à charbon de Pego",
       "region": "Europe",
@@ -533,6 +581,17 @@
       "investors": "n.c."
     },
     {
+      "category": "market",
+      "title": "États-Unis : AWS annonce avoir réduit son délai de mise en service des data centers de 30 à 12 mois grâce à la construction modulaire en usine",
+      "region": "Amérique du Nord",
+      "date": "2026-12-03",
+      "summary": "Lors du keynote AWS re:Invent du 3 décembre, le vice-président Matt Wood a indiqué qu'AWS réduit désormais à environ 12 mois le délai entre la signature d'un bail et la mise en service opérationnelle d'un data center, contre environ 30 mois historiquement, grâce à une construction modulaire où près de la moitié des travaux électriques et mécaniques est réalisée en usine ; l'entreprise vise désormais à diviser à nouveau ce délai par deux, sans date cible communiquée. Ce chiffre, non audité indépendamment, ne couvre que la phase post-signature de bail et exclut le foncier, le zonage et la sécurisation de la puissance en amont — rappel que la vitesse de mise sous tension devient un argument commercial différenciant pour les hyperscalers sur le foncier déjà énergisé.",
+      "source": "GCN / DataCenterDynamics / Baxtel / FourWeekMBA",
+      "url": "https://datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months",
+      "owners": "Amazon Web Services",
+      "investors": "n.c."
+    },
+    {
       "category": "power",
       "title": "États-Unis (Bryant Ranch, près de Midland, Texas) : Vistra, Diamondback Energy et Helix Digital Infrastructure lancent une coentreprise de 2,3 Md$ pour un « pont vers le réseau » de 486 MW sur un campus data center IA",
       "region": "Amérique du Nord",
@@ -547,33 +606,6 @@
       "investors": "Vistra (centrales) · Helix Digital Infrastructure (Nvidia · KKR · Kuwait Investment Authority)"
     },
     {
-      "category": "power",
-      "title": "États-Unis (Texas) : Williams annonce « Project Argo », une centrale gaz derrière le compteur de 2,5 GW (environ 7,4 Md$) pour un hyperscaler non identifié, livraison à partir de 2028",
-      "region": "Amérique du Nord",
-      "date": "2026-12-02",
-      "summary": "Williams Companies a annoncé le 2 décembre la signature d'accords définitifs avec un hyperscaler non identifié (noté investment-grade) pour développer « Project Argo », un projet de génération gaz derrière le compteur (behind-the-meter) de 2,5 GW au Texas incluant la construction d'infrastructures de gazoduc dédiées gérées par sa filiale Sequent Energy Management ; premier approvisionnement visé au T4 2028, montée en puissance par phases jusqu'en 2030 dans le cadre d'un contrat de 20 ans. Le coût autonome du projet est estimé à environ 7,4 Md$ par la presse spécialisée (non confirmé par Williams), qui investit au total environ 17 Md$ sur plus de 5 GW de projets de production dédiés aux data centers ; la localisation précise du site et l'identité du client restent non divulguées.",
-      "source": "Oil & Gas Journal / Power Technology / FourWeekMBA / Morningstar",
-      "url": "https://www.ogj.com/general-interest/companies/news/55423214/williams-adds-to-gas-to-power-strategy-with-25-gw-texas-project",
-      "mw": 2500,
-      "inv": 7400,
-      "poweredLand": true,
-      "owners": "n.c. (hyperscaler non identifié, site non localisé)",
-      "investors": "Williams Companies (génération et gazoduc dédiés)"
-    },
-    {
-      "category": "power",
-      "title": "Allemagne : Orrön Energy obtient environ 4 GW d'offres de raccordement réseau (2,1 GW pour des data centers, 1,8 GW pour du stockage batterie) sur dix sites",
-      "region": "Europe",
-      "date": "2026-12-01",
-      "summary": "Orrön Energy a annoncé le 1er décembre avoir reçu des offres de raccordement réseau en Allemagne portant sur environ 4 GW au total (2,1 GW pour des projets data centers, 1,8 GW pour du stockage par batteries), réparties sur dix sites de 250 à 780 MW chacun, pour des mises en service à partir de 2030 ; les sites et localisations précises n'ont pas été communiqués. Il s'agit d'offres de raccordement et non de capacité construite, issues d'un premier cycle d'allocation des gestionnaires de réseau de transport allemands (Orrön y représente environ 38% des 5,6 GW de demandes data centers allouées) ; la société prépare en parallèle la cession de trois hubs énergétiques intégrés allemands totalisant 3,25 GW.",
-      "source": "ESS News / BlackRidge Research / Bebeez / EnergyNews.pro",
-      "url": "https://www.ess-news.com/2026/12/02/orron-energy-awarded-german-grid-connections-for-4-gw-of-battery-energy-storage-data-centers/",
-      "mw": 2100,
-      "poweredLand": true,
-      "owners": "Orrön Energy",
-      "investors": "n.c."
-    },
-    {
       "category": "legislation",
       "title": "Royaume-Uni : Ofgem chiffre à 75,8 GW la file d'attente de raccordement réseau des data centers (373 projets) et propose une caution de 237 500 à 712 500 £/MW pour écarter les projets spéculatifs",
       "region": "Europe",
@@ -583,33 +615,6 @@
       "url": "https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/",
       "owners": "n.c.",
       "investors": "n.c."
-    },
-    {
-      "category": "legislation",
-      "title": "Norvège (Sirdal, Agder) : l'administrateur d'État invalide l'autorisation municipale du campus data center Tonstad de GreenScale (300 MW, ~2,4 Md€)",
-      "region": "Europe",
-      "date": "2026-11-10",
-      "summary": "L'administrateur d'État (Statsforvalteren) d'Agder a jugé invalide, le 10 novembre (révélé début décembre), l'autorisation de zonage délivrée par la municipalité de Sirdal pour le campus « Tonstad DataPark » de GreenScale (quatre bâtiments sur 42 hectares à Ertsmyra, environ 300 MW, ~2,4 Md€ soutenus notamment par l'allemand DTCP), au motif que le projet aurait dû suivre une procédure ordinaire avec étude d'impact environnemental ; selon DCD, la polémique médiatique autour d'un couple de hiboux grands-ducs n'est pas la cause du blocage. GreenScale dit rester engagée sur le projet et étudier la suite à donner. Nouveau revers réglementaire scandinave après les pauses de raccordement au Danemark, en Norvège (Statnett) et en Suède.",
-      "source": "Baxtel / DataCenterDynamics / Euronews",
-      "url": "https://baxtel.com/news/norway-state-administrator-voids-zoning-for-greenscale-s-300mw-tonstad-campus",
-      "mw": 300,
-      "inv": 2600,
-      "coords": [
-        58.67,
-        6.73
-      ],
-      "poweredLand": true,
-      "owners": "GreenScale",
-      "investors": "DTCP (Allemagne)"
-    },
-    {
-      "category": "market",
-      "title": "France (Île-de-France) : l'Institut Paris Région anticipe une puissance data centers multipliée par 6 à 8 d'ici 2040, l'énergie devient le critère clé d'implantation",
-      "region": "France",
-      "date": "2026-11",
-      "summary": "Une note rapide de l'Institut Paris Région publiée en novembre projette une hausse de la puissance installée des data centers franciliens d'environ 1 GW en 2025 à 6,5-8 GW en 2040, et une consommation passant de 1,7 TWh (2022) à environ 8,2 TWh en 2035 ; l'institut souligne que les data centers n'utilisent en moyenne que 20 à 40% de la puissance à laquelle ils sont raccordés et que la disponibilité du raccordement électrique devient le critère décisif d'implantation, RTE recensant fin 2025 environ 640 MW déjà raccordés sur 6 sites et près de 8 GW de raccordements en cours sur une cinquantaine de sites en Île-de-France.",
-      "source": "Institut Paris Région / Banque des Territoires / Les Énergies Renouvelables",
-      "url": "https://www.banquedesterritoires.fr/linstitut-paris-region-alerte-sur-lexplosion-des-besoins-electriques-des-datacenters-franciliens"
     },
     {
       "category": "land",
