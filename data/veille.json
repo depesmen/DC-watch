@@ -1,13 +1,27 @@
 {
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-28",
   "keyTakeaways": [
-    "La contrainte réseau américaine franchit un nouveau palier : après l'avertissement de PJM lui-même le 23 décembre sur un risque de délestage dès l'été 2027, c'est désormais son propre régulateur de marché indépendant (Monitoring Analytics) qui a demandé le 22 décembre l'arrêt pur et simple des nouveaux raccordements de data centers faute de capacité suffisante — un signal qui renforce encore la prime de valeur du foncier déjà énergisé (nucléaire, gaz captif, génération co-localisée) face au raccordement réseau classique dans le corridor PJM.",
-    "La vitesse de mise sous tension devient un argument commercial explicite et différenciant : TeraWulf livre commercialement son bâtiment CB-4 (168 MW, campus Lake Mariner) en moins de 12 mois et débloque 1,2 Md$ de soutien de crédit Google, tandis qu'AWS revendique un délai bail-à-exploitation ramené à 12 mois (contre 30 historiquement) grâce à la construction modulaire — deux signaux convergents sur l'avantage du foncier pré-industrialisé et pré-raccordé.",
-    "Plusieurs échéances clés de foncier+puissance restent en suspens à l'approche de 2027 : le délai d'appel du permis SpaceX Colossus 3 en Arizona (expiré le 24 décembre, issue non confirmée à ce jour), la décision du gouverneur DeWine sur le HB176 de l'Ohio (attendue avant le 28 décembre) et l'exclusivité foncière Google/Idea à Feluy (expirée le 18 décembre, sans communication) — trois dossiers à rouvrir en tout début janvier.",
-    "Veille nominative : toujours aucune actualité fraîche identifiable pour Polarise, Aurora Infra ou La Française de l'Énergie, y compris sur des requêtes LinkedIn ciblées ; en parallèle, le marché mondial de la colocation progresse de 18% au T3 2026 (20,3 Md$, clients hyperscale à ~42%), confirmant la pression structurelle de la demande sur le foncier déjà énergisé.",
-    "Diversification géographique confirmée en fin d'année avec l'inauguration par Otech (Omantel) de son premier data center indépendant à Nizwa (Oman), intégrant dès la conception une infrastructure solaire — nouvel exemple de marché émergent misant sur la génération captive pour sécuriser sa puissance."
+    "Le déficit record de l'enchère de capacité PJM 2029/2030 (16 313 MW, prix plafonnés) et la plainte déposée auprès de la FERC par 14 États et Washington D.C. contre la gouvernance de PJM confirment l'escalade de la crise réseau américaine, qui pousse les opérateurs IA vers des modèles de « powered land » clé en main — à l'image du bail New Era Energy & Digital (5,2 Md$, 180 MW, Texas) — plutôt que vers le raccordement réseau classique.",
+    "La contrainte réseau se mondialise au-delà des États-Unis : le Japon finalise un plan visant 30 GW d'infrastructure électrique nouvelle d'ici 2035, la Malaisie prévoit de reprendre les allocations de puissance des projets sans client confirmé (« demande fantôme »), et le Royaume-Uni voit Microsoft se retirer d'un site Nscale faute de capacité réseau avant les années 2030 — autant de signaux renforçant la prime du foncier déjà énergisé sur le foncier simplement raccordable.",
+    "En Virginie, la fin d'année 2026 est marquée par la multiplication des pauses locales (Loudoun, Fairfax, Prince William) en amont d'un débat sur un moratoire à l'échelle de l'État dès janvier 2027 ; le foncier data center approuvé sans puissance sécurisée reste le point de blocage numéro un du marché américain, et plusieurs échéances de foncier+puissance restent en suspens (appel Colossus 3 en Arizona, décision DeWine sur l'Ohio HB176, exclusivité Google/Idea à Feluy) sans issue confirmée à ce jour.",
+    "Le capital continue de cibler spécifiquement le foncier et l'infrastructure électrique plutôt que les seuls bâtiments : Morgan Stanley Infrastructure Partners engage jusqu'à 600 M$ dans Colovore pour financer foncier et puissance sur quatre marchés américains, tandis qu'en Océanie Goodman Group et Digital Realty portent à 19,9% leur participation conjointe dans NEXTDC pour consolider une plateforme existante plutôt que bâtir from scratch.",
+    "Veille nominative : toujours aucune actualité fraîche identifiable pour Polarise (dernier projet connu : Amberg, Bavière), Aurora Infra ou La Française de l'Énergie, y compris sur des requêtes LinkedIn ciblées ; diversification géographique continue vers des marchés émergents misant sur la production électrique existante pour sécuriser la puissance (Hyundai à Saemangeum, ADC en Albanie)."
   ],
   "items": [
+    {
+      "category": "land",
+      "title": "États-Unis (comté de Cochise, Arizona) : le délai d'appel contre l'approbation du permis SpaceX « Colossus 3 » a expiré le 24 décembre, sans confirmation publique de l'issue",
+      "region": "Amérique du Nord",
+      "date": "2026-12-24",
+      "summary": "Les opposants au campus data center SpaceX « Colossus 3 » (environ 1 300 acres, 6 GW, ~50 Md$) disposaient jusqu'au 24 décembre 17h pour déposer un appel devant le Board of Supervisors du comté de Cochise contre l'approbation du permis d'usage spécifique votée 7-2 le 9 décembre par la commission de planification ; la presse locale anticipait au moins un dépôt de dernière minute par la coalition No Cochise Data Centers (qui a mandaté un avocat), mais aucune source n'a confirmé à ce jour si un appel a effectivement été déposé. Quelle que soit l'issue, une approbation du Board of Supervisors et un accord de développement contraignant restent nécessaires avant tout début de construction.",
+      "source": "KJZZ / AZFamily / Value Add Pulse",
+      "url": "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+      "mw": 6000,
+      "inv": 50000,
+      "poweredLand": true,
+      "owners": "Tombstone Resources LLC (lien SpaceX rapporté localement, non confirmé officiellement)",
+      "investors": "n.c."
+    },
     {
       "category": "power",
       "title": "États-Unis : PJM avertit qu'il pourrait devoir délester des data centers dès l'été 2027 pour éviter des coupures tournantes sur 13 États et Washington D.C.",
@@ -20,26 +34,42 @@
       "investors": "n.c."
     },
     {
+      "category": "land",
+      "title": "Australie (Geraldton, Australie-Occidentale) : Sovereign Green Compute dévoile un projet de campus IA hors réseau pouvant atteindre 1,2 GW, sur un terrain déjà sécurisé",
+      "region": "Océanie",
+      "date": "2026-12-23",
+      "summary": "Le développeur Sovereign Green Compute a annoncé le 23 décembre un projet de campus IA hors réseau (« off-grid ») dans le Mid West de l'Australie-Occidentale, près de Geraldton, avec une capacité IT potentielle à terme de 1,2 GW et une première phase de 135 MW visée pour 2029 ; le développeur indique avoir sécurisé un accord foncier mais n'a communiqué ni la capacité de génération, ni les spécifications de stockage par batteries, ni les modalités de raccordement. Le projet s'inscrit dans le nouveau cadre d'attentes de l'État d'Australie-Occidentale pour les data centers (énergie renouvelable, stabilité réseau, usage durable de l'eau).",
+      "source": "W.Media / Construction Review Online / DataCenterDynamics",
+      "url": "https://w.media/sovereign-green-compute-plans-up-to-1-2gw-ai-campus-in-western-australia/",
+      "mw": 1200,
+      "poweredLand": true,
+      "owners": "Sovereign Green Compute",
+      "investors": "n.c."
+    },
+    {
       "category": "power",
-      "title": "États-Unis (réseau PJM) : le régulateur de marché indépendant Monitoring Analytics demande l'arrêt des nouveaux raccordements de data centers, faute de capacité de production suffisante",
+      "title": "États-Unis (réseau PJM) : l'enchère de capacité 2029/2030 affiche un déficit record de 16 313 MW, plus du double des deux enchères précédentes, prix plafonnés à 337,83 $/MW-jour",
       "region": "Amérique du Nord",
       "date": "2026-12-22",
-      "summary": "Monitoring Analytics, le « market monitor » indépendant du gestionnaire de réseau PJM (13 États et Washington D.C.), a demandé le 22 décembre l'arrêt des nouveaux raccordements de data centers faute de capacité de production suffisante après les dernières enchères de capacité, son président Joseph Bowring qualifiant le déficit de « blessure auto-infligée prévisible » ; les sources divergent sur l'ampleur exacte du déficit évoqué (de 6 831 MW à 16 313 MW selon les enchères citées). PJM n'a pas formellement répondu à cet appel à l'arrêt complet, son PDG David Mills rappelant que toute nouvelle demande « doit s'accompagner de nouvelle offre électrique » ; un mécanisme de file d'attente priorisant les projets apportant leur propre production serait à l'étude plutôt qu'une interdiction pure et simple. Ce signal, une semaine après l'avertissement de PJM lui-même sur un risque de délestage dès 2027, confirme l'escalade de la contrainte réseau pour tout foncier data center non déjà sécurisé en puissance dans le corridor PJM.",
-      "source": "Bloomberg Law / Oilprice / TheNextWeb / FourWeekMBA",
-      "url": "https://news.bloomberglaw.com/esg/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
+      "summary": "PJM Interconnection a annoncé le 22 décembre que son enchère de capacité 2029/2030 (Base Residual Auction) n'a sécurisé que 131 466 MW contre une exigence de fiabilité de 147 779 MW, soit un déficit de 16 313 MW — plus du double du déficit des deux enchères précédentes et le plus important de l'histoire de PJM ; les prix ont atteint le plafond fédéral de 337,83 $/MW-jour. PJM prévoit une pointe de demande de 171,9 GW pour 2029/2030, en grande partie tirée par les data centers. Le gouverneur de Pennsylvanie Josh Shapiro a cité ce chiffre à l'appui de la plainte déposée auprès de la FERC par 14 États et le district de Columbia contre la gouvernance de PJM.",
+      "source": "Power Magazine / Utility Dive / Data Center Knowledge",
+      "url": "https://www.datacenterknowledge.com/ai-data-centers/pjm-auction-falls-16-3-gw-short-of-needed-power-as-data-center-demand-grows",
       "owners": "n.c.",
       "investors": "n.c."
     },
     {
-      "category": "construction",
-      "title": "Oman (Firq, Nizwa) : Otech (Omantel) inaugure son premier data center indépendant, avec infrastructure solaire intégrée et plateforme de cloud souverain Nebula 2.0",
-      "region": "Moyen-Orient",
+      "category": "land",
+      "title": "États-Unis (comté d'Ector, Texas) : New Era Energy & Digital signe un bail de 15 ans à 5,2 Md$ portant sur 180 MW de foncier déjà énergisé, loué à une société d'IA non identifiée",
+      "region": "Amérique du Nord",
       "date": "2026-12-22",
-      "summary": "Otech, filiale technologique d'Omantel, a inauguré le centre de données de Firq dans la wilaya de Nizwa (gouvernorat d'Al Dakhiliyah), présenté comme son premier data center indépendant, en présence d'un responsable de l'Oman Investment Authority ; le site intègre une infrastructure solaire dès la conception et doit héberger la plateforme de cloud souverain Nebula 2.0, destinée à permettre aux administrations et entreprises omanaises de conserver leurs données dans le pays. Ni la puissance ni le coût du site n'ont été communiqués ; ce lancement intervient en parallèle du projet de data center IA de 150 MW d'Omantel à Salalah, mené avec un consortium incluant Radiant.",
-      "source": "Oman Observer / Zawya / Otech",
-      "url": "https://www.omanobserver.om/article/1201545/oman/otech-launches-farq-data-centre-in-nizwa",
-      "owners": "Otech (Omantel)",
-      "investors": "n.c."
+      "summary": "La filiale de New Era Energy & Digital a signé le 22 décembre un bail de 15 ans d'une valeur d'environ 5,2 Md$ portant sur la première phase (180 MW) de son campus du comté d'Ector (Texas) avec une société d'intelligence artificielle non nommée ; selon le modèle de New Era, le bailleur fournit le foncier, l'infrastructure électrique et les plateformes prêtes à l'emploi tout en conservant les équipements haute et moyenne tension, le locataire achetant et exploitant son propre matériel de calcul modulaire — le locataire paie un loyer même si ses serveurs restent inactifs. Exemple emblématique du modèle de « powered land » loué clé en main à un opérateur IA.",
+      "source": "Blockspace Media / Tech Times / dossier SEC",
+      "url": "https://blockspace.media/insight/new-era-texas-ai-lease/",
+      "mw": 180,
+      "inv": 5200,
+      "poweredLand": true,
+      "owners": "New Era Energy & Digital",
+      "investors": "n.c. (locataire IA non identifié)"
     },
     {
       "category": "construction",
@@ -95,19 +125,36 @@
       "investors": "Google (garant du bail, non des obligations) · porteurs des obligations Raylan Finance (non nommés)"
     },
     {
-      "category": "construction",
-      "title": "Uruguay (Canelones) : Google met en service son data center « Los Teros » de 850 M$, deuxième site du groupe en Amérique latine",
-      "region": "Amérique du Sud",
-      "date": "2026-12-19",
-      "summary": "Google a annoncé le 19 décembre la mise en service de son data center « Los Teros » au Parque de las Ciencias de Canelones (Uruguay), pour un investissement supérieur à 850 M$ incluant foncier, construction, énergie et installations associées ; c'est le deuxième site du groupe en Amérique latine. Le projet, dont la construction avait démarré en 2024, avait été retardé par les inquiétudes du ministère de l'Environnement uruguayen sur l'usage de l'eau potable pour le refroidissement (jusqu'à 7,6 millions de litres/jour) ; Google indique une alimentation électrique à plus de 90% renouvelable mais n'a communiqué ni puissance installée ni PUE.",
-      "source": "Google (blog officiel) / Data Center Dynamics / Mobile World Live",
-      "url": "https://datacenterdynamics.com/en/news/google-launches-850m-data-center-in-uruguay",
-      "inv": 850,
-      "coords": [
-        -34.77,
-        -56.02
-      ],
-      "owners": "Google",
+      "category": "legislation",
+      "title": "États-Unis (Vineland, New Jersey) : DataOne accepte un règlement de 1,97 M$ avec le New Jersey après des violations de permis sur 58 générateurs gaz non autorisés",
+      "region": "Amérique du Nord",
+      "date": "2026-12-21",
+      "summary": "Le gouvernement du New Jersey a annoncé le 21 décembre un règlement avec l'opérateur de data center DataOne (site loué à Nebius à Vineland) portant sur 1,97 M$ (486 000 $ d'amende au titre du Air Pollution Control Act, plus environ 1,485 M$ de projets de mitigation locale), après la découverte de 58 générateurs gaz mobiles exploités sans permis ; DataOne doit retirer les générateurs d'ici le 16 avril sous peine de pénalités de 10 000 $/jour/générateur. Des riverains poursuivent par ailleurs DataOne et Nebius pour nuisances sonores.",
+      "source": "Bureau du gouverneur du New Jersey / New Jersey Monitor / Baxtel",
+      "url": "https://www.nj.gov/governor/news/2026/20261221b.shtml",
+      "owners": "DataOne (site loué à Nebius)",
+      "investors": "n.c."
+    },
+    {
+      "category": "legislation",
+      "title": "États-Unis (Virginie) : le marché des data centers termine 2026 sous le poids de pauses locales croissantes (Loudoun, Fairfax, Prince William), en amont d'un débat sur un moratoire à l'échelle de l'État en janvier 2027",
+      "region": "Amérique du Nord",
+      "date": "2026-12-21",
+      "summary": "La Virginie termine 2026 avec un nombre croissant de pauses et refus locaux sur les data centers et leurs sous-stations, alors que plusieurs propositions de moratoire doivent être examinées par l'Assemblée générale en janvier 2027, dont un texte de la sénatrice Russet Perry prévoyant un moratoire de trois ans ; la gouverneure Abigail Spanberger soutient un renforcement de l'encadrement sans aller jusqu'à un moratoire complet, et son décret exécutif n°22 n'en prévoit pas. Prince William County a mis fin au droit de construire par défaut dans sa zone dédiée aux data centers et réduit son périmètre d'environ 62%.",
+      "source": "Baxtel / Virginia Mercury / Daily Signal",
+      "url": "https://baxtel.com/news/virginia-data-center-market-enters-2027-under-local-pauses-and-bans",
+      "owners": "n.c.",
+      "investors": "n.c."
+    },
+    {
+      "category": "power",
+      "title": "Japon : le plan « Power GX » finalisé vise environ 30 GW d'infrastructure électrique supplémentaire d'ici 2035 pour absorber plus de 20 GW de nouvelle demande data center IA",
+      "region": "Asie",
+      "date": "2026-12-21",
+      "summary": "Le gouvernement japonais a finalisé le 21 décembre sa stratégie « Power GX », qui vise environ 15 GW d'infrastructure électrique supplémentaire d'ici 2031 et le double, soit environ 30 GW, d'ici 2035, pour accompagner plus de 20 GW de nouvelle demande de data centers IA ; la capacité domestique actuelle de data centers est estimée à seulement 3-4 GW. L'État prévoit d'orienter les nouveaux projets vers les régions disposant de capacité réseau disponible, notamment à proximité de centrales existantes, la contrainte d'alimentation restant le principal goulot d'étranglement.",
+      "source": "bebeez / Inspenet / book.st-hakky",
+      "url": "https://bebeez.eu/2026/12/23/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
+      "owners": "n.c.",
       "investors": "n.c."
     },
     {
@@ -138,6 +185,43 @@
       "investors": "n.c."
     },
     {
+      "category": "market",
+      "title": "États-Unis : Morgan Stanley Infrastructure Partners engage jusqu'à 600 M$ en capital préférentiel dans Colovore pour financer foncier, puissance et construction à Reno, Chicago, Austin et Dallas-Fort Worth",
+      "region": "Amérique du Nord",
+      "date": "2026-12-18",
+      "summary": "Morgan Stanley Infrastructure Partners a annoncé le 18 décembre un investissement en capital préférentiel pouvant atteindre 600 M$ dans Colovore, développeur-exploitant de data centers à refroidissement liquide pour charges IA (densités supérieures à 600 kW par baie, refroidissement en circuit fermé sans évaporation) ; les fonds, débloqués par tranches, financeront l'acquisition de foncier, l'infrastructure électrique et la construction à Reno, Chicago, Austin et Dallas-Fort Worth. L'actionnaire majoritaire King Street Capital Management investit des capitaux additionnels en parallèle ; conditions de valorisation non communiquées.",
+      "source": "Morgan Stanley (communiqué) / Baxtel",
+      "url": "https://baxtel.com/news/morgan-stanley-infrastructure-partners-commits-up-to-600m-to-colovore",
+      "inv": 600,
+      "poweredLand": true,
+      "owners": "Colovore (King Street Capital Management, actionnaire majoritaire)",
+      "investors": "Morgan Stanley Infrastructure Partners"
+    },
+    {
+      "category": "construction",
+      "title": "États-Unis (Carson City, Nevada) : eBay annonce un data center propriétaire de 24,9 MW à refroidissement sans eau, financé par un investissement propre en infrastructure électrique et hydraulique",
+      "region": "Amérique du Nord",
+      "date": "2026-12-18",
+      "summary": "eBay a annoncé mi-décembre un data center de 24,9 MW à Carson City (Nevada), réservé à son usage propre (aucune capacité revendue ou louée), utilisant un refroidissement sans eau et une électricité associée à des achats d'énergie renouvelable ; l'entreprise finance environ 4,2 km de nouvelles conduites d'utilité publique et un réservoir d'eau de 3 millions de gallons, construction visée début 2027. Des questions locales subsistent : Carson City n'a pas de code spécifique aux data centers (classement en zone entrepôt) et la ville n'a plus de directeur de l'urbanisme depuis le 10 novembre.",
+      "source": "Fox5 Vegas / DataCenterDynamics / Baxtel",
+      "url": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/",
+      "mw": 25,
+      "owners": "eBay",
+      "investors": "n.c."
+    },
+    {
+      "category": "construction",
+      "title": "Corée du Sud (Saemangeum) : Hyundai Motor Group relève à environ 10 000 Md KRW (7,4 Md$) son projet de data center IA, avec 5 100 Md KRW de financement externe à sécuriser",
+      "region": "Asie",
+      "date": "2026-12-18",
+      "summary": "Hyundai Motor Group a annoncé le 18 décembre avoir relevé le budget de son data center IA hyperscale du complexe industriel national de Saemangeum à environ 10 000 Md KRW (~7,4 Md$), contre 5 800 Md KRW auparavant, dont 4 900 Md KRW financés en propre et 5 100 Md KRW à lever auprès d'investisseurs externes non identifiés à ce stade ; HMG AI Data Center construira l'infrastructure et HMG AI Factory fournira les ressources de calcul GPU pour entraîner les technologies de conduite autonome et de robotique du groupe (jusqu'à 50 000 GPU visés). Début de construction prévu en mars 2027, sous réserve des autorisations.",
+      "source": "Korea Times / AIWeekly / FourWeekMBA",
+      "url": "https://aiweekly.co/alerts/hyundai-raises-saemangeum-ai-data-center-plan-to-739b",
+      "inv": 7400,
+      "owners": "Hyundai Motor Group (HMG AI Data Center / HMG AI Factory)",
+      "investors": "n.c. (5 100 Md KRW de financement externe à sécuriser, investisseurs non nommés)"
+    },
+    {
       "category": "legislation",
       "title": "États-Unis (Ohio) : la Legislature adopte le House Bill 176 (qui intègre le HB 646) plafonnant à 50% les abattements de taxe foncière locale des data centers ; le texte est sur le bureau du gouverneur DeWine",
       "region": "Amérique du Nord",
@@ -160,6 +244,17 @@
       "poweredLand": true,
       "owners": "BorderPlex Digital Assets / Stack Infrastructure (site) · Oracle (exploitant, locataire OpenAI)",
       "investors": "Energy Transfer (gazoduc Green Chile)"
+    },
+    {
+      "category": "legislation",
+      "title": "États-Unis : 14 États et Washington D.C., menés par la Pennsylvanie, déposent une plainte auprès de la FERC pour réformer la gouvernance de PJM face à la pression des data centers",
+      "region": "Amérique du Nord",
+      "date": "2026-12-17",
+      "summary": "Le gouverneur de Pennsylvanie Josh Shapiro a mené une coalition bipartisane de 14 États et du district de Columbia (dont le Maryland, via le gouverneur Wes Moore) dans une plainte formelle déposée auprès de la FERC demandant une réforme structurelle de la gouvernance de PJM Interconnection, les États reprochant à PJM de ne leur donner aucun pouvoir de proposition ni de vote sur son conseil d'administration ; la demande intervient alors que la croissance de la demande des data centers est identifiée comme le principal facteur de tension sur les enchères de capacité. PJM a indiqué accueillir favorablement un règlement rapide du différend par la FERC.",
+      "source": "Bureau du gouverneur de Pennsylvanie / Daily Record / WPXI",
+      "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov--shapiro-leads-lawsuit-to-reform-pjm-and-protect-67-million-",
+      "owners": "n.c.",
+      "investors": "n.c."
     },
     {
       "category": "legislation",
@@ -294,19 +389,6 @@
     },
     {
       "category": "power",
-      "title": "Corée du Sud (Busan) : l'extension de 125 MW du data center IA de Microsoft échoue à l'évaluation d'impact réseau, un transfert vers le Japon envisagé",
-      "region": "Asie",
-      "date": "2026-12-13",
-      "summary": "Selon Hankyung (13 décembre), le projet de troisième phase (125 MW) du campus Microsoft à Busan (Gangseo-gu) n'a pas passé l'évaluation d'impact sur le réseau électrique coréen (Power System Impact Assessment, entrée en vigueur en novembre, notation sur 100 points dont 55 liés aux conditions techniques réseau — 19 projets sur 27 évalués auraient échoué jusqu'en juin) ; Microsoft envisagerait un transfert vers le Japon, sans confirmation officielle au-delà d'un commentaire général sur une « croissance responsable ». Signal supplémentaire de la contrainte réseau comme facteur disqualifiant pour le foncier non encore sécurisé en Asie du Nord-Est.",
-      "source": "Hankyung (via Korea Herald / FourWeekMBA) / Baxtel",
-      "url": "https://fourweekmba.com/ai-microsoft-said-to-weigh-japan-as-125mw-busan-build-stalls/",
-      "mw": 125,
-      "poweredLand": true,
-      "owners": "Microsoft",
-      "investors": "n.c."
-    },
-    {
-      "category": "power",
       "title": "États-Unis (Texas) : la PUCT approuve le 11 décembre l'accord AWS-Vistra permettant à Amazon de tirer jusqu'à 1,2 GW en direct de la centrale nucléaire de Comanche Peak",
       "region": "Amérique du Nord",
       "date": "2026-12-11",
@@ -338,6 +420,17 @@
       ],
       "poweredLand": true,
       "owners": "Hetlandsskogen AS · Dalane Energi · commune de Bjerkreim (foncier) ; Nscale (droit d'acquisition)",
+      "investors": "n.c."
+    },
+    {
+      "category": "legislation",
+      "title": "Malaisie : le gouvernement prévoit de reprendre les allocations de puissance réseau des data centers sans client confirmé, face à une « demande fantôme » pouvant atteindre 23 GW de projets annoncés",
+      "region": "Asie",
+      "date": "2026-12-10",
+      "summary": "Le président de la MIDA, Tengku Zafrul Aziz, a annoncé le 10 décembre que la Malaisie prévoit de reprendre les allocations électriques des promoteurs de data centers incapables de démontrer des clients signés, pour contrer une « demande fantôme » alors que la capacité planifiée dans le pays pourrait atteindre environ 23 GW sur dix ans (contre environ 1 GW opérationnel et 3 GW en construction selon SEAFIC) ; un système de notation priorisera les projets apportant le plus de retombées économiques. La mesure s'accompagne d'une hausse des frais de raccordement (jusqu'à 89,64 RM/kW contre 8,50 RM/kW) et d'une obligation de 30% d'approvisionnement renouvelable introduite en octobre.",
+      "source": "Reuters (via The Edge Malaysia) / Business Today / DataCenterDynamics",
+      "url": "https://theedgemalaysia.com/node/829204",
+      "owners": "n.c.",
       "investors": "n.c."
     },
     {
@@ -377,40 +470,6 @@
     },
     {
       "category": "land",
-      "title": "États-Unis (Carbon, comté d'Eastland, Texas) : OpenAI chiffre à au moins 8 Md$ (deux phases) son « Project Primrose » sur le ranch Wilks (3 500 acres), accord non encore signé",
-      "region": "Amérique du Nord",
-      "date": "2026-12-09",
-      "summary": "OpenAI a précisé début décembre son « Project Primrose » : au moins deux data centers sur un site d'environ 3 500 acres loué à la famille Wilks (fracking) dans le comté d'Eastland, près de Carbon, pour un investissement minimal de 8 Md$ (au moins 4 Md$ par phase sur deux phases) selon le projet d'accord d'exonération fiscale publié par le comté — ce chiffre est un seuil plancher contractuel et non un engagement de dépense ferme, OpenAI précisant qu'aucun accord définitif n'est signé. Une réunion publique (« open house ») s'est tenue le 8 décembre à Eastland ; OpenAI promet un refroidissement en circuit fermé mais n'a pas communiqué sur la source d'alimentation électrique. Ce serait le quatrième grand campus texan d'OpenAI ; la gouverneure élue Gina Hinojosa a promis un moratoire sur les nouvelles autorisations de data centers dès son entrée en fonction le 19 janvier 2027.",
-      "source": "Newsweek / Construction Review Online / Blackridge Research",
-      "url": "https://www.blackridgeresearch.com/news-releases/openai-proposes-two-new-data-centers-near-carbon-sparking-mixed-reactions-in-eastland-county-us",
-      "inv": 8000,
-      "coords": [
-        32.2459,
-        -98.8364
-      ],
-      "poweredLand": true,
-      "owners": "OpenAI (bail foncier auprès de la famille Wilks)",
-      "investors": "n.c."
-    },
-    {
-      "category": "power",
-      "title": "Nouvelle-Zélande (Makarewa, Southland) : Datagrid signe un accord de raccordement avec Transpower pour une sous-station dédiée à son campus de 300 MW, décision finale d'investissement toujours en attente",
-      "region": "Océanie",
-      "date": "2026-12-09",
-      "summary": "Datagrid a signé le 9 décembre un accord de développement avec le gestionnaire de réseau Transpower pour une nouvelle sous-station dédiée à son campus prévu de 300 MW à Makarewa (région de Southland), avec une capacité de raccordement de conception de 360 MVA en conditions N-1 ; le début des travaux sur site est visé début 2027, la mise en service du premier transformateur fin 2027 et de la sous-station complète en 2028. Le projet dispose déjà d'un permis d'aménagement (resource consent, confirmé le 26 novembre par Meridian Energy) mais reste subordonné à une décision finale d'investissement de Datagrid, non encore prise.",
-      "source": "W.Media / Baxtel / Unite.ai",
-      "url": "https://w.media/datagrid-signs-transpower-agreement-for-360mva-grid-connection/",
-      "mw": 300,
-      "coords": [
-        -46.317,
-        168.277
-      ],
-      "poweredLand": true,
-      "owners": "Datagrid",
-      "investors": "n.c. (Transpower : sous-station réseau)"
-    },
-    {
-      "category": "land",
       "title": "Allemagne (Neuss, Rhénanie) : Digital Realty acquiert 65 acres sur le site aluminium de Speira pour un campus pouvant atteindre 264 MW",
       "region": "Europe",
       "date": "2026-12-08",
@@ -441,15 +500,6 @@
       "investors": "Infratil"
     },
     {
-      "category": "market",
-      "title": "Marché mondial : le chiffre d'affaires de la colocation atteint 20,3 Md$ au T3 2026 (+18% sur un an), les clients hyperscale représentant environ 42% du marché",
-      "region": "Monde",
-      "date": "2026-12-08",
-      "summary": "Selon Synergy Research Group (publication du 8 décembre), le chiffre d'affaires mondial de la colocation data center a atteint 20,3 Md$ au troisième trimestre 2026, en hausse de 18% sur un an, les clients hyperscale représentant désormais environ 42% de ce marché ; JLL anticipe pour 2026 un recentrage du dealmaking vers les recapitalisations, cessions de participations partielles et coentreprises après une vague de M&A de plateformes représentant environ 300 Md$ de capitaux déployés depuis le début de l'année.",
-      "source": "Synergy Research Group / DataCenterDynamics / JLL",
-      "url": "https://datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026"
-    },
-    {
       "category": "land",
       "title": "Portugal (Abrantes, Pego) : DayOne signe un accord de 5 Md€ (5,4 Md$) pour un campus data center de 440 MW sur l'ancienne centrale à charbon de Pego",
       "region": "Europe",
@@ -469,38 +519,6 @@
     },
     {
       "category": "land",
-      "title": "États-Unis (Rincon, Géorgie) : Google achète près de 800 acres pour un possible campus data center, à proximité du site « Project Camellia » d'OpenAI (20 Md$)",
-      "region": "Amérique du Nord",
-      "date": "2026-12-05",
-      "summary": "Google a confirmé évaluer un campus data center sur un site industriel de près de 800 acres acquis à Rincon (Effingham County, Géorgie), à proximité du campus « Project Camellia » d'OpenAI (environ 20 Md$, 1 400 acres, Savannah Gateway Industrial Hub) ; le maire de Rincon, Kevin Exley, dit vouloir plus de transparence que lors du dossier OpenAI, sans que Google n'ait communiqué de calendrier, d'emploi ou de puissance. Un deuxième grand projet qui confirme l'attractivité du couloir industriel ferroviaire et portuaire de la côte géorgienne pour le foncier déjà aménagé.",
-      "source": "GPB News / WTOC / Atlanta Journal-Constitution",
-      "url": "https://gpb.org/news/2026/12/05/google-buys-nearly-800-acres-for-data-center-in-rincon-near-openais-the-mayor-says",
-      "coords": [
-        32.296,
-        -81.236
-      ],
-      "poweredLand": true,
-      "owners": "Google (foncier, acquisition confirmée)",
-      "investors": "n.c."
-    },
-    {
-      "category": "construction",
-      "title": "États-Unis (Coal City, Illinois) : les commissaires à l'urbanisme recommandent l'approbation du campus data center d'Aligned (11 bâtiments, 300 acres, sous-station ComEd dédiée)",
-      "region": "Amérique du Nord",
-      "date": "2026-12-05",
-      "summary": "Les commissaires à l'urbanisme de Coal City (comté de Grundy, Illinois) ont recommandé le 5 décembre l'approbation du plan d'aménagement du campus data center d'Aligned Data Centers (« Project Star »), un projet de 11 bâtiments sur environ 300 acres dans le parc industriel local, intégrant une sous-station électrique dédiée dont ComEd serait propriétaire et exploitant, raccordée aux lignes de transport 345 kV déjà présentes sur le site industriel (positionné depuis 2009 pour l'accueil de grandes charges électriques) ; le dossier passe désormais devant le conseil municipal. Nouvel exemple de foncier industriel pré-raccordé mobilisé dans le corridor data center de Chicago/Illinois du Nord.",
-      "source": "Shaw Local / Morris Herald-News",
-      "url": "https://www.shawlocal.com/morris-herald-news/2026/12/05/plan-commissioners-recommend-plans-for-coal-city-data-center/",
-      "coords": [
-        41.288,
-        -88.283
-      ],
-      "poweredLand": true,
-      "owners": "Aligned Data Centers",
-      "investors": "n.c. (ComEd : sous-station dédiée)"
-    },
-    {
-      "category": "land",
       "title": "États-Unis (comté de Milam/Lee, Texas) : SoftBank dépose une demande de permis air TCEQ pour son campus data center « Southridge » sur l'ancien site industriel de l'aluminerie Alcoa",
       "region": "Amérique du Nord",
       "date": "2026-12-05",
@@ -514,36 +532,6 @@
       "poweredLand": true,
       "owners": "SoftBank / SB Energy (via entités foncières sur l'ancien site Alcoa « Sandow Lakes Ranch »)",
       "investors": "n.c."
-    },
-    {
-      "category": "land",
-      "title": "États-Unis (Fairfax County, Virginie) : la commission d'urbanisme rejette à l'unanimité la sous-station électrique de 230 kV de Dominion destinée à un data center à Lincolnia",
-      "region": "Amérique du Nord",
-      "date": "2026-12-03",
-      "summary": "Après une audience de deux jours et plus de 100 intervenants, la commission de planification du comté de Fairfax (Virginie) a voté à l'unanimité le 3 décembre le rejet de la demande de Dominion Energy pour une sous-station électrique de 230 kV (puissance rapportée à 300 MW, dont 40% réinjectés sur le réseau local) sur le site de l'ancien campus de bureaux Plaza 500 (34 acres, Edsall Road, Lincolnia), destinée à alimenter un data center déjà autorisé de plein droit sur le même terrain appartenant à Starwood Capital Group ; Dominion dispose de 10 jours pour faire appel devant le Board of Supervisors. Un cas emblématique montrant que l'obtention du foncier et du permis data center ne garantit pas la sécurisation de la puissance associée.",
-      "source": "FFXnow / NBC Washington / WJLA",
-      "url": "https://www.ffxnow.com/2026/12/03/breaking-edsall-road-substation-denied-by-fairfax-county-planning-commission/",
-      "mw": 300,
-      "poweredLand": true,
-      "owners": "Starwood Capital Group (foncier/data center) · Dominion Energy (sous-station, demande rejetée)",
-      "investors": "n.c."
-    },
-    {
-      "category": "legislation",
-      "title": "Australie (Dalby, Queensland) : l'État suspend pour 60 jours ouvrés la décision sur le campus data center de 1,44 GW de Zerra DC destiné à Anthropic",
-      "region": "Océanie",
-      "date": "2026-12-03",
-      "summary": "Le gouvernement du Queensland a ordonné le 3 décembre au conseil régional en charge d'instruire le dossier du « Western Downs Digital Park » (Zerra DC, quatre bâtiments sur 725 hectares de terres agricoles près de Dalby, 1,44 GW visés pour héberger le premier data center australien d'Anthropic) de suspendre sa décision pour 60 jours ouvrés, le temps de finaliser un cadre d'instruction dédié aux grands data centers, sur fond d'opposition locale centrée sur l'électricité et l'eau ; l'État a annoncé en octobre reprendre directement aux conseils locaux l'instruction des dossiers data centers.",
-      "source": "Baxtel / The Next Web / Construction Review Online",
-      "url": "https://baxtel.com/news/queensland-pauses-decision-on-zerra-dc-s-1-44gw-campus-for-60-days",
-      "mw": 1440,
-      "coords": [
-        -27.1816,
-        151.2622
-      ],
-      "poweredLand": true,
-      "owners": "Zerra DC",
-      "investors": "n.c. (Anthropic, locataire ancre pressenti)"
     },
     {
       "category": "power",
@@ -581,17 +569,6 @@
       "investors": "n.c."
     },
     {
-      "category": "market",
-      "title": "États-Unis : AWS annonce avoir réduit son délai de mise en service des data centers de 30 à 12 mois grâce à la construction modulaire en usine",
-      "region": "Amérique du Nord",
-      "date": "2026-12-03",
-      "summary": "Lors du keynote AWS re:Invent du 3 décembre, le vice-président Matt Wood a indiqué qu'AWS réduit désormais à environ 12 mois le délai entre la signature d'un bail et la mise en service opérationnelle d'un data center, contre environ 30 mois historiquement, grâce à une construction modulaire où près de la moitié des travaux électriques et mécaniques est réalisée en usine ; l'entreprise vise désormais à diviser à nouveau ce délai par deux, sans date cible communiquée. Ce chiffre, non audité indépendamment, ne couvre que la phase post-signature de bail et exclut le foncier, le zonage et la sécurisation de la puissance en amont — rappel que la vitesse de mise sous tension devient un argument commercial différenciant pour les hyperscalers sur le foncier déjà énergisé.",
-      "source": "GCN / DataCenterDynamics / Baxtel / FourWeekMBA",
-      "url": "https://datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months",
-      "owners": "Amazon Web Services",
-      "investors": "n.c."
-    },
-    {
       "category": "power",
       "title": "États-Unis (Bryant Ranch, près de Midland, Texas) : Vistra, Diamondback Energy et Helix Digital Infrastructure lancent une coentreprise de 2,3 Md$ pour un « pont vers le réseau » de 486 MW sur un campus data center IA",
       "region": "Amérique du Nord",
@@ -615,6 +592,41 @@
       "url": "https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/",
       "owners": "n.c.",
       "investors": "n.c."
+    },
+    {
+      "category": "power",
+      "title": "Royaume-Uni (Loughton, Essex) : Microsoft se retire du site Nscale faute de capacité réseau, repoussée jusqu'aux années 2030 par UK Power Networks",
+      "region": "Europe",
+      "date": "2026-12",
+      "summary": "Microsoft s'est retiré de son engagement sur le campus IA de Loughton (Essex) développé par Nscale, après que UK Power Networks a indiqué que le raccordement électrique du site ne serait pas disponible avant les années 2030 ; Microsoft affirme que son retrait ne concerne que ce site unique et que son partenariat plus large avec Nscale (dont le contrat Ward County au Texas) se poursuit. Nscale dit explorer des sources d'alimentation alternatives pour le site. Microsoft aurait par ailleurs renoncé à une expansion plus large de son accord avec Nscale, potentiellement chiffrée en dizaines de milliards de dollars. Nouvel exemple de la contrainte réseau britannique freinant le foncier non encore énergisé.",
+      "source": "City AM / CTV News / The Sun",
+      "url": "https://www.cityam.com/nscale-files-for-35bn-us-listing/",
+      "owners": "Nscale",
+      "investors": "n.c. (Microsoft, client sortant du site Loughton)"
+    },
+    {
+      "category": "competition",
+      "title": "Australie : Goodman Group et Digital Realty portent à 19,9% leur participation conjointe dans NEXTDC, rachetant notamment une part à CPPIB, sur fond de tensions avec le conseil d'administration",
+      "region": "Océanie",
+      "date": "2026-12",
+      "summary": "Après une première offre de 715 M$AU pour 9,9% de NEXTDC lancée début novembre, Goodman Group et Digital Realty ont porté en décembre leur participation conjointe à 19,9%, notamment en rachetant à la Canada Pension Plan Investment Board (CPPIB) une part de 5% à 12,25 $AU/action ; le conseil de NEXTDC s'est dit « profondément préoccupé » par cette tentative de deux concurrents de gagner en influence sans lancer d'offre pour l'ensemble des actionnaires, et explore d'autres repreneurs potentiels. Une partie de la participation reste soumise à l'approbation du régulateur australien des investissements étrangers (FIRB).",
+      "source": "Mingtiandi / Kalkine / Stockwirex",
+      "url": "https://www.mingtiandi.com/real-estate/data-centres/nextdc-pushes-back-as-goodman-digital-realty-boost-stake/",
+      "owners": "NEXTDC",
+      "investors": "Goodman Group · Digital Realty (19,9% conjoint) ; cédant partiel : CPPIB"
+    },
+    {
+      "category": "construction",
+      "title": "Albanie (Tirana) : la société israélienne ADC construit le premier data center du pays (~100 M€), avec 75% financés par une ligne de crédit de la BERD, alimenté par l'hydroélectricité nationale",
+      "region": "Europe",
+      "date": "2026-12",
+      "summary": "La société israélienne ADC construit dans une zone franche près de Tirana le premier data center d'Albanie, avec une puissance de départ de 32 MW pouvant évoluer jusqu'à 100 MW, pour un coût estimé à environ 100 M€ ; la Banque européenne pour la reconstruction et le développement (BERD) financerait 75% du coût via une ligne de crédit, l'alimentation électrique provenant de l'hydroélectricité nationale existante. Trois clients ancres sont cités (Infosoft, un acteur allemand du stockage, et un client gouvernemental albanais non nommé). Nouvel exemple de diversification géographique vers des marchés émergents misant sur une production électrique déjà disponible pour sécuriser la puissance.",
+      "source": "Globes / Jerusalem Post / Israel Desks",
+      "url": "https://en.globes.co.il/en/article-1001533793",
+      "inv": 108,
+      "poweredLand": true,
+      "owners": "ADC (Israël)",
+      "investors": "Banque européenne pour la reconstruction et le développement (BERD, ligne de crédit à 75%)"
     },
     {
       "category": "land",
