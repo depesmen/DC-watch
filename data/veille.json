@@ -1,13 +1,41 @@
 {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "keyTakeaways": [
-    "Le déficit record de l'enchère de capacité PJM 2029/2030 (16 313 MW, prix plafonnés) et la plainte déposée auprès de la FERC par 14 États et Washington D.C. contre la gouvernance de PJM confirment l'escalade de la crise réseau américaine, qui pousse les opérateurs IA vers des modèles de « powered land » clé en main — à l'image du bail New Era Energy & Digital (5,2 Md$, 180 MW, Texas) — plutôt que vers le raccordement réseau classique.",
-    "La contrainte réseau se mondialise au-delà des États-Unis : le Japon finalise un plan visant 30 GW d'infrastructure électrique nouvelle d'ici 2035, la Malaisie prévoit de reprendre les allocations de puissance des projets sans client confirmé (« demande fantôme »), et le Royaume-Uni voit Microsoft se retirer d'un site Nscale faute de capacité réseau avant les années 2030 — autant de signaux renforçant la prime du foncier déjà énergisé sur le foncier simplement raccordable.",
-    "En Virginie, la fin d'année 2026 est marquée par la multiplication des pauses locales (Loudoun, Fairfax, Prince William) en amont d'un débat sur un moratoire à l'échelle de l'État dès janvier 2027 ; le foncier data center approuvé sans puissance sécurisée reste le point de blocage numéro un du marché américain, et plusieurs échéances de foncier+puissance restent en suspens (appel Colossus 3 en Arizona, décision DeWine sur l'Ohio HB176, exclusivité Google/Idea à Feluy) sans issue confirmée à ce jour.",
-    "Le capital continue de cibler spécifiquement le foncier et l'infrastructure électrique plutôt que les seuls bâtiments : Morgan Stanley Infrastructure Partners engage jusqu'à 600 M$ dans Colovore pour financer foncier et puissance sur quatre marchés américains, tandis qu'en Océanie Goodman Group et Digital Realty portent à 19,9% leur participation conjointe dans NEXTDC pour consolider une plateforme existante plutôt que bâtir from scratch.",
-    "Veille nominative : toujours aucune actualité fraîche identifiable pour Polarise (dernier projet connu : Amberg, Bavière), Aurora Infra ou La Française de l'Énergie, y compris sur des requêtes LinkedIn ciblées ; diversification géographique continue vers des marchés émergents misant sur la production électrique existante pour sécuriser la puissance (Hyundai à Saemangeum, ADC en Albanie)."
+    "Le foncier « powered land » hors réseau montre ses limites d'exécution : dans le comté de Wise (Virginie), Oasis Digital Properties réduit son « Project Maverick » de 600 à 300 MW après l'échec de l'accord gazier avec Red Post Energy, confirmant que la génération électrique captive reste le maillon le plus fragile des montages land+power sans accès réseau.",
+    "Le Texas poursuit sa densification du foncier énergisé : Ionic Digital porte son emprise de Ward County à 493 acres (357 acres supplémentaires, 19 M$) et obtient la classification ERCOT « Baseload Pathway B » pour les 466 MW restants de son campus de 700 MW, pendant que Virginia scale back son « Project Maverick » — deux trajectoires opposées du même modèle de powered land.",
+    "En France, la reconversion de friches industrielles vers le foncier énergisé se poursuit avec ÉCLAIRION sur l'ancien site Ÿnsect de Poulainville (Somme), l'un des cinq sites « fast track » bénéficiant de 700 MW préréservés par RTE ; Mistral AI y est cité comme client potentiel non confirmé, dans la continuité des dossiers Rantigny, Fouju et EDF déjà suivis.",
+    "Le risque réglementaire fédéral américain reste marginal à court terme : le moratoire d'un an proposé par le sénateur Hawley (9 décembre) n'a aucun cosignataire et la direction du Sénat ne prévoit pas de l'inscrire à l'ordre du jour, contrairement au BAAJA déjà signé qui, lui, change structurellement l'économie du raccordement réseau.",
+    "Le Golfe confirme que la disponibilité de puissance électrique bon marché reste l'avantage décisif de sourcing : l'Arabie saoudite conserve le plus gros pipeline régional (84,9 Md$, 28 chantiers à 26,9 Md$) devant les Émirats (15 chantiers, 9,4 Md$) ; veille nominative toujours sans actualité fraîche pour Polarise, Aurora Infra et La Française de l'Énergie malgré des requêtes LinkedIn ciblées."
   ],
   "items": [
+    {
+      "category": "power",
+      "title": "États-Unis (comté de Wise, Virginie) : le « Project Maverick » d'Oasis Digital Properties est réduit (600 MW à 300 MW de génération gaz sur site) après l'échec de l'accord avec Red Post Energy",
+      "region": "Amérique du Nord",
+      "date": "2026-12-28",
+      "summary": "Cardinal News a rapporté le 28 décembre que le développeur Oasis Digital Properties (Wise Innovation Hub Venture, « OASIS ») réduit son projet de campus data center dans le comté de Wise (Virginie, zone sans accès au réseau électrique) après l'échec de l'accord de génération gazière sur site avec Red Post Energy : le campus passerait d'environ 9 bâtiments (2 millions de pieds carrés) à 3-4 bâtiments, et la centrale gaz prévue de 600 MW serait ramenée à environ 300 MW ; la société discute avec un nouveau partenaire énergie non identifié, sans calendrier de construction ni coût public confirmé à ce jour. Nouvel exemple des risques d'exécution du modèle « powered land » hors réseau lorsque le partenaire de génération électrique se retire.",
+      "source": "Cardinal News / Construction Review Online / Newzino",
+      "url": "https://cardinalnews.org/2026/12/28/then-now-wise-county-data-center-project-will-be-scaled-back-developers-and-officials-say/",
+      "mw": 300,
+      "coords": [
+        36.9759,
+        -82.5793
+      ],
+      "poweredLand": true,
+      "owners": "Oasis Digital Properties (Wise Innovation Hub Venture / OASIS)",
+      "investors": "n.c. (accord gazier initial avec Red Post Energy rompu ; nouveau partenaire énergie non identifié)"
+    },
+    {
+      "category": "market",
+      "title": "Golfe : MEED souligne que la puissance électrique disponible reste l'avantage compétitif décisif, avec 84,9 Md$ de pipeline de projets en Arabie saoudite et 26,9 Md$ de chantiers en cours",
+      "region": "Moyen-Orient",
+      "date": "2026-12-28",
+      "summary": "Une analyse MEED publiée le 28 décembre souligne que la disponibilité de puissance électrique bon marché (gaz, solaire) et de foncier proche des réseaux et des routes fibre reste l'avantage comparatif décisif du Golfe pour attirer les data centers IA ; l'Arabie saoudite conserve le plus gros pipeline régional avec 84,9 Md$ de projets annoncés et 28 chantiers en cours totalisant 26,9 Md$, tandis que les Émirats arabes unis comptent 15 chantiers en cours pour 9,4 Md$ mais accusent un retard sur les attributions de contrats (24 M$ contre 8 Md$ côté saoudien à fin 2026).",
+      "source": "MEED",
+      "url": "https://guest.meed.com/power-is-the-gulfs-data-centre-advantage/",
+      "owners": "n.c.",
+      "investors": "n.c."
+    },
     {
       "category": "land",
       "title": "États-Unis (comté de Cochise, Arizona) : le délai d'appel contre l'approbation du permis SpaceX « Colossus 3 » a expiré le 24 décembre, sans confirmation publique de l'issue",
@@ -34,19 +62,6 @@
       "investors": "n.c."
     },
     {
-      "category": "land",
-      "title": "Australie (Geraldton, Australie-Occidentale) : Sovereign Green Compute dévoile un projet de campus IA hors réseau pouvant atteindre 1,2 GW, sur un terrain déjà sécurisé",
-      "region": "Océanie",
-      "date": "2026-12-23",
-      "summary": "Le développeur Sovereign Green Compute a annoncé le 23 décembre un projet de campus IA hors réseau (« off-grid ») dans le Mid West de l'Australie-Occidentale, près de Geraldton, avec une capacité IT potentielle à terme de 1,2 GW et une première phase de 135 MW visée pour 2029 ; le développeur indique avoir sécurisé un accord foncier mais n'a communiqué ni la capacité de génération, ni les spécifications de stockage par batteries, ni les modalités de raccordement. Le projet s'inscrit dans le nouveau cadre d'attentes de l'État d'Australie-Occidentale pour les data centers (énergie renouvelable, stabilité réseau, usage durable de l'eau).",
-      "source": "W.Media / Construction Review Online / DataCenterDynamics",
-      "url": "https://w.media/sovereign-green-compute-plans-up-to-1-2gw-ai-campus-in-western-australia/",
-      "mw": 1200,
-      "poweredLand": true,
-      "owners": "Sovereign Green Compute",
-      "investors": "n.c."
-    },
-    {
       "category": "power",
       "title": "États-Unis (réseau PJM) : l'enchère de capacité 2029/2030 affiche un déficit record de 16 313 MW, plus du double des deux enchères précédentes, prix plafonnés à 337,83 $/MW-jour",
       "region": "Amérique du Nord",
@@ -70,6 +85,22 @@
       "poweredLand": true,
       "owners": "New Era Energy & Digital",
       "investors": "n.c. (locataire IA non identifié)"
+    },
+    {
+      "category": "market",
+      "title": "États-Unis (Madison, Caroline du Nord) : WhiteFiber obtient un prêt à terme initial de 200 M$ mené par Stonepeak Credit pour son data center NC-1",
+      "region": "Amérique du Nord",
+      "date": "2026-12-22",
+      "summary": "WhiteFiber a annoncé le 22 décembre que sa filiale Enovum NC-1 Bidco a reçu un prêt à terme initial de 200 M$ mené par Stonepeak Credit (participation d'autres investisseurs institutionnels), sur un accord de crédit total de 300 M$ (signé en novembre, incluant une tranche différée de 100 M$ attendue au T2 2027), pour financer le data center NC-1 à Madison (Caroline du Nord) ; le directeur général Sam Tabar présente l'opération comme un « flywheel de recyclage de capital » destiné à redéployer les fonds propres vers de prochains développements.",
+      "source": "WhiteFiber (8-K SEC) / PR Newswire / Dealroom",
+      "url": "https://www.prnewswire.com/news-releases/whitefiber-announces-funding-of-200-million-initial-term-loan-from-stonepeak-credit-for-nc-1-data-center-302973960.html",
+      "inv": 200,
+      "coords": [
+        36.3843,
+        -79.9484
+      ],
+      "owners": "WhiteFiber (Enovum NC-1 Bidco)",
+      "investors": "Stonepeak Credit"
     },
     {
       "category": "construction",
@@ -123,17 +154,6 @@
       "poweredLand": true,
       "owners": "TeraWulf (Raylan Data / Justified DataPower) · Anthropic (locataire 20 ans)",
       "investors": "Google (garant du bail, non des obligations) · porteurs des obligations Raylan Finance (non nommés)"
-    },
-    {
-      "category": "legislation",
-      "title": "États-Unis (Vineland, New Jersey) : DataOne accepte un règlement de 1,97 M$ avec le New Jersey après des violations de permis sur 58 générateurs gaz non autorisés",
-      "region": "Amérique du Nord",
-      "date": "2026-12-21",
-      "summary": "Le gouvernement du New Jersey a annoncé le 21 décembre un règlement avec l'opérateur de data center DataOne (site loué à Nebius à Vineland) portant sur 1,97 M$ (486 000 $ d'amende au titre du Air Pollution Control Act, plus environ 1,485 M$ de projets de mitigation locale), après la découverte de 58 générateurs gaz mobiles exploités sans permis ; DataOne doit retirer les générateurs d'ici le 16 avril sous peine de pénalités de 10 000 $/jour/générateur. Des riverains poursuivent par ailleurs DataOne et Nebius pour nuisances sonores.",
-      "source": "Bureau du gouverneur du New Jersey / New Jersey Monitor / Baxtel",
-      "url": "https://www.nj.gov/governor/news/2026/20261221b.shtml",
-      "owners": "DataOne (site loué à Nebius)",
-      "investors": "n.c."
     },
     {
       "category": "legislation",
@@ -198,41 +218,6 @@
       "investors": "Morgan Stanley Infrastructure Partners"
     },
     {
-      "category": "construction",
-      "title": "États-Unis (Carson City, Nevada) : eBay annonce un data center propriétaire de 24,9 MW à refroidissement sans eau, financé par un investissement propre en infrastructure électrique et hydraulique",
-      "region": "Amérique du Nord",
-      "date": "2026-12-18",
-      "summary": "eBay a annoncé mi-décembre un data center de 24,9 MW à Carson City (Nevada), réservé à son usage propre (aucune capacité revendue ou louée), utilisant un refroidissement sans eau et une électricité associée à des achats d'énergie renouvelable ; l'entreprise finance environ 4,2 km de nouvelles conduites d'utilité publique et un réservoir d'eau de 3 millions de gallons, construction visée début 2027. Des questions locales subsistent : Carson City n'a pas de code spécifique aux data centers (classement en zone entrepôt) et la ville n'a plus de directeur de l'urbanisme depuis le 10 novembre.",
-      "source": "Fox5 Vegas / DataCenterDynamics / Baxtel",
-      "url": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/",
-      "mw": 25,
-      "owners": "eBay",
-      "investors": "n.c."
-    },
-    {
-      "category": "construction",
-      "title": "Corée du Sud (Saemangeum) : Hyundai Motor Group relève à environ 10 000 Md KRW (7,4 Md$) son projet de data center IA, avec 5 100 Md KRW de financement externe à sécuriser",
-      "region": "Asie",
-      "date": "2026-12-18",
-      "summary": "Hyundai Motor Group a annoncé le 18 décembre avoir relevé le budget de son data center IA hyperscale du complexe industriel national de Saemangeum à environ 10 000 Md KRW (~7,4 Md$), contre 5 800 Md KRW auparavant, dont 4 900 Md KRW financés en propre et 5 100 Md KRW à lever auprès d'investisseurs externes non identifiés à ce stade ; HMG AI Data Center construira l'infrastructure et HMG AI Factory fournira les ressources de calcul GPU pour entraîner les technologies de conduite autonome et de robotique du groupe (jusqu'à 50 000 GPU visés). Début de construction prévu en mars 2027, sous réserve des autorisations.",
-      "source": "Korea Times / AIWeekly / FourWeekMBA",
-      "url": "https://aiweekly.co/alerts/hyundai-raises-saemangeum-ai-data-center-plan-to-739b",
-      "inv": 7400,
-      "owners": "Hyundai Motor Group (HMG AI Data Center / HMG AI Factory)",
-      "investors": "n.c. (5 100 Md KRW de financement externe à sécuriser, investisseurs non nommés)"
-    },
-    {
-      "category": "legislation",
-      "title": "États-Unis (Ohio) : la Legislature adopte le House Bill 176 (qui intègre le HB 646) plafonnant à 50% les abattements de taxe foncière locale des data centers ; le texte est sur le bureau du gouverneur DeWine",
-      "region": "Amérique du Nord",
-      "date": "2026-12-17",
-      "summary": "La Chambre de l'Ohio a adopté le 17 décembre à 3h47 du matin, par 53 voix contre 40, le House Bill 176 (qui a absorbé le HB 646), après un vote du Sénat à 22 voix contre 10 ; le texte plafonne à 50% les abattements de taxe foncière locale accordés aux data centers et rend automatique une exonération de 50% de la taxe sur les ventes pour les équipements, sous condition de compensation de la consommation électrique ou d'implantation sur friche, ancien site minier ou bâtiment vacant ; les recettes dégagées financeraient un crédit d'impôt foncier annuel de 150$ pour les propriétaires dès 2028. Le texte est désormais sur le bureau du gouverneur Mike DeWine, qui dispose de 10 jours pour le signer ou y opposer son veto ; sa décision n'est pas encore connue à ce jour.",
-      "source": "Toledo Blade / WOSU / Signal Cincinnati",
-      "url": "https://www.wosu.org/2026-12-17/ohio-bill-that-regulates-data-centers-locks-in-tax-breaks-off-to-dewine",
-      "owners": "n.c.",
-      "investors": "n.c."
-    },
-    {
       "category": "power",
       "title": "États-Unis (Santa Teresa, comté de Doña Ana, Nouveau-Mexique) : la FERC approuve à l'unanimité le gazoduc Green Chile Pipeline d'Energy Transfer destiné au campus Oracle/OpenAI « Project Jupiter » (jusqu'à 165 Md$)",
       "region": "Amérique du Nord",
@@ -254,6 +239,24 @@
       "source": "Bureau du gouverneur de Pennsylvanie / Daily Record / WPXI",
       "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov--shapiro-leads-lawsuit-to-reform-pjm-and-protect-67-million-",
       "owners": "n.c.",
+      "investors": "n.c."
+    },
+    {
+      "category": "land",
+      "title": "États-Unis (comté de Ward, Texas) : Ionic Digital boucle l'achat de 357 acres supplémentaires (19 M$) et obtient la classification ERCOT « Baseload Pathway B » pour les 466 MW restants de son campus de 700 MW",
+      "region": "Amérique du Nord",
+      "date": "2026-12-17",
+      "summary": "Ionic Digital a annoncé le 17 décembre avoir bouclé l'acquisition d'environ 357 acres adjacents à son site existant de Ward County (Texas, campus Cedarvale), pour un montant d'environ 19 M$, portant son emprise totale à environ 493 acres ; la société a simultanément obtenu d'ERCOT la classification finale « Baseload Pathway B » dans le cadre du processus Batch Zero pour la tranche restante de 466 MW de son campus prévu à 700 MW (dont 234 MW déjà opérationnels depuis 2024).",
+      "source": "GlobeNewswire / BlackRidge Research / Baxtel",
+      "url": "https://www.blackridgeresearch.com/news-releases/ionic-digital-secures-ercot-pathway-for-466-mw-ward-county-expansion-in-texas-us",
+      "mw": 466,
+      "inv": 19,
+      "coords": [
+        31.4638,
+        -103.3963
+      ],
+      "poweredLand": true,
+      "owners": "Ionic Digital",
       "investors": "n.c."
     },
     {
@@ -303,24 +306,6 @@
       "poweredLand": true,
       "owners": "TeraWulf (campus Lake Mariner)",
       "investors": "Google (soutien de crédit) · Fluidstack (locataire) · Anthropic (client final)"
-    },
-    {
-      "category": "land",
-      "title": "Australie (Macquarie Park, Sydney) : Anthropic signe un bail de 15 ans sur l'intégralité du bâtiment IC3 SuperWest (55 MW) de Macquarie Technology, environ 1,9 Md$",
-      "region": "Océanie",
-      "date": "2026-12-15",
-      "summary": "Macquarie Technology a annoncé le 15 décembre qu'Anthropic devient locataire unique, pour 15 ans (avec options de renouvellement), de l'intégralité du bâtiment IC3 SuperWest (55 MW) de son campus de Macquarie Park à Sydney — contrat évalué à plus de 3 Md$AU (~1,9 Md$), gros œuvre et un premier lot de 7 MW déjà livrés ; le campus (3 data centers, 73 MW au total) devrait ajouter environ 230 M$AU/an à l'EBITDA de Macquarie une fois pleinement exploité. Second engagement australien d'Anthropic après son projet phare du Queensland (Zerra DC, 1,44 GW), actuellement mis en pause par l'État jusqu'en 2027.",
-      "source": "StockAnalysis / The Next Web / Macquarie Technology (communiqué)",
-      "url": "https://stockanalysis.com/news/macquarie-technology-anthropic-sydney-data-center-lease/",
-      "mw": 55,
-      "inv": 1900,
-      "coords": [
-        -33.7769,
-        151.1222
-      ],
-      "poweredLand": true,
-      "owners": "Macquarie Technology (campus, bailleur)",
-      "investors": "n.c. (Anthropic, locataire unique)"
     },
     {
       "category": "power",
@@ -434,24 +419,6 @@
       "investors": "n.c."
     },
     {
-      "category": "land",
-      "title": "États-Unis (Cochise County, Arizona) : la commission de planification approuve (7-2) le permis d'usage du campus SpaceX « Colossus 3 » de 6 GW (50 Md$), le dossier passe au Board of Supervisors",
-      "region": "Amérique du Nord",
-      "date": "2026-12-09",
-      "summary": "Après une audience de 8 heures et malgré une opposition locale massive (71% des intervenants défavorables) et la demande de report de la procureure générale Kris Mayes, la commission de planification et de zonage du comté de Cochise a voté 7-2 le 9 décembre l'approbation du permis d'usage spécifique du campus data center SpaceX « Colossus 3 » (environ 1 300 acres, 6 GW, ~50 Md$) près de Willcox ; la décision n'est pas définitive et le dossier passe désormais devant le Board of Supervisors, SpaceX visant un début de construction au printemps 2027.",
-      "source": "AZFamily / KOLD News 13 / KJZZ",
-      "url": "https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/",
-      "mw": 6000,
-      "inv": 50000,
-      "coords": [
-        32.098,
-        -109.89
-      ],
-      "poweredLand": true,
-      "owners": "Tombstone Resources LLC (lien SpaceX rapporté localement, non confirmé officiellement)",
-      "investors": "n.c."
-    },
-    {
       "category": "legislation",
       "title": "Belgique (Écaussinnes/Feluy, Hainaut) : la Wallonie refuse le permis révisé du data center Google, la puissance demandée étant passée d'environ 60 à 160 MW — second revers en moins de deux semaines",
       "region": "Europe",
@@ -466,6 +433,17 @@
       ],
       "poweredLand": true,
       "owners": "Google (Crystal Computing)",
+      "investors": "n.c."
+    },
+    {
+      "category": "legislation",
+      "title": "États-Unis : le sénateur Josh Hawley dépose un projet de loi fédéral de moratoire d'un an sur la construction de data centers IA, sans cosignataire à ce jour",
+      "region": "Amérique du Nord",
+      "date": "2026-12-09",
+      "summary": "Le sénateur républicain Josh Hawley a déposé le 9 décembre le « Moratorium on AI Data Centers Act », qui suspendrait pour un an toute nouvelle construction ou mise à niveau de data center IA, sauf si cinq conditions sont remplies (dont une garantie qu'aucun coût ne soit répercuté sur les consommateurs résidentiels en cas d'abandon du projet, et une interdiction des clauses de confidentialité empêchant l'examen public des projets) ; le texte n'a aucun cosignataire à ce jour et son adoption est jugée peu probable, le bureau du leader de la majorité John Thune n'ayant signalé aucun projet d'inscription à l'ordre du jour. Il est distinct du Artificial Intelligence Data Center Moratorium Act (S.4214) déposé par Bernie Sanders en mars 2026.",
+      "source": "Bloomberg Government / FourWeekMBA / ppc.land",
+      "url": "https://fourweekmba.com/ai-hawley-unveils-1-year-ai-data-center-pause-with-5-conditions/",
+      "owners": "n.c.",
       "investors": "n.c."
     },
     {
@@ -487,20 +465,6 @@
     },
     {
       "category": "land",
-      "title": "Australie (Moorabool, près de Geelong, Victoria) : CDC Data Centres (Infratil) rachète à HyperDC le projet de campus data center de 480 MW (~3,9 Md$) sur des terres agricoles",
-      "region": "Océanie",
-      "date": "2026-12-08",
-      "summary": "CDC Data Centres (Infratil) a annoncé début décembre la reprise du projet de campus data center de 480 MW porté par HyperDC sur un site de 39,65 hectares de terres agricoles à Moorabool, à environ 12 km de Geelong et 75 km de Melbourne, pour un projet évalué à environ 6 Md$AU (~3,9 Md$) ; le site est situé près de la Victorian Big Battery et du poste électrique Moorabool d'AusNet. Rachat intervenu quelques jours après le rejet d'un autre projet CDC à Perth.",
-      "source": "IREI / The Urban Developer / Baxtel / W.Media",
-      "url": "https://irei.com/news/3-9b-data-center-project-changes-hands-in-australia/",
-      "mw": 480,
-      "inv": 3900,
-      "poweredLand": true,
-      "owners": "CDC Data Centres (Infratil) ; cédant : HyperDC",
-      "investors": "Infratil"
-    },
-    {
-      "category": "land",
       "title": "Portugal (Abrantes, Pego) : DayOne signe un accord de 5 Md€ (5,4 Md$) pour un campus data center de 440 MW sur l'ancienne centrale à charbon de Pego",
       "region": "Europe",
       "date": "2026-12-07",
@@ -515,22 +479,6 @@
       ],
       "poweredLand": true,
       "owners": "DayOne",
-      "investors": "n.c."
-    },
-    {
-      "category": "land",
-      "title": "États-Unis (comté de Milam/Lee, Texas) : SoftBank dépose une demande de permis air TCEQ pour son campus data center « Southridge » sur l'ancien site industriel de l'aluminerie Alcoa",
-      "region": "Amérique du Nord",
-      "date": "2026-12-05",
-      "summary": "SoftBank (SB Energy) a déposé auprès de la Texas Commission on Environmental Quality une demande de permis air pour un campus data center baptisé « Southridge », sur une partie de l'ancien site de l'aluminerie Alcoa (fermée en 2008) près de Rockdale, dans le cadre de la reconversion « Sandow Lakes Ranch » (31 000 à 33 000 acres selon les sources, dont environ 4 709 acres déjà acquis par des entités liées à SoftBank) ; le dossier reste en instruction (reçu le 19 novembre), un collectif local (« Move the Gas Plant ») contestant la demande, et ni la puissance ni le mode d'alimentation électrique (possible centrale gaz dédiée déjà permise sur le site) n'ont été confirmés par SoftBank. Le site se trouve dans le même bassin que le campus Freebird de SB Energy pour le programme Stargate d'OpenAI, également dans le comté de Milam.",
-      "source": "DataCenterDynamics / Baxtel / The Real Deal",
-      "url": "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/",
-      "coords": [
-        30.6577,
-        -97.0122
-      ],
-      "poweredLand": true,
-      "owners": "SoftBank / SB Energy (via entités foncières sur l'ancien site Alcoa « Sandow Lakes Ranch »)",
       "investors": "n.c."
     },
     {
@@ -616,17 +564,17 @@
       "investors": "Goodman Group · Digital Realty (19,9% conjoint) ; cédant partiel : CPPIB"
     },
     {
-      "category": "construction",
-      "title": "Albanie (Tirana) : la société israélienne ADC construit le premier data center du pays (~100 M€), avec 75% financés par une ligne de crédit de la BERD, alimenté par l'hydroélectricité nationale",
-      "region": "Europe",
+      "category": "land",
+      "title": "France (Poulainville, Somme) : ÉCLAIRION prépare un data center de calcul intensif sur l'ancienne friche industrielle Ÿnsect, avec 700 MW préréservés par RTE à la demande de l'État",
+      "region": "France",
       "date": "2026-12",
-      "summary": "La société israélienne ADC construit dans une zone franche près de Tirana le premier data center d'Albanie, avec une puissance de départ de 32 MW pouvant évoluer jusqu'à 100 MW, pour un coût estimé à environ 100 M€ ; la Banque européenne pour la reconstruction et le développement (BERD) financerait 75% du coût via une ligne de crédit, l'alimentation électrique provenant de l'hydroélectricité nationale existante. Trois clients ancres sont cités (Infosoft, un acteur allemand du stockage, et un client gouvernemental albanais non nommé). Nouvel exemple de diversification géographique vers des marchés émergents misant sur une production électrique déjà disponible pour sécuriser la puissance.",
-      "source": "Globes / Jerusalem Post / Israel Desks",
-      "url": "https://en.globes.co.il/en/article-1001533793",
-      "inv": 108,
+      "summary": "ÉCLAIRION développe un projet de data center de calcul intensif à Poulainville, près d'Amiens, sur le site de l'ancienne méga-ferme d'insectes Ÿnsect (liquidée), l'un des cinq sites « fast track » pour lesquels RTE a préréservé 700 MW à la demande de l'État (avec Loon-Plage, Bourbourg, Escaudain et Le Bosquel) ; France 3 évoque un intérêt possible de Mistral AI comme client, mais aucun contrat n'a été rendu public à ce stade, et la puissance effectivement allouée ainsi que le calendrier de mise en service restent à préciser.",
+      "source": "France 3 Hauts-de-France (via FrenchWeb) / La Gazette",
+      "url": "https://www.frenchweb.fr/breaking-news/mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect/426dc9c7-eb4c-4393-b5d1-f32e662c0932",
+      "mw": 700,
       "poweredLand": true,
-      "owners": "ADC (Israël)",
-      "investors": "Banque européenne pour la reconstruction et le développement (BERD, ligne de crédit à 75%)"
+      "owners": "Eclairion",
+      "investors": "n.c. (Mistral AI cité comme client potentiel, non confirmé)"
     },
     {
       "category": "land",
