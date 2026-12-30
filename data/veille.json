@@ -1,13 +1,95 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "keyTakeaways": [
-    "Le foncier « powered land » hors réseau montre ses limites d'exécution : dans le comté de Wise (Virginie), Oasis Digital Properties réduit son « Project Maverick » de 600 à 300 MW après l'échec de l'accord gazier avec Red Post Energy, confirmant que la génération électrique captive reste le maillon le plus fragile des montages land+power sans accès réseau.",
-    "Le Texas poursuit sa densification du foncier énergisé : Ionic Digital porte son emprise de Ward County à 493 acres (357 acres supplémentaires, 19 M$) et obtient la classification ERCOT « Baseload Pathway B » pour les 466 MW restants de son campus de 700 MW, pendant que Virginia scale back son « Project Maverick » — deux trajectoires opposées du même modèle de powered land.",
-    "En France, la reconversion de friches industrielles vers le foncier énergisé se poursuit avec ÉCLAIRION sur l'ancien site Ÿnsect de Poulainville (Somme), l'un des cinq sites « fast track » bénéficiant de 700 MW préréservés par RTE ; Mistral AI y est cité comme client potentiel non confirmé, dans la continuité des dossiers Rantigny, Fouju et EDF déjà suivis.",
-    "Le risque réglementaire fédéral américain reste marginal à court terme : le moratoire d'un an proposé par le sénateur Hawley (9 décembre) n'a aucun cosignataire et la direction du Sénat ne prévoit pas de l'inscrire à l'ordre du jour, contrairement au BAAJA déjà signé qui, lui, change structurellement l'économie du raccordement réseau.",
-    "Le Golfe confirme que la disponibilité de puissance électrique bon marché reste l'avantage décisif de sourcing : l'Arabie saoudite conserve le plus gros pipeline régional (84,9 Md$, 28 chantiers à 26,9 Md$) devant les Émirats (15 chantiers, 9,4 Md$) ; veille nominative toujours sans actualité fraîche pour Polarise, Aurora Infra et La Française de l'Énergie malgré des requêtes LinkedIn ciblées."
+    "Le risque d'exécution se déplace vers l'amont de la chaîne d'approvisionnement : le rachat de Baltimore Aircoil par Trane Technologies (6,75 Md$, 20 décembre) consolide l'industrie du refroidissement data center autour de quelques équipementiers, un facteur à surveiller pour les délais de livraison des campus déjà fonciers+énergie sécurisés.",
+    "Une étude PwC relayée par Fortune (29 décembre) identifie la pénurie de main-d'œuvre technique (jusqu'à 1 million d'ingénieurs) comme un risque plus structurant que le financement pour la mise en service du pipeline mondial de foncier énergisé — un paramètre de due diligence à intégrer au-delà du seul critère MW/acre.",
+    "En Virginie, le dossier Google de Botetourt County reste en suspens après l'audience spéciale du 28 décembre sur l'accord de performance amendé (aucune issue publique confirmée à ce jour), nouveau test de la fragilité juridique des accords fonciers data center dans l'État, après les refus de sous-stations à Loudoun et Fairfax.",
+    "Sourcing nominatif toujours sans actualité fraîche confirmée pour Polarise (dernier mouvement connu : option Bavière/Amberg 30 MW non close), Aurora Infra (aucune correspondance identifiée ; seule une société distincte, « Aurora Infrastructure Oy », opère des réseaux électriques en Finlande) et La Française de l'Énergie, malgré des requêtes LinkedIn ciblées répétées.",
+    "Le marché nord-américain reste scindé entre consolidation de la chaîne de valeur du refroidissement (Trane/BAC) et tensions réseau persistantes (PJM, Virginie), confirmant que la rareté de puissance disponible et de main-d'œuvre qualifiée, plus que le foncier brut, continue de déterminer la valeur des sites déjà raccordés."
   ],
   "items": [
+    {
+      "category": "land",
+      "title": "France : le programme foncier « powered land » d'EDF sur friches énergétiques s'étoffe (Montereau, Bouchain, Loire-sur-Rhône, Creys-Mépieu)",
+      "region": "France",
+      "date": "2026-Q3",
+      "summary": "EDF poursuit la valorisation de ses friches énergétiques (centrales thermiques et nucléaires à l'arrêt) en sites data center pré-raccordés : OpCore à Montereau-Vallée-de-la-Seine (jusqu'à 700 MW, 4 Md€), SoftBank à Bouchain (400 MW) et Eclairion à Loire-sur-Rhône (330-350 MW) déjà retenus, et un nouvel appel à manifestation d'intérêt lancé le 3 juillet pour 500 MW à Creys-Mépieu (Isère) — un pipeline de foncier déjà énergisé structurant pour le marché français, à surveiller de près pour le sourcing.",
+      "source": "EDF / DataCenterDynamics",
+      "url": "https://www.edf.fr/en/the-edf-group/supporting-our-clients/cei-data-centers",
+      "poweredLand": true,
+      "owners": "EDF (foncier) · OpCore / SoftBank / Eclairion (opérateurs sélectionnés selon site)",
+      "investors": "n.c."
+    },
+    {
+      "category": "land",
+      "title": "France (Fouju, Seine-et-Marne) : le « Campus IA » de MGX, Bpifrance, Mistral AI et NVIDIA (90 ha, jusqu'à 1 400 MW, 50 Md€) autorisé en juillet fait face à au moins six recours administratifs",
+      "region": "France",
+      "date": "2026-Q3",
+      "summary": "Le préfet de Seine-et-Marne a autorisé le 29 juillet 2026 les premières infrastructures du « Campus IA » à Fouju (environ 90 hectares de terres agricoles, jusqu'à 11 data centers et 1 400 MW de capacité électrique à terme), coentreprise détenue à 70% par MGX (fonds souverain d'Abu Dhabi), 25% par Bpifrance, 4% par NVIDIA et 1% par Mistral AI, pour un investissement total annoncé de 50 Md€ ; au moins six recours administratifs ont été déposés fin septembre par des associations (dont France Nature Environnement, la Confédération paysanne, Les Soulèvements de la Terre) devant la juridiction administrative, qui jugent l'enquête publique insuffisante — l'un des plus gros projets de foncier+puissance en France, désormais sous risque contentieux prolongé.",
+      "source": "Next.ink / Multinationales.org / Sénat (question écrite)",
+      "url": "https://next.ink/brief-article/la-prefecture-de-seine-et-marne-autorise-linstallation-de-campus-ia-a-fouju/",
+      "mw": 1400,
+      "inv": 54000,
+      "owners": "MGX (70%) · Bpifrance (25%) · NVIDIA (4%) · Mistral AI (1%)",
+      "investors": "MGX · Bpifrance · NVIDIA"
+    },
+    {
+      "category": "legislation",
+      "title": "Royaume-Uni : Ofgem chiffre à 75,8 GW la file d'attente de raccordement réseau des data centers (373 projets) et propose une caution de 237 500 à 712 500 £/MW pour écarter les projets spéculatifs",
+      "region": "Europe",
+      "date": "2026-12",
+      "summary": "Le régulateur britannique de l'énergie Ofgem a publié en décembre une analyse chiffrant à 75,8 GW la file d'attente de demandes de raccordement réseau des data centers au Royaume-Uni (373 projets, dont 58,3 GW en file de transport et 17,5 GW en file de distribution), dont seulement 1,7 GW (8 projets) en construction effective et 8,2 GW visant une mise en service avant 2030 ; 38 projets de 500 MW ou plus (environ 29 GW) concentrent la moitié de la demande de transport. Ofgem met en consultation une « Data Centre Commitment Fee » de 237 500 à 712 500 £/MW, remboursée à la mise sous tension et perdue en cas d'abandon anticipé, pour filtrer les projets spéculatifs et libérer de la capacité réseau pour le foncier réellement engagé.",
+      "source": "Ofgem (Queue analysis) / DataCenterDynamics / Baxtel / CryptoBriefing",
+      "url": "https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/",
+      "owners": "n.c.",
+      "investors": "n.c."
+    },
+    {
+      "category": "power",
+      "title": "Royaume-Uni (Loughton, Essex) : Microsoft se retire du site Nscale faute de capacité réseau, repoussée jusqu'aux années 2030 par UK Power Networks",
+      "region": "Europe",
+      "date": "2026-12",
+      "summary": "Microsoft s'est retiré de son engagement sur le campus IA de Loughton (Essex) développé par Nscale, après que UK Power Networks a indiqué que le raccordement électrique du site ne serait pas disponible avant les années 2030 ; Microsoft affirme que son retrait ne concerne que ce site unique et que son partenariat plus large avec Nscale (dont le contrat Ward County au Texas) se poursuit. Nscale dit explorer des sources d'alimentation alternatives pour le site. Microsoft aurait par ailleurs renoncé à une expansion plus large de son accord avec Nscale, potentiellement chiffrée en dizaines de milliards de dollars. Nouvel exemple de la contrainte réseau britannique freinant le foncier non encore énergisé.",
+      "source": "City AM / CTV News / The Sun",
+      "url": "https://www.cityam.com/nscale-files-for-35bn-us-listing/",
+      "owners": "Nscale",
+      "investors": "n.c. (Microsoft, client sortant du site Loughton)"
+    },
+    {
+      "category": "competition",
+      "title": "Australie : Goodman Group et Digital Realty portent à 19,9% leur participation conjointe dans NEXTDC, rachetant notamment une part à CPPIB, sur fond de tensions avec le conseil d'administration",
+      "region": "Océanie",
+      "date": "2026-12",
+      "summary": "Après une première offre de 715 M$AU pour 9,9% de NEXTDC lancée début novembre, Goodman Group et Digital Realty ont porté en décembre leur participation conjointe à 19,9%, notamment en rachetant à la Canada Pension Plan Investment Board (CPPIB) une part de 5% à 12,25 $AU/action ; le conseil de NEXTDC s'est dit « profondément préoccupé » par cette tentative de deux concurrents de gagner en influence sans lancer d'offre pour l'ensemble des actionnaires, et explore d'autres repreneurs potentiels. Une partie de la participation reste soumise à l'approbation du régulateur australien des investissements étrangers (FIRB).",
+      "source": "Mingtiandi / Kalkine / Stockwirex",
+      "url": "https://www.mingtiandi.com/real-estate/data-centres/nextdc-pushes-back-as-goodman-digital-realty-boost-stake/",
+      "owners": "NEXTDC",
+      "investors": "Goodman Group · Digital Realty (19,9% conjoint) ; cédant partiel : CPPIB"
+    },
+    {
+      "category": "land",
+      "title": "France (Poulainville, Somme) : ÉCLAIRION prépare un data center de calcul intensif sur l'ancienne friche industrielle Ÿnsect, avec 700 MW préréservés par RTE à la demande de l'État",
+      "region": "France",
+      "date": "2026-12",
+      "summary": "ÉCLAIRION développe un projet de data center de calcul intensif à Poulainville, près d'Amiens, sur le site de l'ancienne méga-ferme d'insectes Ÿnsect (liquidée), l'un des cinq sites « fast track » pour lesquels RTE a préréservé 700 MW à la demande de l'État (avec Loon-Plage, Bourbourg, Escaudain et Le Bosquel) ; France 3 évoque un intérêt possible de Mistral AI comme client, mais aucun contrat n'a été rendu public à ce stade, et la puissance effectivement allouée ainsi que le calendrier de mise en service restent à préciser.",
+      "source": "France 3 Hauts-de-France (via FrenchWeb) / La Gazette",
+      "url": "https://www.frenchweb.fr/breaking-news/mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect/426dc9c7-eb4c-4393-b5d1-f32e662c0932",
+      "mw": 700,
+      "poweredLand": true,
+      "owners": "Eclairion",
+      "investors": "n.c. (Mistral AI cité comme client potentiel, non confirmé)"
+    },
+    {
+      "category": "market",
+      "title": "États-Unis : une étude PwC relayée par Fortune alerte sur une pénurie pouvant atteindre 1 million d'ingénieurs, risque jugé plus critique que le financement pour le boom des data centers IA",
+      "region": "Amérique du Nord",
+      "date": "2026-12-29",
+      "summary": "Un article de Fortune publié le 29 décembre, s'appuyant sur une analyse PwC, soutient que la pénurie de main-d'œuvre technique qualifiée (ingénieurs électriques, mécaniciens, contrôle-commande) — pouvant atteindre jusqu'à 1 million de postes — constitue un risque plus critique pour la poursuite du boom des data centers IA que le financement circulaire ou l'accès au capital, régulièrement cités comme principales menaces ; ce déficit de compétences techniques pourrait freiner la mise en service de capacités foncières et électriques déjà sécurisées.",
+      "source": "Fortune / PwC",
+      "url": "https://fortune.com/2026/12/29/data-center-buildout-engineer-shortage-circular-financing",
+      "owners": "n.c.",
+      "investors": "n.c."
+    },
     {
       "category": "power",
       "title": "États-Unis (comté de Wise, Virginie) : le « Project Maverick » d'Oasis Digital Properties est réduit (600 MW à 300 MW de génération gaz sur site) après l'échec de l'accord avec Red Post Energy",
@@ -176,6 +258,18 @@
       "url": "https://bebeez.eu/2026/12/23/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
       "owners": "n.c.",
       "investors": "n.c."
+    },
+    {
+      "category": "competition",
+      "title": "États-Unis : Trane Technologies annonce le rachat de Baltimore Aircoil Company (BAC) pour 6,75 Md$, consolidant la chaîne d'approvisionnement du refroidissement data center",
+      "region": "Amérique du Nord",
+      "date": "2026-12-20",
+      "summary": "Trane Technologies a annoncé le 20 décembre l'acquisition de Baltimore Aircoil Company (BAC), spécialiste du rejet thermique (tours de refroidissement, dry coolers, refroidisseurs adiabatiques) auprès d'Amsted Industries, pour 6,75 Md$ (6,23 Md$ net d'avantages fiscaux), soit 16,3x l'EBITDA ajusté 2027 estimé ; BAC réalise une part majoritaire de son chiffre d'affaires dans les data centers, avec un carnet de commandes d'environ 1,5 Md$ lié aux hyperscalers et à la colocation. Clôture visée fin T2 2027 sous conditions réglementaires ; l'opération fait suite aux rachats 2026 de LiquidStack, Stellar Energy et Cancoil par Trane, illustrant la consolidation rapide de la chaîne d'approvisionnement du refroidissement face à la demande IA — un facteur de risque d'exécution à surveiller pour les campus déjà fonciers+énergie sécurisés.",
+      "source": "Trane Technologies (communiqué, SEC 8-K) / CityBiz / Morningstar",
+      "url": "https://www.trane.com/commercial/asia-pacific/th/en/about-us/press-releases/Trane-Technologies-to-Acquire-Baltimore-Aircoil-Company-Expanding-Leadership-in-Comprehensive-Thermal-Management-Solutions-for-Commercial-Industrial-and-Data-Center-Markets.html",
+      "inv": 6750,
+      "owners": "Baltimore Aircoil Company (cédant : Amsted Industries)",
+      "investors": "Trane Technologies (acquéreur)"
     },
     {
       "category": "market",
@@ -436,17 +530,6 @@
       "investors": "n.c."
     },
     {
-      "category": "legislation",
-      "title": "États-Unis : le sénateur Josh Hawley dépose un projet de loi fédéral de moratoire d'un an sur la construction de data centers IA, sans cosignataire à ce jour",
-      "region": "Amérique du Nord",
-      "date": "2026-12-09",
-      "summary": "Le sénateur républicain Josh Hawley a déposé le 9 décembre le « Moratorium on AI Data Centers Act », qui suspendrait pour un an toute nouvelle construction ou mise à niveau de data center IA, sauf si cinq conditions sont remplies (dont une garantie qu'aucun coût ne soit répercuté sur les consommateurs résidentiels en cas d'abandon du projet, et une interdiction des clauses de confidentialité empêchant l'examen public des projets) ; le texte n'a aucun cosignataire à ce jour et son adoption est jugée peu probable, le bureau du leader de la majorité John Thune n'ayant signalé aucun projet d'inscription à l'ordre du jour. Il est distinct du Artificial Intelligence Data Center Moratorium Act (S.4214) déposé par Bernie Sanders en mars 2026.",
-      "source": "Bloomberg Government / FourWeekMBA / ppc.land",
-      "url": "https://fourweekmba.com/ai-hawley-unveils-1-year-ai-data-center-pause-with-5-conditions/",
-      "owners": "n.c.",
-      "investors": "n.c."
-    },
-    {
       "category": "land",
       "title": "Allemagne (Neuss, Rhénanie) : Digital Realty acquiert 65 acres sur le site aluminium de Speira pour un campus pouvant atteindre 264 MW",
       "region": "Europe",
@@ -529,77 +612,6 @@
       "poweredLand": true,
       "owners": "Diamondback Energy (foncier/gaz/eau, ranch de 30 000 acres)",
       "investors": "Vistra (centrales) · Helix Digital Infrastructure (Nvidia · KKR · Kuwait Investment Authority)"
-    },
-    {
-      "category": "legislation",
-      "title": "Royaume-Uni : Ofgem chiffre à 75,8 GW la file d'attente de raccordement réseau des data centers (373 projets) et propose une caution de 237 500 à 712 500 £/MW pour écarter les projets spéculatifs",
-      "region": "Europe",
-      "date": "2026-12",
-      "summary": "Le régulateur britannique de l'énergie Ofgem a publié en décembre une analyse chiffrant à 75,8 GW la file d'attente de demandes de raccordement réseau des data centers au Royaume-Uni (373 projets, dont 58,3 GW en file de transport et 17,5 GW en file de distribution), dont seulement 1,7 GW (8 projets) en construction effective et 8,2 GW visant une mise en service avant 2030 ; 38 projets de 500 MW ou plus (environ 29 GW) concentrent la moitié de la demande de transport. Ofgem met en consultation une « Data Centre Commitment Fee » de 237 500 à 712 500 £/MW, remboursée à la mise sous tension et perdue en cas d'abandon anticipé, pour filtrer les projets spéculatifs et libérer de la capacité réseau pour le foncier réellement engagé.",
-      "source": "Ofgem (Queue analysis) / DataCenterDynamics / Baxtel / CryptoBriefing",
-      "url": "https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/",
-      "owners": "n.c.",
-      "investors": "n.c."
-    },
-    {
-      "category": "power",
-      "title": "Royaume-Uni (Loughton, Essex) : Microsoft se retire du site Nscale faute de capacité réseau, repoussée jusqu'aux années 2030 par UK Power Networks",
-      "region": "Europe",
-      "date": "2026-12",
-      "summary": "Microsoft s'est retiré de son engagement sur le campus IA de Loughton (Essex) développé par Nscale, après que UK Power Networks a indiqué que le raccordement électrique du site ne serait pas disponible avant les années 2030 ; Microsoft affirme que son retrait ne concerne que ce site unique et que son partenariat plus large avec Nscale (dont le contrat Ward County au Texas) se poursuit. Nscale dit explorer des sources d'alimentation alternatives pour le site. Microsoft aurait par ailleurs renoncé à une expansion plus large de son accord avec Nscale, potentiellement chiffrée en dizaines de milliards de dollars. Nouvel exemple de la contrainte réseau britannique freinant le foncier non encore énergisé.",
-      "source": "City AM / CTV News / The Sun",
-      "url": "https://www.cityam.com/nscale-files-for-35bn-us-listing/",
-      "owners": "Nscale",
-      "investors": "n.c. (Microsoft, client sortant du site Loughton)"
-    },
-    {
-      "category": "competition",
-      "title": "Australie : Goodman Group et Digital Realty portent à 19,9% leur participation conjointe dans NEXTDC, rachetant notamment une part à CPPIB, sur fond de tensions avec le conseil d'administration",
-      "region": "Océanie",
-      "date": "2026-12",
-      "summary": "Après une première offre de 715 M$AU pour 9,9% de NEXTDC lancée début novembre, Goodman Group et Digital Realty ont porté en décembre leur participation conjointe à 19,9%, notamment en rachetant à la Canada Pension Plan Investment Board (CPPIB) une part de 5% à 12,25 $AU/action ; le conseil de NEXTDC s'est dit « profondément préoccupé » par cette tentative de deux concurrents de gagner en influence sans lancer d'offre pour l'ensemble des actionnaires, et explore d'autres repreneurs potentiels. Une partie de la participation reste soumise à l'approbation du régulateur australien des investissements étrangers (FIRB).",
-      "source": "Mingtiandi / Kalkine / Stockwirex",
-      "url": "https://www.mingtiandi.com/real-estate/data-centres/nextdc-pushes-back-as-goodman-digital-realty-boost-stake/",
-      "owners": "NEXTDC",
-      "investors": "Goodman Group · Digital Realty (19,9% conjoint) ; cédant partiel : CPPIB"
-    },
-    {
-      "category": "land",
-      "title": "France (Poulainville, Somme) : ÉCLAIRION prépare un data center de calcul intensif sur l'ancienne friche industrielle Ÿnsect, avec 700 MW préréservés par RTE à la demande de l'État",
-      "region": "France",
-      "date": "2026-12",
-      "summary": "ÉCLAIRION développe un projet de data center de calcul intensif à Poulainville, près d'Amiens, sur le site de l'ancienne méga-ferme d'insectes Ÿnsect (liquidée), l'un des cinq sites « fast track » pour lesquels RTE a préréservé 700 MW à la demande de l'État (avec Loon-Plage, Bourbourg, Escaudain et Le Bosquel) ; France 3 évoque un intérêt possible de Mistral AI comme client, mais aucun contrat n'a été rendu public à ce stade, et la puissance effectivement allouée ainsi que le calendrier de mise en service restent à préciser.",
-      "source": "France 3 Hauts-de-France (via FrenchWeb) / La Gazette",
-      "url": "https://www.frenchweb.fr/breaking-news/mistral-ai-pourrait-il-s-installer-sur-l-ancien-site-d-ynsect/426dc9c7-eb4c-4393-b5d1-f32e662c0932",
-      "mw": 700,
-      "poweredLand": true,
-      "owners": "Eclairion",
-      "investors": "n.c. (Mistral AI cité comme client potentiel, non confirmé)"
-    },
-    {
-      "category": "land",
-      "title": "France : le programme foncier « powered land » d'EDF sur friches énergétiques s'étoffe (Montereau, Bouchain, Loire-sur-Rhône, Creys-Mépieu)",
-      "region": "France",
-      "date": "2026-Q3",
-      "summary": "EDF poursuit la valorisation de ses friches énergétiques (centrales thermiques et nucléaires à l'arrêt) en sites data center pré-raccordés : OpCore à Montereau-Vallée-de-la-Seine (jusqu'à 700 MW, 4 Md€), SoftBank à Bouchain (400 MW) et Eclairion à Loire-sur-Rhône (330-350 MW) déjà retenus, et un nouvel appel à manifestation d'intérêt lancé le 3 juillet pour 500 MW à Creys-Mépieu (Isère) — un pipeline de foncier déjà énergisé structurant pour le marché français, à surveiller de près pour le sourcing.",
-      "source": "EDF / DataCenterDynamics",
-      "url": "https://www.edf.fr/en/the-edf-group/supporting-our-clients/cei-data-centers",
-      "poweredLand": true,
-      "owners": "EDF (foncier) · OpCore / SoftBank / Eclairion (opérateurs sélectionnés selon site)",
-      "investors": "n.c."
-    },
-    {
-      "category": "land",
-      "title": "France (Fouju, Seine-et-Marne) : le « Campus IA » de MGX, Bpifrance, Mistral AI et NVIDIA (90 ha, jusqu'à 1 400 MW, 50 Md€) autorisé en juillet fait face à au moins six recours administratifs",
-      "region": "France",
-      "date": "2026-Q3",
-      "summary": "Le préfet de Seine-et-Marne a autorisé le 29 juillet 2026 les premières infrastructures du « Campus IA » à Fouju (environ 90 hectares de terres agricoles, jusqu'à 11 data centers et 1 400 MW de capacité électrique à terme), coentreprise détenue à 70% par MGX (fonds souverain d'Abu Dhabi), 25% par Bpifrance, 4% par NVIDIA et 1% par Mistral AI, pour un investissement total annoncé de 50 Md€ ; au moins six recours administratifs ont été déposés fin septembre par des associations (dont France Nature Environnement, la Confédération paysanne, Les Soulèvements de la Terre) devant la juridiction administrative, qui jugent l'enquête publique insuffisante — l'un des plus gros projets de foncier+puissance en France, désormais sous risque contentieux prolongé.",
-      "source": "Next.ink / Multinationales.org / Sénat (question écrite)",
-      "url": "https://next.ink/brief-article/la-prefecture-de-seine-et-marne-autorise-linstallation-de-campus-ia-a-fouju/",
-      "mw": 1400,
-      "inv": 54000,
-      "owners": "MGX (70%) · Bpifrance (25%) · NVIDIA (4%) · Mistral AI (1%)",
-      "investors": "MGX · Bpifrance · NVIDIA"
     }
   ]
 }
