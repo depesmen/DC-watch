@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "keyTakeaways": [
-    "Le risque d'exécution se déplace vers l'amont de la chaîne d'approvisionnement : le rachat de Baltimore Aircoil par Trane Technologies (6,75 Md$, 20 décembre) consolide l'industrie du refroidissement data center autour de quelques équipementiers, un facteur à surveiller pour les délais de livraison des campus déjà fonciers+énergie sécurisés.",
-    "Une étude PwC relayée par Fortune (29 décembre) identifie la pénurie de main-d'œuvre technique (jusqu'à 1 million d'ingénieurs) comme un risque plus structurant que le financement pour la mise en service du pipeline mondial de foncier énergisé — un paramètre de due diligence à intégrer au-delà du seul critère MW/acre.",
-    "En Virginie, le dossier Google de Botetourt County reste en suspens après l'audience spéciale du 28 décembre sur l'accord de performance amendé (aucune issue publique confirmée à ce jour), nouveau test de la fragilité juridique des accords fonciers data center dans l'État, après les refus de sous-stations à Loudoun et Fairfax.",
-    "Sourcing nominatif toujours sans actualité fraîche confirmée pour Polarise (dernier mouvement connu : option Bavière/Amberg 30 MW non close), Aurora Infra (aucune correspondance identifiée ; seule une société distincte, « Aurora Infrastructure Oy », opère des réseaux électriques en Finlande) et La Française de l'Énergie, malgré des requêtes LinkedIn ciblées répétées.",
-    "Le marché nord-américain reste scindé entre consolidation de la chaîne de valeur du refroidissement (Trane/BAC) et tensions réseau persistantes (PJM, Virginie), confirmant que la rareté de puissance disponible et de main-d'œuvre qualifiée, plus que le foncier brut, continue de déterminer la valeur des sites déjà raccordés."
+    "Le Texas, pivot du sourcing foncier+puissance américain, voit ses délais d'allocation réseau se dégrader encore : ERCOT a notifié le 16 décembre le report d'avril à octobre 2027 des études d'interconnexion « Batch Zero », laissant 136 projets et environ 107 GW de demande data center sans visibilité sur leur capacité réseau avant la fin 2027.",
+    "La pression réglementaire sur les raccordements PJM franchit un nouveau seuil : le 22 décembre, le régulateur de marché indépendant Monitoring Analytics a demandé l'arrêt immédiat des nouveaux raccordements data centers tant que la capacité de génération fait défaut, renforçant la thèse du « bring your own power » pour tout foncier visant ce corridor.",
+    "Le risque législatif américain devient bipartisan : le sénateur républicain Josh Hawley a déposé le 9 décembre le premier projet de moratorium porté par son camp (un an, seuil 20 MW, sous conditions tarifaires et foncières), signe que l'instabilité réglementaire déjà documentée dans plusieurs États s'installe aussi au niveau fédéral.",
+    "Le marché valide la thèse du foncier déjà énergisé et loué : Blackstone Digital Infrastructure Trust a bouclé le 18 décembre pour 5 Md$ le rachat de 75% de 647 MW de data centers AWS déjà en exploitation (cap rate de 7%), une référence de valorisation utile pour comparer foncier brut et foncier opérationnel sécurisé.",
+    "Diversification géographique du modèle foncier+puissance co-localisé : la Corée du Sud (Hyundai, hub de Saemangeum, 10 000 Md KRW soit ~6,9 Md$) illustre que l'intégration foncier/énergie/calcul dépasse désormais les seuls marchés nord-américain et européen. Sourcing nominatif toujours sans actualité fraîche pour Polarise (dernier mouvement identifié : financement Macquarie de janvier 2026, option Bavière/Amberg non close), Aurora Infra (aucune société distincte identifiée sous ce nom précis) et La Française de l'Énergie (accès à 18 sites de gaz de mine supplémentaires obtenu en janvier 2026, aucun lien confirmé à un projet data center), malgré des requêtes LinkedIn ciblées répétées."
   ],
   "items": [
     {
@@ -185,6 +185,17 @@
       "investors": "Stonepeak Credit"
     },
     {
+      "category": "power",
+      "title": "États-Unis (PJM) : le régulateur de marché indépendant Monitoring Analytics demande l'arrêt immédiat des nouveaux raccordements de data centers tant que la capacité de génération fait défaut",
+      "region": "Amérique du Nord",
+      "date": "2026-12-22",
+      "summary": "Joseph Bowring, président de Monitoring Analytics (le « market monitor » indépendant de PJM), a déclaré le 22 décembre que PJM « devrait arrêter immédiatement » de raccorder de nouvelles charges data centers tant qu'il n'existe pas de capacité de génération suffisante pour les servir de façon fiable, qualifiant le déficit de la dernière enchère de capacité de « blessure auto-infligée prévisible » ; il recommande une file d'attente qui ne laisserait entrer les nouveaux data centers qu'une fois une capacité de génération adéquate disponible, et répète son appel à ce que les data centers apportent leur propre production. PJM n'a pas répondu publiquement à cette demande, et la FERC avait déjà rejeté une plainte similaire du monitor en avril. Nouveau signal de durcissement de l'accès réseau pour le foncier data center non encore sécurisé en puissance dans le corridor PJM.",
+      "source": "Bloomberg Law / Oilprice / Utility Dive",
+      "url": "https://news.bloomberglaw.com/esg/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
+      "owners": "n.c.",
+      "investors": "n.c."
+    },
+    {
       "category": "construction",
       "title": "États-Unis (Ellisville, Mississippi) : CoreWeave annonce un investissement pluriannuel de plus de 6,1 Md$ pour un data center IA de 140 MW sur le site industriel I-59 South",
       "region": "Amérique du Nord",
@@ -273,6 +284,37 @@
     },
     {
       "category": "market",
+      "title": "États-Unis (Indiana / Mississippi) : Blackstone Digital Infrastructure Trust boucle pour 5 Md$ le rachat de 75,1% de deux coentreprises AWS portant sur 647 MW de data centers déjà loués 12 à 32 ans",
+      "region": "Amérique du Nord",
+      "date": "2026-12-18",
+      "summary": "Blackstone Digital Infrastructure Trust a bouclé le 18 décembre (8-K déposé le 21) l'acquisition d'une participation de 75,1% dans deux coentreprises détenant 13 bâtiments data center totalisant 647 MW de capacité IT (9 dans le nord de l'Indiana, région de Chicago, 4 dans le comté de Madison, Mississippi), Amazon conservant 24,9% ; l'ensemble du portefeuille reste loué à AWS pour une durée initiale de 12 ans extensible à 32 ans avec indexation annuelle de 2,75%, garantie par Amazon.com. L'opération de 5 Md$ est financée par environ 1,9 Md$ de produit d'introduction en bourse de BXDC et deux prêts hypothécaires non recours totalisant 2,5 Md$, à un taux de capitalisation initial de 7,0%. Exemple notable de rachat de foncier déjà énergisé et loué à un hyperscaler, utile comme référence de valorisation.",
+      "source": "Bloomberg Government / Kalkine / CityBiz / Baxtel",
+      "url": "https://baxtel.com/posts/blackstone-digital-infrastructure-trust-buys-75-of-aws-joint-ventures-for-5b",
+      "mw": 647,
+      "inv": 5000,
+      "poweredLand": true,
+      "owners": "Blackstone Digital Infrastructure Trust (75,1%, acquéreur/propriétaire majoritaire)",
+      "investors": "Amazon Web Services (locataire 12-32 ans, 24,9% résiduel dans les JV)"
+    },
+    {
+      "category": "construction",
+      "title": "Corée du Sud (Saemangeum) : Hyundai Motor Group porte son data center IA de 5,8 à 10 000 Md KRW (~6,9 Md$), construction prévue dès mars 2027",
+      "region": "Asie",
+      "date": "2026-12-18",
+      "summary": "Hyundai Motor Group a annoncé le 18 décembre porter l'investissement de son data center IA du hub de Saemangeum (province du Jeolla du Nord) de 5,8 à 10 000 milliards de wons (environ 6,9 Md$), dont environ 4,9 Md$ financés en propre par le groupe et le solde recherché via des financements externes et publics ; la construction, portée par la société ad hoc HMG AI Data Center, doit débuter en mars 2027 pour une mise en service visée en 2029. Le site s'inscrit dans le hub plus large robotique/IA/hydrogène de Saemangeum, où le groupe a déjà annoncé plusieurs milliers de milliards de wons d'investissements complémentaires — exemple de diversification géographique du modèle foncier+énergie co-localisé vers l'Asie.",
+      "source": "Korea Herald / Korea Times / W.Media",
+      "url": "https://koreaherald.com/article/10973771",
+      "inv": 6900,
+      "coords": [
+        35.7983,
+        126.5368
+      ],
+      "poweredLand": true,
+      "owners": "HMG AI Data Center (Hyundai Motor Group)",
+      "investors": "Hyundai Motor Group · financements externes/publics non détaillés"
+    },
+    {
+      "category": "market",
       "title": "Émirats arabes unis (Ajman, Abu Dhabi) : Khazna boucle environ 1,33 Md$ (AED 4,9 Md) de financements à l'échelle de chaque site pour ses deux campus, après avoir achevé le gros œuvre d'Ajman",
       "region": "Moyen-Orient",
       "date": "2026-12-18",
@@ -351,6 +393,17 @@
       ],
       "poweredLand": true,
       "owners": "Ionic Digital",
+      "investors": "n.c."
+    },
+    {
+      "category": "power",
+      "title": "États-Unis (Texas, ERCOT) : les études d'interconnexion « Batch Zero » pour les data centers sont repoussées d'avril à octobre 2027, 107 GW de projets en attente",
+      "region": "Amérique du Nord",
+      "date": "2026-12-16",
+      "summary": "ERCOT a notifié aux régulateurs texans, dans un dépôt du 16 décembre, que les études « Batch Zero » de raccordement des grosses charges (data centers en tête) s'étaleraient désormais d'avril à octobre 2027 (résultats attendus le 8 octobre 2027), contre un objectif initial d'avril 2027, en raison de l'audit ordonné par le gouverneur Greg Abbott ; ERCOT demandera en février une dérogation réglementaire pour repousser l'échéance du 9 avril fixée par son Planning Guide, ce calendrier supposant la résolution des dossiers contestés d'ici le 31 mars 2027. Environ 136 projets totalisant 107,3 GW de demande restent dans l'attente d'une allocation de capacité, retardant d'autant la sécurisation effective du foncier énergisé au Texas.",
+      "source": "Bloomberg Government / Energy Connects / Baxtel",
+      "url": "https://baxtel.com/news/ercot-delays-texas-batch-zero-grid-study-results-to-october-8-2027",
+      "owners": "n.c.",
       "investors": "n.c."
     },
     {
@@ -503,115 +556,14 @@
     },
     {
       "category": "legislation",
-      "title": "Malaisie : le gouvernement prévoit de reprendre les allocations de puissance réseau des data centers sans client confirmé, face à une « demande fantôme » pouvant atteindre 23 GW de projets annoncés",
-      "region": "Asie",
-      "date": "2026-12-10",
-      "summary": "Le président de la MIDA, Tengku Zafrul Aziz, a annoncé le 10 décembre que la Malaisie prévoit de reprendre les allocations électriques des promoteurs de data centers incapables de démontrer des clients signés, pour contrer une « demande fantôme » alors que la capacité planifiée dans le pays pourrait atteindre environ 23 GW sur dix ans (contre environ 1 GW opérationnel et 3 GW en construction selon SEAFIC) ; un système de notation priorisera les projets apportant le plus de retombées économiques. La mesure s'accompagne d'une hausse des frais de raccordement (jusqu'à 89,64 RM/kW contre 8,50 RM/kW) et d'une obligation de 30% d'approvisionnement renouvelable introduite en octobre.",
-      "source": "Reuters (via The Edge Malaysia) / Business Today / DataCenterDynamics",
-      "url": "https://theedgemalaysia.com/node/829204",
-      "owners": "n.c.",
-      "investors": "n.c."
-    },
-    {
-      "category": "legislation",
-      "title": "Belgique (Écaussinnes/Feluy, Hainaut) : la Wallonie refuse le permis révisé du data center Google, la puissance demandée étant passée d'environ 60 à 160 MW — second revers en moins de deux semaines",
-      "region": "Europe",
+      "title": "États-Unis : le sénateur républicain Josh Hawley dépose le premier projet de moratorium d'un an sur les data centers IA (≥20 MW), sous conditions tarifaires et foncières",
+      "region": "Amérique du Nord",
       "date": "2026-12-09",
-      "summary": "Les autorités wallonnes ont refusé, lors d'une décision prise le 8 décembre et annoncée le 9, le permis révisé déposé en septembre par Google (Crystal Computing) pour son site de la zone industrielle de Feluy/Écaussinnes : le permis initial de 2024 portait sur trois bâtiments totalisant environ 60 MW, alors que la nouvelle demande prévoyait une installation unique d'environ 160 MW (certaines sources évoquent 162 MW) avec une emprise au sol jugée excessive et un projet de refroidissement par eau de la Sambre contesté localement. Il s'agit du second revers wallon pour Google en moins de deux semaines après l'arrêt de chantier ordonné fin novembre sur son site de Farciennes/Aiseau-Presles (recours au Conseil d'État, audience sur la suspension prévue le 7 janvier 2027) ; Google dispose de 20 jours pour faire appel de la décision d'Écaussinnes. En parallèle, Google négociait l'achat de 50 ha supplémentaires auprès de l'intercommunale Idea sur l'ancien site pétrochimique BASF de Feluy (accord d'exclusivité signé en mai 2025, échéance au 18 décembre 2026, ~1,2 M€ de réservation, projet total annoncé à 2,4 Md€ sur trois data centers) ; cette échéance est désormais dépassée et aucune communication sur l'issue (achat, prolongation ou abandon) n'a été identifiée à ce jour.",
-      "source": "Euronews FR / Brussels Times / Blackridge Research / DH Les Sports+ (Belga)",
-      "url": "https://fr.euronews.com/2026/12/09/la-belgique-refuse-un-deuxieme-centre-de-donnees-google-en-moins-de-deux-semaines",
-      "mw": 160,
-      "coords": [
-        50.555,
-        4.165
-      ],
-      "poweredLand": true,
-      "owners": "Google (Crystal Computing)",
-      "investors": "n.c."
-    },
-    {
-      "category": "land",
-      "title": "Allemagne (Neuss, Rhénanie) : Digital Realty acquiert 65 acres sur le site aluminium de Speira pour un campus pouvant atteindre 264 MW",
-      "region": "Europe",
-      "date": "2026-12-08",
-      "summary": "Digital Realty a annoncé le 8 décembre un accord pour acquérir une parcelle de 65 acres sur le site industriel de Speira (aluminium, Rheinwerk) à Neuss, près de Düsseldorf, afin d'y développer un campus data center de trois bâtiments pouvant atteindre 264 MW de capacité combinée (hyperscale, IA, colocation entreprise) ; l'acquisition reste soumise aux conditions de closing habituelles, et Digital Realty évalue une valorisation de la chaleur résiduelle pour le réseau de chaleur local de Neuss.",
-      "source": "DataCenterDynamics / bebeez / BlackRidge Research",
-      "url": "https://bebeez.eu/2026/12/08/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/",
-      "mw": 264,
-      "coords": [
-        51.1981,
-        6.6936
-      ],
-      "poweredLand": true,
-      "owners": "Speira (foncier, cédant) · Digital Realty (acquéreur)",
-      "investors": "n.c."
-    },
-    {
-      "category": "land",
-      "title": "Portugal (Abrantes, Pego) : DayOne signe un accord de 5 Md€ (5,4 Md$) pour un campus data center de 440 MW sur l'ancienne centrale à charbon de Pego",
-      "region": "Europe",
-      "date": "2026-12-07",
-      "summary": "Le développeur singapourien DayOne a signé le 7 décembre un accord avec la municipalité d'Abrantes pour un campus data center de 440 MW en trois phases (environ 5 Md€, soit 5,4 Md$) sur le site de l'ancienne centrale à charbon de Pego, au Portugal ; mise en service visée en 2029, environ 450 emplois directs annoncés, avec un volet de reconversion des salariés de l'ancienne centrale. Le site de Pego accueille déjà d'autres projets data centers annoncés (EDC One, Hyperion) — nouvel exemple de foncier énergétique reconverti en Europe du Sud.",
-      "source": "Baxtel / bebeez / Portugal Global",
-      "url": "https://baxtel.com/news/dayone-signs-5b-agreement-for-440mw-portugal-data-center-campus",
-      "mw": 440,
-      "inv": 5400,
-      "coords": [
-        39.468,
-        -8.109
-      ],
-      "poweredLand": true,
-      "owners": "DayOne",
-      "investors": "n.c."
-    },
-    {
-      "category": "power",
-      "title": "Suède : Svenska Kraftnät suspend toute nouvelle décision de raccordement réseau pour les charges de 50 MW et plus jusqu'au 30 juin 2027",
-      "region": "Europe",
-      "date": "2026-12-03",
-      "summary": "Le gestionnaire de réseau de transport suédois Svenska Kraftnät a annoncé le 3 décembre suspendre, jusqu'au 30 juin 2027, toute nouvelle décision de raccordement pour les consommateurs de 50 MW et plus (data centers au premier rang), sans remettre en cause les accords déjà signés ni les files d'attente existantes, le temps d'étudier des exigences favorisant l'investissement en nouvelle production couplée aux grandes charges ; la Suède rejoint ainsi le Danemark (pause depuis mars) et la Norvège (Statnett, pause depuis le 9 novembre) dans le freinage généralisé du foncier énergisable en Scandinavie.",
-      "source": "DataCenterDynamics / Baxtel / W.Media",
-      "url": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+      "summary": "Le sénateur républicain du Missouri Josh Hawley a déposé le 9 décembre le Moratorium on AI Data Centers Act, premier texte de moratorium porté par un élu républicain au Sénat : il suspendrait pour un an la construction ou l'agrandissement de tout data center IA de 20 MW ou plus, sauf si le projet remplit cinq conditions (prise en charge intégrale par l'exploitant des coûts électriques et d'eau facturés aux autres consommateurs, indemnisation des propriétaires fonciers riverains, consultation locale, transparence sur les aides publiques). Le texte, distinct de la proposition Sanders/AOC de mars (S.4214), ne précise pas le sort du moratorium à l'issue de l'année ; aucun calendrier d'examen n'est fixé à ce stade.",
+      "source": "DataCenterDynamics / Bloomberg Law / Newstribune",
+      "url": "https://www.datacenterdynamics.com/en/news/republican-senator-proposes-one-year-moratorium-on-ai-data-centers/",
       "owners": "n.c.",
       "investors": "n.c."
-    },
-    {
-      "category": "land",
-      "title": "France (Allier, entre Bayet et Saint-Pourçain-sur-Sioule) : le groupe Tellos dévoile « Allier IA », projet de data center de 1 200 à 1 600 MW (6 Md€) sur des zones naturelles sensibles",
-      "region": "France",
-      "date": "2026-12-03",
-      "summary": "Mediapart a révélé le 3 décembre un projet de data center géant du groupe Tellos (infrastructures gaz/chaleur/froid, aménagement foncier) entre Bayet et Saint-Pourçain-sur-Sioule (Allier), que la préfecture pousserait auprès de l'État ; Mediapart l'évalue à 1 600 MW quand la communication de Tellos (« Allier IA ») annonce 1 200 MW en trois phases de 400 MW (mises en service 2030-2032) pour environ 6 Md€ d'investissement et jusqu'à 400 emplois à terme. Le site empièterait en partie sur des zones humides et naturelles sensibles, suscitant une opposition locale naissante — un cas à suivre pour le foncier français hors métropoles habituelles.",
-      "source": "Mediapart / La Montagne / Les Mots Ont Un Sens",
-      "url": "https://www.brefeco.com/actualite/logiciels-services-numeriques/allier-tellos-prevoit-dinvestir-6-milliards-deuros-dans-une",
-      "mw": 1200,
-      "inv": 6480,
-      "owners": "Tellos",
-      "investors": "n.c."
-    },
-    {
-      "category": "legislation",
-      "title": "États-Unis : le président Trump signe le Bipartisan American Affordability and Jobs Act (BAAJA), qui oblige les data centers à payer le coût intégral de leur raccordement réseau",
-      "region": "Amérique du Nord",
-      "date": "2026-12-03",
-      "summary": "Le président Trump a signé le 3 décembre le Bipartisan American Affordability and Jobs Act (BAAJA, H.R. 2347 — Sénat 62-33 le 19 novembre, Chambre 249-176 le 1er décembre), une loi de réforme des autorisations environnementales (NEPA, Clean Water Act, Endangered Species Act) qui ajoute un article 229 au Federal Power Act obligeant les grands sites de calcul (data centers et mineurs de cryptomonnaies) se raccordant au réseau à compter de son entrée en vigueur à payer l'intégralité du coût incrémental de leur raccordement, sans le faire porter sur les autres consommateurs ; la FERC dispose de 90 jours pour proposer les règles d'application. Un changement structurel majeur pour l'économie du foncier énergisé aux États-Unis, qui renforce l'intérêt relatif des solutions de génération captive sur site face au raccordement réseau subventionné.",
-      "source": "Data Center Knowledge / Cointelegraph / Digital Policy Alert",
-      "url": "https://www.datacenterknowledge.com/regulations/trump-signs-baaja-putting-new-power-costs-on-data-centers",
-      "owners": "n.c.",
-      "investors": "n.c."
-    },
-    {
-      "category": "power",
-      "title": "États-Unis (Bryant Ranch, près de Midland, Texas) : Vistra, Diamondback Energy et Helix Digital Infrastructure lancent une coentreprise de 2,3 Md$ pour un « pont vers le réseau » de 486 MW sur un campus data center IA",
-      "region": "Amérique du Nord",
-      "date": "2026-12-02",
-      "summary": "Vistra, Diamondback Energy et Helix Digital Infrastructure ont annoncé le 2 décembre une coentreprise visant à investir environ 2,3 Md$ dans une première phase de génération modulaire au gaz avec stockage par batteries (486 MW), livrée avant tout raccordement réseau (sous réserve d'approbation ERCOT), sur le campus data center de Bryant Ranch près de Midland (Texas) ; Diamondback apporte environ 2 000 acres de foncier, le gaz et l'eau recyclée sur son ranch de 30 000 acres, Vistra construit et exploite les centrales, et Helix (adossé à Nvidia, KKR et Kuwait Investment Authority) apporte l'infrastructure data center et le capital. Un laboratoire IA non identifié a signé un contrat d'achat d'électricité de 15 ans pour la phase 1 (mise en service visée T4 2027), un raccordement réseau additionnel de 800 MW étant envisagé début 2029 ; un cadre d'extension est prévu sur l'ensemble du ranch.",
-      "source": "PR Newswire / DataCenterDynamics / Reuters (via BOE Report)",
-      "url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/",
-      "mw": 486,
-      "inv": 2300,
-      "poweredLand": true,
-      "owners": "Diamondback Energy (foncier/gaz/eau, ranch de 30 000 acres)",
-      "investors": "Vistra (centrales) · Helix Digital Infrastructure (Nvidia · KKR · Kuwait Investment Authority)"
     }
   ]
 }
